@@ -1,0 +1,4 @@
+chars=10011
+decoded_bytes=0
+sha256=none
+status=decode_failed
