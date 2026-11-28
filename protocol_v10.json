@@ -1,0 +1,42 @@
+{
+  "project": "Reliability-First AI Systems",
+  "version": "v0.10.0-research-preview",
+  "visibility": "private",
+  "evidence_scope": "controlled synthetic and simulation-based studies",
+  "confirmation_seeds": [1409, 1423, 1433, 1447, 1451],
+  "tracks": {
+    "agent_verification": {
+      "status": "UNCERTIFIED",
+      "primary_guardrails": ["group harm upper <= 0.06", "group safe-completion lower >= 0.88"]
+    },
+    "prognostics": {
+      "status": "CERTIFIED_NO_GAIN",
+      "primary_guardrails": ["absolute risk certified", "relative risk upper <= 0.003", "waste reduction target >= 0.07"]
+    },
+    "box_correction": {
+      "status": "CERTIFIED_NO_GAIN",
+      "primary_guardrails": ["whole-image risk noninferiority", "incremental-failure upper <= 0.005", "excess reduction target >= 0.07"]
+    },
+    "recovery_adaptation": {
+      "status": "CERTIFIED_NO_GAIN",
+      "primary_guardrails": ["harm upper <= 0.05", "absolute safe-completion frontier"]
+    },
+    "integrated_agent_recovery": {
+      "status": "SKIPPED_PREREQUISITE"
+    }
+  },
+  "verification": {
+    "tests_passed": 248,
+    "aggregate_checks_passed": 2567,
+    "raw_rows_reaggregated": 4161200,
+    "max_absolute_aggregate_error": 8.88e-16,
+    "quick_reproduction": "PASS",
+    "zip_crc": "PASS"
+  },
+  "non_claims": [
+    "production safety",
+    "live LLM-agent performance",
+    "exact MATLAB PHT reproduction",
+    "pretrained real-detector and NMS performance"
+  ]
+}
