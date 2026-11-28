@@ -1,0 +1,48 @@
+name: Probe bootstrap payload
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/probe-bootstrap.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inspect bootstrap payload
+        shell: bash
+        run: |
+          set -euo pipefail
+          chars=$(wc -c < bootstrap/part_00.b64)
+          status=decode_failed
+          bytes=0
+          sha=none
+          if base64 -d bootstrap/part_00.b64 > /tmp/source.zip 2>/tmp/decode.err; then
+            status=decoded
+            bytes=$(wc -c < /tmp/source.zip)
+            sha=$(sha256sum /tmp/source.zip | awk '{print $1}')
+            if unzip -tq /tmp/source.zip >/tmp/unzip.out 2>/tmp/unzip.err; then
+              status=valid_zip
+            else
+              status=invalid_zip
+            fi
+          fi
+          {
+            echo "chars=$chars"
+            echo "decoded_bytes=$bytes"
+            echo "sha256=$sha"
+            echo "status=$status"
+          } > bootstrap/probe.txt
+      - name: Commit probe receipt
+        shell: bash
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add bootstrap/probe.txt
+          git commit -m 'Record bootstrap payload probe' || exit 0
+          git push
