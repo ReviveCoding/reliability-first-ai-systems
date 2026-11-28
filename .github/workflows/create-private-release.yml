@@ -1,6 +1,10 @@
 name: Create private research preview
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/create-private-release.yml'
   issues:
     types: [opened]
 
@@ -10,7 +14,7 @@ permissions:
 
 jobs:
   release:
-    if: github.event.issue.title == 'run-private-release-v0.10.0'
+    if: github.event_name == 'push' || github.event.issue.title == 'run-private-release-v0.10.0'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -78,7 +82,7 @@ jobs:
             protocol_v10.json
 
       - name: Close trigger issue
-        if: always()
+        if: github.event_name == 'issues' && always()
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
