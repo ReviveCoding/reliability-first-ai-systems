@@ -1,5 +1,7 @@
 # Move the research package to another computer
 
+For the released v0.13.3 code and current reports, follow the [current continuation instructions](CURRENT_CONTINUATION.md). They restore the sealed full handoff and apply the verified release bundle offline. The instructions below describe the original full handoff, whose manifest and payload remain unchanged.
+
 The private handoff contains the original research archives, a complete Git bundle, a source ZIP, the two recorded pilot models, pinned benchmark/runtime inputs, and offline dependency wheels. Extract the complete handoff into a short path with sufficient free space, then run the commands below from that directory. Spaces in the directory name are supported.
 
 The portable ZIP and its SHA-256 sidecar are stored on the project E drive. Model weights and local diagnostic checkpoints are not GitHub release assets. Copy the entire handoff ZIP and its sidecar when moving to a different computer. The small source ZIP alone does not contain models or full raw research results.
