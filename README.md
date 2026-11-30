@@ -2,7 +2,7 @@
 
 Research code for risk-calibrated decisions in agent verification, prognostics, object localization, and recovery.
 
-The current release combines the frozen v13 research snapshot with external evaluation pilots and data-readiness tools. It includes 301 contract tests: 277 from the research snapshot and 24 for recovery-log intake. Frozen protocols, baseline data, result summaries, and claim ledgers preserve positive, negative, and inconclusive findings.
+The current release combines the frozen v13 research snapshot with external evaluation pilots and data-readiness tools. It includes 328 checks: 277 from the research snapshot, 24 for recovery-log intake, and 27 for portable setup and restoration. Frozen protocols, baseline data, result summaries, and claim ledgers preserve positive, negative, and inconclusive findings.
 
 ## Current research tracks
 
@@ -41,6 +41,12 @@ python external_validation/check_evidence.py
 ```
 
 The historical LSTM programs additionally require PyTorch. It is not required for the current contract tests or v13 smoke checks.
+
+## Continue on another computer
+
+The [portable handoff guide](docs/PORTABLE_HANDOFF.md) covers verified archive transfer, standalone Git restoration, offline Windows/Linux core environments, and Linux/WSL pilot setup. The full private handoff on E includes the original packages, models, runtime inputs, and dependency wheels. GitHub source downloads do not include model weights or full external image datasets.
+
+The [v0.13.2 portability release notes](docs/releases/v0.13.2-research-preview.md) describe the new setup and restoration checks. Historical research results, report documents, and pilot evidence archives retain their original bytes.
 
 ## Repository layout
 
@@ -86,7 +92,7 @@ Read `release/AI_Reliability_Revision_v13_Claim_Ledger.csv` and `docs/TECHNICAL_
 
 The `v0.13.1-research-preview` release includes the complete original research archive, integrated source, external pilot evidence, and English report documents. Its portable report package changes only three validation-file paths and the associated checksum; document text, DOCX, PDF, Markdown, figures, and equations retain their original bytes. [REPORT_PUBLICATION.json](release/REPORT_PUBLICATION.json) records both package identities.
 
-The report's 30 original image files are available under `docs/assets/`, and CI verifies all 33 image references and their hashes. See [current project status](docs/PROJECT_STATUS.md), [current release notes](docs/releases/v0.13.1-research-preview.md), and the [v0.13.0 snapshot notes](docs/releases/v0.13.0-research-preview.md).
+The report's 30 original image files are available under `docs/assets/`, and CI verifies all 33 image references and their hashes. See [current project status](docs/PROJECT_STATUS.md), [current release notes](docs/releases/v0.13.2-research-preview.md), the [v0.13.1 publication notes](docs/releases/v0.13.1-research-preview.md), and the [v0.13.0 snapshot notes](docs/releases/v0.13.0-research-preview.md).
 
 The existing `v0.10.0-research-preview` tag and draft release preserve the earlier documentation snapshot. Archived research records remain unchanged; the current task register explicitly reconciles the completed risk-matched baseline experiment.
 

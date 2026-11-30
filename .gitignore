@@ -8,3 +8,4 @@ htmlcov/
 smoke_receipt.json
 _transfer/
 full_v13/results/*/test_roots.csv.gz
+.external_runtime/

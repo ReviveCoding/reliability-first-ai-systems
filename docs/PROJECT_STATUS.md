@@ -44,3 +44,10 @@ The full-result check covers 5,467,000 rows and 1,078 aggregate comparisons. A f
 - [External-validation requirements](../release/AI_Reliability_Revision_v13_External_Status.json)
 
 The private `v0.13.1-research-preview` release packages the integrated source, original full research archive, external pilot evidence, individual English DOCX and PDF documents, a portable report package, and checksums. The portable package changes only validation-file paths and their checksum, as recorded in [REPORT_PUBLICATION.json](../release/REPORT_PUBLICATION.json). The original `v0.13.0-research-preview` snapshot remains available. External pilot findings are distinct from the frozen v13 confirmatory evidence.
+
+
+## Portable continuation
+
+The portability update adds standalone Git-bundle restoration, byte-verified original archive transfer, offline dependency wheelhouses, configurable model/runtime paths, and 27 setup/restoration checks. Windows and Linux core CI cover the expanded 328-check suite; one WSL-specific check is skipped on Windows. Current setup writes only new local runtime receipts, and archived evidence remains immutable. See the [handoff guide](PORTABLE_HANDOFF.md) and [portability release notes](releases/v0.13.2-research-preview.md).
+
+The private E-drive handoff includes both recorded model files and source/runtime archives. BDD100K and KITTI images remain external and are mapped in its dataset registry. The delivery test restores at a separate path on the same host; it is not independent hardware or scientific validation.
