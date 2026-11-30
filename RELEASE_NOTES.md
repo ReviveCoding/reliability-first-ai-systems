@@ -4,7 +4,7 @@ This documentation and evidence edition publishes a 71-page comprehensive techni
 
 The evidence baseline is commit `3d7a6c3` (`v0.13.2-research-preview`). No new experiments were run, and the original report, frozen research results, pilot evidence, and scientific claim limits remain preserved. Publication checks cover the new edition, existing integrity contracts, contract and smoke tests, archived evidence, release checksums, and final-commit/tag CI.
 
-The planned release assets comprise the individual report documents, a report package, updated source package, standalone Git bundle, verification records, and checksums.
+The [published release assets](https://github.com/ReviveCoding/reliability-first-ai-systems/releases/tag/v0.13.3-research-preview) comprise the individual report documents, a report package, updated source package, standalone Git bundle, verification records, and checksums. [Release verification](https://github.com/ReviveCoding/reliability-first-ai-systems/releases/download/v0.13.3-research-preview/RELEASE_VERIFICATION.json) records the exact commit, successful CI runs, and package checks.
 
 See [detailed release notes](docs/releases/v0.13.3-research-preview.md), [current reports](README.md#current-reports), and [current project status](docs/PROJECT_STATUS.md).
 
