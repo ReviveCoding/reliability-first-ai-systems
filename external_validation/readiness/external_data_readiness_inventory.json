@@ -1,0 +1,166 @@
+{
+  "audit_type": "metadata_only_external_data_readiness",
+  "completed_at_utc": "2026-11-30T14:21:03.674563+00:00",
+  "no_gpu_or_training": true,
+  "no_images_opened": true,
+  "no_label_outcomes_evaluated": true,
+  "annotation_access": "Streamed only image-name fields and file hashes; no boxes, category outcomes, or scores were examined.",
+  "bdd100k": {
+    "root": "E:\\datasets\\image\\bdd100k",
+    "images": {
+      "train": {
+        "directory": "E:\\datasets\\image\\bdd100k\\images\\100k\\train",
+        "image_count": 70000,
+        "sorted_image_names_sha256": "3db154e90ffb58a7788c406ffcf13376ff55bf17f5da45aafbfb2448500973b6"
+      },
+      "val": {
+        "directory": "E:\\datasets\\image\\bdd100k\\images\\100k\\val",
+        "image_count": 10000,
+        "sorted_image_names_sha256": "b18740be50a93685aa9c931bde376e358e1f7149a335adf3fd4645112f5d7fdb"
+      },
+      "test": {
+        "directory": "E:\\datasets\\image\\bdd100k\\images\\100k\\test",
+        "image_count": 20000,
+        "sorted_image_names_sha256": "748e74a8e15de092ed4ff1227884c2f74340d4fc40b17ae03cdd99ebe07cd927"
+      }
+    },
+    "annotations": {
+      "train": {
+        "path": "E:\\datasets\\image\\bdd100k\\labels\\bdd100k_labels_images_train.json",
+        "bytes": 1451202234,
+        "sha256": "c1998792e385fd79213187576ca07d5249563d0ab83ae976688ad60668baca9e",
+        "unique_image_name_count": 69863,
+        "image_name_occurrences": 69863,
+        "sorted_annotation_names_sha256": "e9d6188168305a5d87dfdd8a3f469c973fcbfe7ed19d58525c55cd0d9361dc89",
+        "missing_images_count": 0,
+        "images_without_annotation_name_count": 137
+      },
+      "val": {
+        "path": "E:\\datasets\\image\\bdd100k\\labels\\bdd100k_labels_images_val.json",
+        "bytes": 208257864,
+        "sha256": "c835be652f0c002897be51e74deedd16a1dcee0b7230f19c0456fba772f694af",
+        "unique_image_name_count": 10000,
+        "image_name_occurrences": 10000,
+        "sorted_annotation_names_sha256": "b18740be50a93685aa9c931bde376e358e1f7149a335adf3fd4645112f5d7fdb",
+        "missing_images_count": 0,
+        "images_without_annotation_name_count": 0
+      }
+    },
+    "train_validation_name_overlap": 0,
+    "train_test_name_overlap": 0,
+    "validation_test_name_overlap": 0,
+    "annotation_file_names": [
+      "bdd100k_labels_images_train.json",
+      "bdd100k_labels_images_val.json",
+      "train.json",
+      "val.json"
+    ],
+    "annotation_alias_files_not_fully_hashed": [
+      "train.json",
+      "val.json"
+    ],
+    "prior_use_refs_in_historical_filemap_count": 0,
+    "prior_use_refs": [],
+    "untouched_confirmatory_status": "NOT_ESTABLISHED",
+    "reason": "Existing research used selected BDD100K cases, but no complete historical image-ID exclusion registry was resolved in this scoped audit; availability and split disjointness do not establish untouched status."
+  },
+  "coda": {
+    "scope": [
+      "E:\\datasets\\image",
+      "E:\\datasets\\datasets"
+    ],
+    "matching_root_directories": [],
+    "global_absence_claimed": false
+  },
+  "recovery": {
+    "scopes": [
+      "E:\\Project11\\01_Projects\\Reliability-First-AI-Systems\\repo",
+      "E:\\Project11\\02_Data\\restricted",
+      "E:\\Project11\\02_Data\\manifests"
+    ],
+    "restricted_directory_entries": 0,
+    "data_manifest_directory_entries": 0,
+    "csv_action_or_propensity_candidates": [],
+    "real_off_policy_log_verified": false,
+    "evidence_note": "Archived v13 external status reports no real partial-feedback recovery logs. Simulator-generated action propensities do not constitute external off-policy evidence."
+  },
+  "source_file_hashes": [
+    {
+      "path": "C:\\Users\\bjw-0\\Downloads\\ABC_Localization_UNIFIED_v8\\AGENTS.md",
+      "bytes": 4469,
+      "sha256": "4b08114712b123e4ca437da502f649ef6c8c76201bc5b6a7568cba8a6b2e3c3e"
+    },
+    {
+      "path": "C:\\Users\\bjw-0\\Downloads\\ABC_Localization_UNIFIED_v8\\configs\\evaluation_v2.yaml",
+      "bytes": 7940,
+      "sha256": "5cea0700411d9b9804a136c59d725f06257dae5aa407d855bb2b1b5bb1c126fb"
+    },
+    {
+      "path": "C:\\Users\\bjw-0\\Downloads\\ABC_Localization_UNIFIED_v8\\manifest\\filemap.json",
+      "bytes": 339054,
+      "sha256": "bb7251de89d25c4333baa017f4a2fad6604c37a9d1087e82b8ea0689683510ec"
+    },
+    {
+      "path": "C:\\Users\\bjw-0\\Downloads\\ABC_Localization_UNIFIED_v8\\manifest\\result_and_model_index.csv",
+      "bytes": 241018,
+      "sha256": "deeecc091f8acb532706f37d2f507368cdcd5282e48e33990c40992ada544768"
+    },
+    {
+      "path": "C:\\Users\\bjw-0\\Downloads\\ABC_Localization_UNIFIED_v8\\optimization_audit\\kitti_candidate_validation\\FINAL_READINESS.json",
+      "bytes": 14068,
+      "sha256": "94cb31ff3e001c108ae6d7031c056d392bb813b01f14792f4d336f0085890602"
+    },
+    {
+      "path": "C:\\Users\\bjw-0\\Downloads\\ABC_Localization_UNIFIED_v8\\optimization_audit\\kitti_candidate_validation\\head_training_class_exposure.json",
+      "bytes": 15463,
+      "sha256": "906f42a501b438a42e8bcb216b475579fd3b6342ca2f96aafad3d606da75b77b"
+    },
+    {
+      "path": "C:\\Users\\bjw-0\\Downloads\\ABC_Localization_UNIFIED_v8\\optimization_audit\\kitti_candidate_validation\\prediction_domain_audit.json",
+      "bytes": 3841,
+      "sha256": "acc79288248f69eaaaf25d3b1ac7f446113b8de643808b00415835343d17df19"
+    },
+    {
+      "path": "E:\\Project11\\01_Projects\\Reliability-First-AI-Systems\\original_v13\\AI_Reliability_Revision_v13\\full_v13\\results\\external_status.json",
+      "bytes": 1427,
+      "sha256": "3ffd7b46572e4950e5125f60ebb4e4d3d9043d0ea395011bbe14bc6b386d1987"
+    },
+    {
+      "path": "E:\\Project11\\01_Projects\\Reliability-First-AI-Systems\\repo\\experiments\\cause_recovery_v9.py",
+      "bytes": 20417,
+      "sha256": "e3275ee300df7bc10a9c0495d8a2579d1db817d3b18fa2309d7e43060e39b507"
+    },
+    {
+      "path": "E:\\Project11\\01_Projects\\Reliability-First-AI-Systems\\repo\\experiments\\cause_mix_v12.py",
+      "bytes": 23737,
+      "sha256": "ee1cff15709e99d3202fba2fffd38408837076046fd7f467b80454c340f12172"
+    },
+    {
+      "path": "E:\\Project11\\01_Projects\\Reliability-First-AI-Systems\\repo\\experiments\\cause_mix_v13.py",
+      "bytes": 10854,
+      "sha256": "184b9bc1439bb49dd72d6b76932c1fbbc54a63b5bf0790c159add35748cecbc2"
+    },
+    {
+      "path": "C:\\Users\\bjw-0\\Downloads\\ABC_Localization_UNIFIED_v8\\work\\pretrained\\yolov8n.pt",
+      "bytes": 6549796,
+      "sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36"
+    },
+    {
+      "path": "E:\\datasets\\image\\bdd100k\\labels\\bdd100k_labels_images_train.json",
+      "bytes": 1451202234,
+      "sha256": "c1998792e385fd79213187576ca07d5249563d0ab83ae976688ad60668baca9e"
+    },
+    {
+      "path": "E:\\datasets\\image\\bdd100k\\labels\\bdd100k_labels_images_val.json",
+      "bytes": 208257864,
+      "sha256": "c835be652f0c002897be51e74deedd16a1dcee0b7230f19c0456fba772f694af"
+    }
+  ],
+  "not_established": [
+    "Historical BDD100K usage disjointness",
+    "Frozen real-data v13 correction-head compatibility",
+    "Official end-to-end allocator+NMS performance",
+    "Real recovery logging propensities and support"
+  ],
+  "repository_or_dataset_modified": false
+}

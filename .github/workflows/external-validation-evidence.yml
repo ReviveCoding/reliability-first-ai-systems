@@ -1,0 +1,27 @@
+name: External validation evidence
+
+on:
+  push:
+    branches: [main, research/external-validation-v1]
+    tags: ['v*']
+  pull_request:
+    paths:
+      - 'external_validation/**'
+      - 'tests/test_recovery_log_contract.py'
+      - '.github/workflows/external-validation-evidence.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  frozen-evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify archived pilot evidence without inference
+        run: python external_validation/check_evidence.py

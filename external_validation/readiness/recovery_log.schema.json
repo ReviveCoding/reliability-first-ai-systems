@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Observed recovery decision with behavior-policy probabilities",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source_system",
+    "source_event_id",
+    "episode_id",
+    "decision_id",
+    "decision_timestamp",
+    "context_before_action",
+    "available_actions",
+    "logged_action",
+    "logging_policy_version",
+    "logging_policy_sha256",
+    "logging_probabilities",
+    "logged_action_propensity",
+    "action_started_at",
+    "outcome_observed_at",
+    "outcome_status",
+    "safe_completion",
+    "harm",
+    "cost",
+    "cost_unit",
+    "provenance"
+  ],
+  "properties": {
+    "provenance": {
+      "const": "real_logged"
+    },
+    "source_system": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "episode_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "decision_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "decision_timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|[+-][0-9]{2}:[0-9]{2})$"
+    },
+    "context_before_action": {
+      "type": "object"
+    },
+    "available_actions": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "logged_action": {
+      "type": "string",
+      "minLength": 1
+    },
+    "logging_policy_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "logging_policy_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "logging_probabilities": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    "logged_action_propensity": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 1
+    },
+    "action_started_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|[+-][0-9]{2}:[0-9]{2})$"
+    },
+    "outcome_observed_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time",
+      "pattern": "(Z|[+-][0-9]{2}:[0-9]{2})$"
+    },
+    "outcome_status": {
+      "enum": [
+        "observed",
+        "pending",
+        "censored"
+      ]
+    },
+    "safe_completion": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "harm": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "cost": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "cost_unit": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "$comment": "Schema success alone does not prove authentic real provenance or off-policy support. Apply recovery_log_validation_requirements.json, including cross-field and temporal checks.",
+  "oneOf": [
+    {
+      "properties": {
+        "outcome_status": {
+          "const": "observed"
+        },
+        "outcome_observed_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|[+-][0-9]{2}:[0-9]{2})$"
+        },
+        "safe_completion": {
+          "type": "boolean"
+        },
+        "harm": {
+          "type": "boolean"
+        },
+        "cost": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    {
+      "properties": {
+        "outcome_status": {
+          "const": "pending"
+        },
+        "outcome_observed_at": {
+          "type": "null"
+        },
+        "safe_completion": {
+          "type": "null"
+        },
+        "harm": {
+          "type": "null"
+        },
+        "cost": {
+          "type": "null"
+        }
+      }
+    },
+    {
+      "properties": {
+        "outcome_status": {
+          "const": "censored"
+        },
+        "outcome_observed_at": {
+          "type": "null"
+        },
+        "safe_completion": {
+          "type": "null"
+        },
+        "harm": {
+          "type": "null"
+        },
+        "cost": {
+          "type": "null"
+        }
+      }
+    }
+  ]
+}

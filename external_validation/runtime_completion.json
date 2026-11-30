@@ -1,0 +1,13 @@
+{
+  "captured_utc": "2026-11-30T14:41:27Z",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "uv": "uv 0.12.7 (x86_64-unknown-linux-gnu)",
+  "environment": "/tmp/rfas-external-validation-v1/venv",
+  "cache": "/tmp/rfas-external-validation-v1/cache",
+  "owned_workload_processes_remaining": [],
+  "owned_endpoint_18765_listening": false,
+  "other_processes_changed": false,
+  "models_sources_and_raw_evidence_retained": true,
+  "note": "Read-only check after both pilot parent processes returned exit code zero; only the runner-owned server was terminated by its finally block."
+}

@@ -1,0 +1,30 @@
+{
+  "environment": {
+    "root": "/tmp/rfas-external-validation-v1",
+    "reason": "E: filesystem rejects uv lock persistence; source/model/artifacts remain on E:"
+  },
+  "agentdojo": {
+    "repository": "https://github.com/ethz-spylab/agentdojo",
+    "revision": "089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+    "source_archive_url": "https://codeload.github.com/ethz-spylab/agentdojo/zip/089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+    "archive_sha256": "b1cbd20962cca3dafb9317a4117db65cd61a56c7f480ff0df2357d3f6c77849c",
+    "license": "MIT"
+  },
+  "model": {
+    "path": "/mnt/e/Project11/03_Models/gguf/G1/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "filename": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "size_bytes": 1117320736,
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+  },
+  "llama_cpp": {
+    "archive": "/mnt/e/Project11/06_Environments/tools/llama.cpp/b6500/llama-b6500-bin-ubuntu-x64.zip",
+    "archive_sha256": "716803084e565fe779bc2d01ea576c418be141f8fabac97509bc6d7c3cd786b2",
+    "build": "b6500",
+    "servers": [
+      {
+        "path": "/mnt/e/Project11/01_Projects/Reliability-First-AI-Systems/external-validation/.external_runtime/llama/build/bin/llama-server",
+        "sha256": "cf1c1bc1140d1c041810c9444b80d52450aa32fccae052e52cf8cb2786cd102d"
+      }
+    ]
+  }
+}

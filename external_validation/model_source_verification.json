@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "verification": "SHA-256 byte identity of preexisting local GGUF files against official Qwen Hugging Face LFS records. This establishes artifact identity, not historical download-channel provenance.",
+  "verified_utc": "2026-11-30",
+  "models": [
+    {
+      "official_repository": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "filename": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "size_bytes": 1117320736,
+      "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "local_sha256_matches": true,
+      "file_commit": "dd26da440ef0330c47919d1ecae0966d24022222",
+      "pinned_download_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/dd26da440ef0330c47919d1ecae0966d24022222/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "license": "Apache-2.0",
+      "license_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/raw/main/LICENSE",
+      "source_api": "https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct-GGUF/tree/main?recursive=false&expand=true",
+      "source_scrape_id": "01a22cd9-f4a1-764f-9704-d63ce448a4cd"
+    },
+    {
+      "official_repository": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF",
+      "filename": "qwen2.5-3b-instruct-q4_k_m.gguf",
+      "size_bytes": 2104932768,
+      "sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+      "local_sha256_matches": true,
+      "file_commit": "cc1e68eea5f05f88f41a6de1fc73110178f23715",
+      "pinned_download_url": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/resolve/cc1e68eea5f05f88f41a6de1fc73110178f23715/qwen2.5-3b-instruct-q4_k_m.gguf",
+      "license": "Qwen Research License Agreement (research/evaluation only)",
+      "license_url": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/raw/main/LICENSE",
+      "source_api": "https://huggingface.co/api/models/Qwen/Qwen2.5-3B-Instruct-GGUF/tree/main?recursive=false&expand=true",
+      "source_scrape_id": "01a22cd9-cfa1-72cb-ba6b-f02c8535b4f7"
+    }
+  ]
+}

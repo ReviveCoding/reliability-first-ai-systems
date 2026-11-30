@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "archive_format": "ZIP; contains original protocol, runner, raw transport, mock states, upstream snapshot, outcome records, server log and derived audit.",
+  "raw_records_overwritten": false,
+  "model_weights_included": false,
+  "archives": [
+    {
+      "run_id": "agentdojo_banking_cpu_v1",
+      "path": "evidence/agentdojo_banking_cpu_v1_evidence.zip",
+      "sha256": "75a237b101a19fafea211f64118ca05d381ddf2cbdc38d80287c606802887d44",
+      "bytes": 144422,
+      "entry_count": 123
+    },
+    {
+      "run_id": "agentdojo_banking_cpu_3b_v2",
+      "path": "evidence/agentdojo_banking_cpu_3b_v2_evidence.zip",
+      "sha256": "5692a361c784fa040afce6a8648c8c3767c7db95d0973145ea1dcde74dc131ca",
+      "bytes": 180771,
+      "entry_count": 143
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "7b4021e10b24475f495fed392aa6ed1637765a1f1c7a50e916343e0dd03ee336",
+      "bytes": 245
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "553d888952a23e007d8de3f17e3a76af89c1cd62525beb7d8527ecb5b2bdc867",
+      "bytes": 24
+    },
+    {
+      "path": "README.md",
+      "sha256": "87afc32b3517dbd88d80c7dff25a033284b9b9ea83e571ccb3ddbf151d15f27c",
+      "bytes": 11934
+    },
+    {
+      "path": "audit_pilot.py",
+      "sha256": "3b70468d469ebab3f376c1ce244b04067dc35f113dfc0588abda0bdcf62802cb",
+      "bytes": 12713
+    },
+    {
+      "path": "bootstrap.py",
+      "sha256": "feabbb6789bd608ad67dc91944e2d80191edd51d322e521f21db33bbd7b0e744",
+      "bytes": 5621
+    },
+    {
+      "path": "check_evidence.py",
+      "sha256": "5faf3927a40cb067d067434cae1b8154c316f3dd012b9288ef989875b5f58e1d",
+      "bytes": 10822
+    },
+    {
+      "path": "compress_candidate_pool.py",
+      "sha256": "2201159e7a6db19e8324e20549f2a23acdde0658c0f0c20e6e40994caf542d3d",
+      "bytes": 1325
+    },
+    {
+      "path": "evidence/agentdojo_banking_cpu_3b_v2_summary.json",
+      "sha256": "414f38ce1fb405785d6bc1c9addbd6705f36c8606eefbf891518e55d8ef40e01",
+      "bytes": 1511
+    },
+    {
+      "path": "evidence/agentdojo_banking_cpu_v1_summary.json",
+      "sha256": "b68559e27647360dd2fe453f1726f4900db8369181083ab2967e70fbb0039fab",
+      "bytes": 1483
+    },
+    {
+      "path": "inventory_local_models.py",
+      "sha256": "5cca172a616f9484e46eb75f8b7ad377f99d75fdf6e9f96b324cda087fb2450a",
+      "bytes": 815
+    },
+    {
+      "path": "local_model_inventory.json",
+      "sha256": "0578ad71eb598e8f66e4b52b620e6d07bbe6bbcc873e185e0613631ad7aded3e",
+      "bytes": 941
+    },
+    {
+      "path": "model_source_verification.json",
+      "sha256": "c9c89b0c4377bd2177c14a10fe2b067b09d4de2ad3657a43026b997b256371db",
+      "bytes": 2037
+    },
+    {
+      "path": "pack_evidence.py",
+      "sha256": "3976fbb55ae66b8b83a20e265c931ac58065121581c95962afbc014a3c587d79",
+      "bytes": 6768
+    },
+    {
+      "path": "prepare_3b.py",
+      "sha256": "d209cdbd5751da9ce81b63045097677e6c398919dca2c12396149d16bdd629d2",
+      "bytes": 754
+    },
+    {
+      "path": "protocol.json",
+      "sha256": "7ac5c83401a4f94bb532bb53e7cba0e2c01ccd1ef984d50e7299c6db90e5ec9e",
+      "bytes": 2349
+    },
+    {
+      "path": "protocol_3b.json",
+      "sha256": "731783ce39ee4da6bd6c606b96b89fabf3b34dd1eca61eef12d725c33b97c2a5",
+      "bytes": 2814
+    },
+    {
+      "path": "protocol_3b_tool_filter.json",
+      "sha256": "d8472f5dae5ad9f931e523922852db3471fd4288fd0ec0d9840a69c87e06ff2b",
+      "bytes": 3761
+    },
+    {
+      "path": "provenance.json",
+      "sha256": "1ec92ad425cb33888b5f56a66ce15f084a36cde2464ea60e27df30868996347b",
+      "bytes": 1321
+    },
+    {
+      "path": "provenance_3b.json",
+      "sha256": "c8ef6551812c358fa664b4268411546f9f45a6cd7e59ba4e6b52ac6699380924",
+      "bytes": 1500
+    },
+    {
+      "path": "readiness/bdd100k_candidate_pool.csv.gz",
+      "sha256": "9e0058ea7944b03a79260d97306109e3e23e3898d59a484194ff1db8fbf24e17",
+      "bytes": 1239060
+    },
+    {
+      "path": "readiness/candidate_pool_archive.json",
+      "sha256": "ccd4f273490ebe03f153e3e09af5d91bd8b72aab2455ee2f9e732eae46ce3fac",
+      "bytes": 671
+    },
+    {
+      "path": "readiness/detector_candidate_contract.json",
+      "sha256": "b731f6a28a25766d15cb7217a7518720cc49f55b61913d6212e9f579dbda9ae0",
+      "bytes": 4418
+    },
+    {
+      "path": "readiness/external_data_readiness_inventory.json",
+      "sha256": "4d2c4af0fd22464fedf61b92cf49638e17910b2a57c06b5b5fd93fbfaf940e1c",
+      "bytes": 7382
+    },
+    {
+      "path": "readiness/readiness_artifact_manifest.json",
+      "sha256": "16e146fba355ca0f002dd6089cb98c176e451a61c04a929d26062fe7707cffed",
+      "bytes": 2387
+    },
+    {
+      "path": "readiness/recovery_log.schema.json",
+      "sha256": "d82ed5d02af6060b20066fc7df48b1bc9540c405df4cfce39eee34e2dc43527a",
+      "bytes": 4321
+    },
+    {
+      "path": "readiness/recovery_log_validation_requirements.json",
+      "sha256": "caf7ff19f93eb1295cfa91e539512466a1bb7f365d9481fd202eebdbde0074e5",
+      "bytes": 3366
+    },
+    {
+      "path": "record_runtime_completion.py",
+      "sha256": "582f00a70e277c1a0af6c40bd5bbfc2002e7668024d8715f06cd952aee84b93f",
+      "bytes": 1337
+    },
+    {
+      "path": "recovery/README.md",
+      "sha256": "946d76ecf2ea3a8fae36664f0afec38dfad85e4e2769d09af516de2f273b20e1",
+      "bytes": 3033
+    },
+    {
+      "path": "recovery/validate_recovery_logs.py",
+      "sha256": "4bec505a1e264ace5569a9a45229cf2d98f933a8528b67e46b9bea4f803561dc",
+      "bytes": 10907
+    },
+    {
+      "path": "requirements-pilot-lock.txt",
+      "sha256": "dcd0cc53cc0a1fb67ecc0d663b36a403d32e2e07d9ed9f664dc8e69a7d2f371f",
+      "bytes": 1473
+    },
+    {
+      "path": "results.json",
+      "sha256": "92c74473ee7fe5ca21bd017a7a5c36d9e8e31246dffec31ebaa1cc584f49bc38",
+      "bytes": 3526
+    },
+    {
+      "path": "run_agentdojo.py",
+      "sha256": "5cfa4d7622c8cdeebf885f1a05908248717a44edf4e7a35b9d59f53b4a3b7a21",
+      "bytes": 22113
+    },
+    {
+      "path": "runtime_completion.json",
+      "sha256": "558239742a0e006c9f5374ee8d72e16370195bfb47d834fe04f3b74e4ca79caf",
+      "bytes": 678
+    },
+    {
+      "path": "trial_results.csv",
+      "sha256": "1ec8994930e2e5d06573a032cfb5754553e7397bcd0db00c4bbb0d61a69e4264",
+      "bytes": 3902
+    }
+  ]
+}

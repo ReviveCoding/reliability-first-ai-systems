@@ -1,0 +1,28 @@
+{
+  "release_tag": "v0.13.1-research-preview",
+  "status": "PASS",
+  "source_package": {
+    "filename": "AI_Reliability_Comprehensive_Technical_Report_External_Ready_EN_Package.zip",
+    "bytes": 5833797,
+    "sha256": "06c26bf793f844fc87c5367c9fbf38e37d4449e1c761fc72ba61bb628d4adb42"
+  },
+  "publication_package": {
+    "filename": "Reliability_First_AI_Systems_English_Report_Package_v0.13.1.zip",
+    "bytes": 5835892,
+    "sha256": "c402fb1925810b76ef46a64c6aa0b327e17bc603700b2e1642b4cfcbfb1c0da9",
+    "zip_crc": "PASS"
+  },
+  "validation_file": {
+    "filename": "AI_Reliability_Comprehensive_Technical_Report_External_Ready_EN_Validation.json",
+    "sha256": "48337985e2ec4f58d444478e475c3c9ae5a257a129c5d492a0e299fcfc6117cd"
+  },
+  "change": "Three validation file paths made relative; the associated checksum updated.",
+  "changed_members": [
+    "AI_Reliability_English_Report_Package/AI_Reliability_Comprehensive_Technical_Report_External_Ready_EN_Validation.json",
+    "AI_Reliability_English_Report_Package/SHA256SUMS.txt"
+  ],
+  "unchanged_regular_members": 35,
+  "verified_checksum_entries": 36,
+  "document_text_and_images_unchanged": true,
+  "docx_pdf_markdown_unchanged": true
+}

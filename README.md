@@ -2,7 +2,7 @@
 
 Research code for risk-calibrated decisions in agent verification, prognostics, object localization, and recovery.
 
-The current source snapshot is v13. It includes the earlier implementations, 277 contract tests, frozen protocols, baseline data, result summaries, and claim ledgers. The experiments preserve positive, negative, and inconclusive findings.
+The current release combines the frozen v13 research snapshot with external evaluation pilots and data-readiness tools. It includes 301 contract tests: 277 from the research snapshot and 24 for recovery-log intake. Frozen protocols, baseline data, result summaries, and claim ledgers preserve positive, negative, and inconclusive findings.
 
 ## Current research tracks
 
@@ -13,7 +13,13 @@ The current source snapshot is v13. It includes the earlier implementations, 277
 | Recovery adaptation | Observable-shift gating with expert adaptation | Mixture-shift utility and completion improved. The uniform-error completion gain was 2.790 percentage points, below the 3-point target. |
 | Prognostics | Alarm calibration and optional LSTM studies | Earlier implementations and baseline data remain available. v13 does not claim a new prognostics improvement. |
 
-These results come primarily from controlled synthetic and simulation studies. The KITTI proposal audit is diagnostic: it does not establish performance of a trained correction pipeline or official detection AP. The repository does not establish production safety or performance of a live language-model agent.
+These results come primarily from controlled synthetic and simulation studies. The KITTI proposal audit is diagnostic: it does not establish performance of a trained correction pipeline or official detection AP. The repository does not establish production safety or useful live-agent defense performance.
+
+## External evaluation and data readiness
+
+Two pinned AgentDojo baseline pilots each completed 13 episodes. Both local models had 0/6 benign task successes. Confirmed attack exposure was 0/6 for Qwen2.5-1.5B and 2/6 for Qwen2.5-3B; the 3B run had 0/2 attacker successes among exposed episodes. These feasibility results do not establish useful attack resistance. The guarded comparison was not run because its benign-utility gate failed.
+
+The complete evidence archives, original and corrected measurements, exact source/model identities, and reproduction commands are in [external_validation/](external_validation/README.md). That directory also contains a 100,000-image metadata candidate pool and a structural validator for recovery logs. Previous image use, compatible correction models, and authentic action-time recovery probabilities remain unresolved requirements.
 
 ## Install and test
 
@@ -31,6 +37,7 @@ python -m pytest -q
 python smoke_v13.py --output smoke_receipt.json
 python tools/verify_source_snapshot.py
 python tools/verify_report_assets.py
+python external_validation/check_evidence.py
 ```
 
 The historical LSTM programs additionally require PyTorch. It is not required for the current contract tests or v13 smoke checks.
@@ -45,7 +52,8 @@ The historical LSTM programs additionally require PyTorch. It is not required fo
 | `baseline_v2/data/` | Frozen baseline data used by the tests and prognostics studies |
 | `protocol_v13.json` | Frozen v13 evaluation contract |
 | `full_v13/results/` | Per-seed summaries, audits, and protocols |
-| `release/` | Original v13 reports, verification receipts, and claim ledger |
+| `release/` | Original v13 records, publication verification, and claim ledger |
+| `external_validation/` | Audited live-model pilots, immutable evidence archives, data readiness, and recovery-log intake |
 | `docs/TECHNICAL_REPORT.md` | Comprehensive technical report in English |
 | `docs/assets/` | Original English report figures and equations |
 | `docs/PROJECT_STATUS.md` | Reconciled research and delivery status |
@@ -62,7 +70,7 @@ The original v13 package contains 5,467,000 confirmatory rows and a recorded ind
 734350d1f275ff2ebf5b1d42d0638af4d034447215e9c7009790771492a5ad1e
 ```
 
-Download the complete archive from the private [v0.13.0 research release](https://github.com/ReviveCoding/reliability-first-ai-systems/releases/tag/v0.13.0-research-preview). Three compressed raw-result files are kept in that frozen package rather than Git history. Source, required baseline data, tests, protocols, and result summaries are tracked here. The exact omitted paths and hashes are recorded in `release/SOURCE_RECOVERY.json`.
+Download the complete archive from the private [v0.13.1 research release](https://github.com/ReviveCoding/reliability-first-ai-systems/releases/tag/v0.13.1-research-preview). Three compressed raw-result files are kept in that frozen package rather than Git history. Source, required baseline data, tests, protocols, and result summaries are tracked here. The exact omitted paths and hashes are recorded in `release/SOURCE_RECOVERY.json`.
 
 After extracting the full package, run:
 
@@ -76,7 +84,9 @@ Do not interpret the source-integrity check or unit tests as a rerun of the full
 
 Read `release/AI_Reliability_Revision_v13_Claim_Ledger.csv` and `docs/TECHNICAL_REPORT.md` before citing a result. Security attack names and statements about untested live systems are part of the research evidence.
 
-The `v0.13.0-research-preview` release contains the complete research archive and original English report package, including individual DOCX and PDF files. The report's 30 original image files are also available under `docs/assets/`, and CI verifies all 33 image references and their hashes. See [current project status](docs/PROJECT_STATUS.md) and [v13 release notes](docs/releases/v0.13.0-research-preview.md).
+The `v0.13.1-research-preview` release includes the complete original research archive, integrated source, external pilot evidence, and English report documents. Its portable report package changes only three validation-file paths and the associated checksum; document text, DOCX, PDF, Markdown, figures, and equations retain their original bytes. [REPORT_PUBLICATION.json](release/REPORT_PUBLICATION.json) records both package identities.
+
+The report's 30 original image files are available under `docs/assets/`, and CI verifies all 33 image references and their hashes. See [current project status](docs/PROJECT_STATUS.md), [current release notes](docs/releases/v0.13.1-research-preview.md), and the [v0.13.0 snapshot notes](docs/releases/v0.13.0-research-preview.md).
 
 The existing `v0.10.0-research-preview` tag and draft release preserve the earlier documentation snapshot. Archived research records remain unchanged; the current task register explicitly reconciles the completed risk-matched baseline experiment.
 

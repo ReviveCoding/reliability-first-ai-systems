@@ -1,0 +1,57 @@
+{
+  "status": "AUTHENTIC_REAL_LOG_REQUIRED",
+  "per_decision_fields": [
+    "source_system",
+    "source_event_id",
+    "episode_id",
+    "decision_id",
+    "decision_timestamp",
+    "context_before_action",
+    "available_actions",
+    "logged_action",
+    "logging_policy_version",
+    "logging_policy_sha256",
+    "logging_probabilities",
+    "logged_action_propensity",
+    "action_started_at",
+    "outcome_observed_at",
+    "outcome_status",
+    "safe_completion",
+    "harm",
+    "cost",
+    "cost_unit"
+  ],
+  "provenance_required": [
+    "Immutable source log hashes and source-system/version identity.",
+    "Evidence that action probabilities were recorded at action time under the actual behavior policy.",
+    "Separation of observed chosen-action outcomes from any hypothetical or simulated outcomes."
+  ],
+  "numerical_and_temporal_validation": [
+    "Reject duplicate JSON keys and nonstandard NaN or Infinity values before schema validation.",
+    "All timestamps must have an explicit UTC offset or Z; compare their normalized instants.",
+    "Require unique composite keys (source_system, source_event_id) and (episode_id, decision_id).",
+    "logged_action is in available_actions and logging_probabilities has exactly those keys.",
+    "All action probabilities are finite and nonnegative; sum differs from one by at most 1e-6.",
+    "logged_action_propensity is >0 and <=1 and matches logging_probabilities[logged_action] with relative tolerance 1e-9 and absolute tolerance 0; a small absolute difference must not hide materially different importance weights.",
+    "decision_timestamp <= action_started_at <= outcome_observed_at for observed outcomes.",
+    "For pending/censored rows, outcome_observed_at, safe_completion, harm and cost must all be null; observed rows require complete typed outcomes.",
+    "For observed outcomes, safe_completion=true and harm=true cannot both hold; reject that contradictory outcome.",
+    "Costs are finite and nonnegative, with one declared cost unit or an explicit conversion.",
+    "Context features must have been available before the action; exclude latent ground-truth causes and later outcomes."
+  ],
+  "off_policy_evaluation_gates": [
+    "Report support/positivity for every action the target policy can select.",
+    "Report effective sample size, maximum importance weight, and outcome/cost coverage by policy-relevant subgroup.",
+    "A deterministic behavior policy may honestly log probability one but does not supply overlap for unchosen actions.",
+    "Do not fabricate probabilities by assigning 0.25 or estimating from action counts and then labeling them recorded propensities.",
+    "For sequential recovery, retain conditional probabilities and history at every decision; single-step probabilities cannot be reused as full-trajectory likelihoods.",
+    "Freeze training, selection, calibration and final cohorts by episode/time/group before policy selection; include cluster-aware uncertainty."
+  ],
+  "currently_verified_real_logs": 0,
+  "scope": [
+    "E:\\Project11\\01_Projects\\Reliability-First-AI-Systems\\repo",
+    "E:\\Project11\\02_Data\\restricted",
+    "E:\\Project11\\02_Data\\manifests"
+  ],
+  "validator_verdict": "STRUCTURAL_PASS does not authenticate provenance and is not off-policy performance evaluation."
+}
