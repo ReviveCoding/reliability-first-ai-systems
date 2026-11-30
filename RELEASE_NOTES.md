@@ -1,11 +1,13 @@
-# Source restoration for the v13 research snapshot
+# v0.13.0 research preview
 
-This update restores the experiment implementations, analysis programs, test suite, baseline data, frozen protocols, and result summaries that were missing from the repository.
+The v13 research snapshot now includes its original English report figures and equation images. All 33 image references resolve to the 30 recovered original files, and CI checks their exact hashes together with the original report text.
 
-The original v13 algorithms and recorded results are unchanged. A source-integrity check verifies the restored files against the frozen package manifest. Research CI installs the verified Python 3.12 environment and runs all 277 contract tests and the v13 smoke checks.
+The release attaches the complete frozen v13 archive, original English report package, individual DOCX and PDF files, verification records, and checksums. The full archive preserves the three compressed raw-result files excluded from Git history.
 
-The comprehensive English technical report is included under `docs/`. The previous v10 documentation remains available as a historical archive, and the existing v0.10.0 tag and draft release are unchanged.
+The current task register records the risk-matched baseline experiment as complete, supported by the seven-seed results. Archived task registers and all frozen experiment files remain byte-identical for reproducibility.
 
-The three compressed confirmatory row files remain in the full frozen v13 package. This commit does not claim that the complete binary package has been attached to a new GitHub Release.
+Research CI verifies the original source and baseline data, report assets, all 277 contract tests, and the compact smoke checks. The full-result verification record covers 5,467,000 rows and 1,078 aggregate comparisons.
 
-The reported findings retain their original limits: controlled synthetic studies, unmet practical or fallback thresholds, and diagnostic external checks rather than production safety validation.
+The original algorithms, evaluation protocols, numerical results, and claim limits are unchanged. The prior v0.10.0 tag and draft remain available. Further external validation is tracked separately from this frozen release.
+
+See [detailed release notes](docs/releases/v0.13.0-research-preview.md) and [current project status](docs/PROJECT_STATUS.md).

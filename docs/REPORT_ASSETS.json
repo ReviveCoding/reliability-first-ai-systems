@@ -1,0 +1,162 @@
+{
+  "source_package": "AI_Reliability_Comprehensive_Technical_Report_External_Ready_EN_Package.zip",
+  "source_package_bytes": 5833797,
+  "source_package_sha256": "06c26bf793f844fc87c5367c9fbf38e37d4449e1c761fc72ba61bb628d4adb42",
+  "markdown_sha256": "6bcb8a24391165cb77f5f7c27989230400992a33f878ebe0e375b738b67ca16e",
+  "image_placements": 33,
+  "unique_image_files": 30,
+  "figure_files": 12,
+  "equation_files": 18,
+  "assets": [
+    {
+      "path": "assets/equations/eq_03.png",
+      "bytes": 3704,
+      "sha256": "71c67dba4f950df3e56cd79e11fe5016e41496962d85a54d8ca3290983bc1d2b"
+    },
+    {
+      "path": "assets/equations/eq_04.png",
+      "bytes": 6323,
+      "sha256": "9fc90d8b9b8898fbb54c66fb9d93542dbd752a4e4052339572ea405edbe8769a"
+    },
+    {
+      "path": "assets/equations/eq_05.png",
+      "bytes": 7736,
+      "sha256": "8c88dafef59d95c0f3265e0356ad99062ce086e36a3ea51c47f62af0bcd846ab"
+    },
+    {
+      "path": "assets/equations/eq_06.png",
+      "bytes": 9420,
+      "sha256": "7c517e99b3b7c1e582171d49928294b38ccb6fafdd715ef527ad68d759ef9d92"
+    },
+    {
+      "path": "assets/equations/eq_07.png",
+      "bytes": 13857,
+      "sha256": "765f6f864b12a9739690f3c9de1102df4b3bf8e99827ac1ea3ae2275bda9bf02"
+    },
+    {
+      "path": "assets/equations/eq_08.png",
+      "bytes": 14097,
+      "sha256": "d4a132372e6d89b342ec754bcad758c07b814ea67cf12b9f0a9fe2349b5b737b"
+    },
+    {
+      "path": "assets/equations/eq_09.png",
+      "bytes": 5739,
+      "sha256": "350d1acf2b9ad849d15255adecd7708ef0daed146983e454a3a42f14733df2c8"
+    },
+    {
+      "path": "assets/equations/eq_10.png",
+      "bytes": 8465,
+      "sha256": "5954595ee70b4a521eef89e1777a71930c026ac7b05a8217a08812585f9f7db7"
+    },
+    {
+      "path": "assets/equations/eq_11.png",
+      "bytes": 9224,
+      "sha256": "5722cd95cb3dcfc3d93406bb6f424a66474213807bfa89a4bfccbda59ed1bc9c"
+    },
+    {
+      "path": "assets/equations/eq_12.png",
+      "bytes": 8315,
+      "sha256": "ab91677dc926b84ba74f058a89996eed623ac56debbbd928479a979fb1f0882f"
+    },
+    {
+      "path": "assets/equations/eq_13.png",
+      "bytes": 10332,
+      "sha256": "800604a52fa9881481afded2671c74550eabef6bc4b4ad31262551fe8f4026a6"
+    },
+    {
+      "path": "assets/equations/eq_14.png",
+      "bytes": 6816,
+      "sha256": "85d7debdb1254a4d2b1227e3029cfec0bbe82192756703a8e93e69d225938ce4"
+    },
+    {
+      "path": "assets/equations/eq_15.png",
+      "bytes": 6466,
+      "sha256": "baa8de7251c19da04c3f46e2bedb88b6541244d94bb54dc0cea523b943b256bd"
+    },
+    {
+      "path": "assets/equations/eq_16.png",
+      "bytes": 6528,
+      "sha256": "d6160f45e23bfc6bbdb24f7fe6b81af0057bd35952ee57ec3a75fb9a19663eaa"
+    },
+    {
+      "path": "assets/equations/eq_17.png",
+      "bytes": 6181,
+      "sha256": "9eeb6bc8b9522774b49f338070243a24a49761b9f3872eee92c7b0404bbe2395"
+    },
+    {
+      "path": "assets/equations/eq_18.png",
+      "bytes": 7308,
+      "sha256": "a1347ff035bb1cc2075e4fdf271c0c31654d9897196c600655b09eedbf9244a3"
+    },
+    {
+      "path": "assets/equations/eq_19.png",
+      "bytes": 16031,
+      "sha256": "283b77453e5279d432e4c9050da2ca852c0d855413b39a35732ead79d72d14e6"
+    },
+    {
+      "path": "assets/equations/eq_20.png",
+      "bytes": 17521,
+      "sha256": "3362cd5132d4be55a9694b29d32e262e87d04ce9a20f56906471585f431aa327"
+    },
+    {
+      "path": "assets/figures/fig01_reliability_framework.png",
+      "bytes": 125078,
+      "sha256": "748eb87dec3bf16332e76817a3439834fd3898deab98e976f2e0856337d42d83"
+    },
+    {
+      "path": "assets/figures/fig02_research_phases.png",
+      "bytes": 102622,
+      "sha256": "870dec6c482269c3777b7d3a00a76d504c213c9195166708bec6680eac6f3ef0"
+    },
+    {
+      "path": "assets/figures/fig03_agent_control_architecture.png",
+      "bytes": 178645,
+      "sha256": "38dc5722b7431ca7731f9e94b0b491fa158c042647a22f1d2e0f68da0f7c4a01"
+    },
+    {
+      "path": "assets/figures/fig04_agent_control_results.png",
+      "bytes": 85047,
+      "sha256": "b3da11b4a976ffb57211086792e42c44cf0189311285675812fc2c778bdd68ef"
+    },
+    {
+      "path": "assets/figures/fig05_maintenance_tradeoff.png",
+      "bytes": 139214,
+      "sha256": "674bde2444a3653ce7515d8fb5e634c5dd6299994f19c9e321ef06a371307fa8"
+    },
+    {
+      "path": "assets/figures/fig06_localization_frontier.png",
+      "bytes": 110886,
+      "sha256": "497cbd9322269816826ac7a85b71868e148e8ca0dd693cee3a5d128f26f65e10"
+    },
+    {
+      "path": "assets/figures/fig07_kitti_proposal_bottleneck.png",
+      "bytes": 105529,
+      "sha256": "3468238f991b519a8b51c5f4a7c45961b3e0a94be7668e571254096854768171"
+    },
+    {
+      "path": "assets/figures/fig08_recovery_shift_architecture.png",
+      "bytes": 144427,
+      "sha256": "db45df326a1f721ced64ff93d7af9d349efb4b3bf83dce0b476d53babead9db5"
+    },
+    {
+      "path": "assets/figures/fig09_recovery_results.png",
+      "bytes": 128378,
+      "sha256": "6f4752797a6e7cd492018c6d67319b8cb117201d65676bb09123bb324d46b08b"
+    },
+    {
+      "path": "assets/figures/fig10_claim_evidence_hierarchy.png",
+      "bytes": 99620,
+      "sha256": "15f9f882ffbd67b2d16b8ccff74658fbc76a0532bdd520868aa6198e7fd5105a"
+    },
+    {
+      "path": "assets/figures/fig11_research_maturity.png",
+      "bytes": 107580,
+      "sha256": "48b8431aab85d1c60e9a6406c08a838677ca0be868b512075faa61ea2bdece3d"
+    },
+    {
+      "path": "assets/figures/fig12_system_architecture.png",
+      "bytes": 206244,
+      "sha256": "70691482c4ad82c75594c814920eb479ad1697dd4707aa338c1fddd1274f0465"
+    }
+  ]
+}

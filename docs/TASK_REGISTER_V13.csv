@@ -1,0 +1,14 @@
+priority,task,status,archived_status,evidence,status_as_of
+P0,C-Mix remove regime-label activation,COMPLETE,COMPLETE,label-free shift score; 7/7 mixture activation and 0 non-mixture activations,2026-11-30
+P0,A define mean and max-seed fallback limits,COMPLETE,COMPLETE,mean<=3% and max<=5% preregistered in v13,2026-11-30
+P0,ABC separate safety deployment and scientific promotion,COMPLETE,COMPLETE,distinct safety_deployed and science_deployed arms,2026-11-30
+P0,C-Mix rename method to shift-gated expert adaptation,COMPLETE,COMPLETE,v13 report and limitations,2026-11-30
+P1,A receipt-stratified program-3 qualification,COMPLETE,COMPLETE,program 3 qualified 7/7; fallback tail remained,2026-11-30
+P1,ABC risk-matched scalar baseline,COMPLETE,IN_PROGRESS,Seven-seed run complete; full_v13/results/abc/per_seed.csv; release/AI_Reliability_Revision_v13_Verification_Receipt.json,2026-11-30
+P1,ABC proposal oracle audit,COMPLETE,COMPLETE,KITTI CAL diagnostic completed,2026-11-30
+P1,C-Mix partial activation and completion-first selector,COMPLETE,COMPLETE,weights evaluated; full weight selected in all active cells,2026-11-30
+P1,ABC variable-object allocator,COMPLETE,COMPLETE,conservative DP implemented and tested through 40 objects,2026-11-30
+P2,KITTI frozen proposal E1,PARTIAL_DIAGNOSTIC,PARTIAL_DIAGNOSTIC,COCO YOLOv8n headroom only; trained KITTI proposals unavailable,2026-11-30
+P2,A receipt corruption benchmark,COMPLETE,COMPLETE,integrity and semantic attacks evaluated,2026-11-30
+P2,C-Mix real logging pilot,BLOCKED_EXTERNAL_ASSET,BLOCKED_EXTERNAL_ASSET,no propensity-bearing real logs,2026-11-30
+P2,ABC NMS and missing-detection E2-E3,BLOCKED_EXTERNAL_ASSET,BLOCKED_EXTERNAL_ASSET,no compatible trained detector/correction pipeline,2026-11-30

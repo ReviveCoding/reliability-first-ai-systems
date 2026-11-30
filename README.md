@@ -30,6 +30,7 @@ python -m pip install -r requirements-v4-lock.txt
 python -m pytest -q
 python smoke_v13.py --output smoke_receipt.json
 python tools/verify_source_snapshot.py
+python tools/verify_report_assets.py
 ```
 
 The historical LSTM programs additionally require PyTorch. It is not required for the current contract tests or v13 smoke checks.
@@ -46,6 +47,9 @@ The historical LSTM programs additionally require PyTorch. It is not required fo
 | `full_v13/results/` | Per-seed summaries, audits, and protocols |
 | `release/` | Original v13 reports, verification receipts, and claim ledger |
 | `docs/TECHNICAL_REPORT.md` | Comprehensive technical report in English |
+| `docs/assets/` | Original English report figures and equations |
+| `docs/PROJECT_STATUS.md` | Reconciled research and delivery status |
+| `docs/TASK_REGISTER_V13.csv` | Current task status with archived-status provenance |
 | `docs/ARCHIVE_V10_README.md` | Previous documentation-only archive description |
 
 The versioned source and historical reports are preserved as research records. Instructions in older README files refer to their corresponding historical packages.
@@ -58,7 +62,7 @@ The original v13 package contains 5,467,000 confirmatory rows and a recorded ind
 734350d1f275ff2ebf5b1d42d0638af4d034447215e9c7009790771492a5ad1e
 ```
 
-Three compressed raw-result files are kept in that frozen package rather than Git history. Source, required baseline data, tests, protocols, and result summaries are tracked here. The exact omitted paths and hashes are recorded in `release/SOURCE_RECOVERY.json`.
+Download the complete archive from the private [v0.13.0 research release](https://github.com/ReviveCoding/reliability-first-ai-systems/releases/tag/v0.13.0-research-preview). Three compressed raw-result files are kept in that frozen package rather than Git history. Source, required baseline data, tests, protocols, and result summaries are tracked here. The exact omitted paths and hashes are recorded in `release/SOURCE_RECOVERY.json`.
 
 After extracting the full package, run:
 
@@ -72,7 +76,9 @@ Do not interpret the source-integrity check or unit tests as a rerun of the full
 
 Read `release/AI_Reliability_Revision_v13_Claim_Ledger.csv` and `docs/TECHNICAL_REPORT.md` before citing a result. Security attack names and statements about untested live systems are part of the research evidence.
 
-The existing `v0.10.0-research-preview` tag and draft release preserve the earlier documentation snapshot. The v13 source restoration is recorded in later commits and does not retag that historical release.
+The `v0.13.0-research-preview` release contains the complete research archive and original English report package, including individual DOCX and PDF files. The report's 30 original image files are also available under `docs/assets/`, and CI verifies all 33 image references and their hashes. See [current project status](docs/PROJECT_STATUS.md) and [v13 release notes](docs/releases/v0.13.0-research-preview.md).
+
+The existing `v0.10.0-research-preview` tag and draft release preserve the earlier documentation snapshot. Archived research records remain unchanged; the current task register explicitly reconciles the completed risk-matched baseline experiment.
 
 ## Access and redistribution
 
