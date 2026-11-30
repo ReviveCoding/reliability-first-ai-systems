@@ -1,0 +1,12 @@
+{
+  "version": "v13-bottleneck-fix",
+  "development_seeds": [1801, 1807, 1811],
+  "confirmation_seeds": [1901, 1907, 1913, 1931, 1933, 1949, 1951],
+  "tracks": {
+    "A": "receipt-stratified program-3 branch plus mean and max-seed fallback constraints",
+    "ABC": "risk-matched scalar frontier and separation of safety deployment from scientific promotion",
+    "C_Mix": "label-free shift-score activation with partially mixed expert policies"
+  },
+  "test_policy": "No confirmatory threshold, family, receipt stratum, or deployment-rule changes after test access.",
+  "external_policy": "Real KITTI proposal audit is reported separately and cannot replace the synthetic confirmation."
+}

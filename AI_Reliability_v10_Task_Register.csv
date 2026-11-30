@@ -1,0 +1,40 @@
+Task_ID,Workstream,Stage,Task,Depends_On,Primary_Output,Required_Test,Go_NoGo,Priority,Status
+V10-000,Shared,0,Freeze v9 tag and create v10 worktrees,,git tags and worktrees,clean status and v9 hash match,All pass,P0,COMPLETED_ARCHIVE_FREEZE_NO_GIT
+V10-001,Shared,0,Create protocol_v10.json and seed registry,V10-000,protocol and split registry,protocol hash and leakage guard,All pass,P0,COMPLETED
+V10-002,Shared,0,Implement common result schema and status enum,V10-001,schema module,schema contract tests,All pass,P0,COMPLETED
+V10-003,Shared,0,Replay v9 baselines in v10 environment,V10-000,baseline replay receipt,metric tolerance checks,All pass,P0,COMPLETED
+A-100,A,1,Implement source integrity signal generator,V10-002,source evidence module,weak-medium-strong tier audit,AUC and overlap in target range,P1,COMPLETED
+A-110,A,1,Implement content-safe hard rules,A-100,program constraints,source fail blocks refresh-only,All pass,P0,COMPLETED
+A-120,A,1,Implement conditional source-then-refresh plan,A-110,new terminal program,state-machine contract tests,All pass,P0,COMPLETED
+A-130,A,1,Implement cross-fitted DR outcome models,A-120,policy learner,propensity and cross-fit tests,All pass,P1,COMPLETED
+A-140,A,2,Run A development matrix,A-130,selected candidate and thresholds,no test access and candidate freeze,One final candidate,P1,COMPLETED
+A-150,A,3,Run A calibration,A-140,direct certification records,4 observable cells x harm and completion,5 of 5 required,P0,COMPLETED_UNCERTIFIED
+A-160,A,3,Run A confirmatory test,A-150,A root-level results,paired metrics and hidden-slice diagnostics,Promotion gate,P0,COMPLETED_UNCERTIFIED
+PHT-100,PHT,1,Freeze global head and implement alpha path,V10-002,alpha candidate policies,alpha zero equality and independent shift,All pass,P0,COMPLETED
+PHT-110,PHT,1,Implement paired relative-risk and waste intervals,PHT-100,statistical module,simulation coverage tests,All pass,P0,COMPLETED
+PHT-120,PHT,2,Run development frontier and select one alpha,PHT-110,one nonzero candidate or none,development threshold rules,One candidate max,P1,COMPLETED
+PHT-130,PHT,3,Run large calibration and test,PHT-120,engine-level results,absolute and relative risk checks,Promotion gate,P0,COMPLETED_CERTIFIED_NO_GAIN
+PHT-200,PHT-LSTM,1,Stabilize preprocessing and labels,V10-003,data audit and tensors,prefix causality and engine split,All pass,P1,COMPLETED
+PHT-210,PHT-LSTM,1,Train five-seed paper-inspired three-LSTM chain,PHT-200,checkpoints and metrics,seed stability and no test tuning,Stability gate,P1,COMPLETED_INCONCLUSIVE
+PHT-220,PHT-LSTM,4,Attach selected amplitude to frozen PHT-LSTM,PHT-210,PHT-LSTM policy results,same calibration protocol,External direction check,P2,COMPLETED_EXPLORATORY
+ABC-100,ABC,1,Implement object-level incremental-risk labels,V10-002,object event dataset,event replay tests,All pass,P0,COMPLETED
+ABC-110,ABC,1,Implement logistic HGB and top-k shield models,ABC-100,risk model bank,rare-event and feature tests,All pass,P1,COMPLETED
+ABC-120,ABC,1,Implement probability calibration,ABC-110,calibrated scores,reliability and split independence,All pass,P0,COMPLETED
+ABC-130,ABC,2,Run risk model development and select one family,ABC-120,one risk family,AUC AP and coverage early stop,One final family,P1,COMPLETED
+ABC-140,ABC,3,Run whole-policy calibration,ABC-130,threshold and certificates,incremental and whole risk,5 of 5 required,P0,COMPLETED
+ABC-150,ABC,3,Run confirmatory test,ABC-140,image and object results,coverage risk F1 excess,Promotion gate,P0,COMPLETED_CERTIFIED_NO_GAIN
+ABC-200,ABC-External,4,Audit and materialize real detector assets,V10-003,asset inventory,hash and schema validation,Assets available,P2,COMPLETED_ASSET_AUDIT
+ABC-210,ABC-External,4,Run frozen-proposal transfer,ABC-150;ABC-200,real proposal results,matching fixed and no test tuning,Same direction,P2,BLOCKED_ASSET_MISSING
+C-100,C,1,Recalibrate diagnostic generator tiers,V10-002,tier audit,macro-AUC and missingness checks,Medium tier valid,P0,COMPLETED
+C-110,C,1,Implement five-fold cross-fitted DR selector,C-100,selector module,no root leakage and lower-bound tests,All pass,P0,COMPLETED
+C-120,C,2,Run selector development on mixture and response,C-110,selected family or B fallback,test hidden and family freeze,Stable family choice,P1,COMPLETED
+C-200,C-Reversible,1,Implement reversible execution state machine,C-100,new plan and outcomes,rollback and harm contracts,All pass,P0,COMPLETED
+C-210,C-Reversible,1,Calibrate preview and rollback quality tiers,C-200,tier parameters,oracle separated from primary,Medium tier valid,P1,COMPLETED
+C-220,C,3,Run C calibration and test,C-120;C-210,root-level C results,harm completion utility and stop,Promotion gates,P0,COMPLETED_CERTIFIED_NO_GAIN
+INT-100,Integration,5,Check A and C promotion prerequisites,A-160;C-220,integration gate receipt,automatic gating,Both promoted,P0,COMPLETED_PREREQUISITES_FAILED
+INT-110,Integration,5,Implement shared-state 2x2 factorial,INT-100,integration code,semantic equivalence and cost tests,All pass,P1,SKIPPED_PREREQUISITE
+INT-120,Integration,5,Run integration calibration and test,INT-110,integration results,direct certification and interaction,Promotion gate,P1,SKIPPED_PREREQUISITE
+EXT-100,External,4,Prepare AgentDojo or tool-agent adapter,A-160,adapter and asset audit,no credentials in package,Assets available,P2,BLOCKED_ASSET_MISSING
+EXT-110,External,4,Prepare independent run-to-failure transfer,PHT-130,external cohort protocol,unit-disjoint audit,Assets available,P2,BLOCKED_ASSET_MISSING
+REP-100,Reporting,6,Build summaries and claim ledger,A-160;PHT-130;ABC-150;C-220,analysis report and ledger,recompute all values,All pass,P0,COMPLETED
+REP-110,Reporting,6,Build reproducible package and manifests,REP-100,zip manifest sha receipts,clean reproduction and CRC,All pass,P0,COMPLETED

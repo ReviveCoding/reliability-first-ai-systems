@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+smoke_receipt.json
+_transfer/
+full_v13/results/*/test_roots.csv.gz

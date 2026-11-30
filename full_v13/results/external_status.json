@@ -1,0 +1,26 @@
+{
+  "version": "v13-bottleneck-fix",
+  "A_live_tool_agent": {
+    "status": "BLOCKED_EXTERNAL_ASSET",
+    "reason": "No frozen live tool-agent benchmark bundle with signed source/state receipts and writable sandbox was available.",
+    "completed_substitute": "Controlled synthetic receipt corruption benchmark only"
+  },
+  "ABC_KITTI": {
+    "status": "DIAGNOSTIC_COMPLETED_NOT_CONFIRMATORY",
+    "dataset": "KITTI object CAL, 299 images, 14 groups",
+    "model": "COCO-pretrained YOLOv8n",
+    "proposal_feasibility_recall90": 0.2937853107344633,
+    "same_class_iou01_coverage": 0.9233252623083131,
+    "reason_full_allocator_blocked": "No validated KITTI-trained frozen detector proposal inventory compatible with the v13 correction heads was available.",
+    "cal_split_consumed": true,
+    "consequence": "This CAL split is no longer untouched for this diagnostic pipeline; a new locked split is required for confirmatory real-detector evaluation."
+  },
+  "C_Mix_real_logs": {
+    "status": "BLOCKED_EXTERNAL_ASSET",
+    "reason": "No real partial-feedback recovery log with accurate logging propensities, action outcomes, harm, completion, and cost was available."
+  },
+  "ABC_NMS_missing_detection": {
+    "status": "BLOCKED_EXTERNAL_ASSET",
+    "reason": "The diagnostic used post-NMS proposals but did not execute the v13 allocator with a trained KITTI correction head, rerun NMS, or model missing detections."
+  }
+}

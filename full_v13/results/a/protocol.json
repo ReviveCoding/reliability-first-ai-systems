@@ -1,0 +1,30 @@
+{
+  "experiment": "A_v13",
+  "development_seeds": [
+    1801,
+    1807,
+    1811
+  ],
+  "confirmation_seeds": [
+    1901,
+    1907,
+    1913,
+    1931,
+    1933,
+    1949,
+    1951
+  ],
+  "sizes": {
+    "train": 40000,
+    "dev": 20000,
+    "qual_per_branch": 1000,
+    "cal_per_group": 6000,
+    "utility": 18000,
+    "test": 30000
+  },
+  "p3_diff_threshold": 0.2,
+  "p3_max_threshold": 0.75,
+  "mean_fallback_limit": 0.03,
+  "max_seed_fallback_limit": 0.05,
+  "source_sha256": "4dad13b681e95a1deb0456c8ef42b54ffa04e7feac0e4b7869a499258f4dffc5"
+}

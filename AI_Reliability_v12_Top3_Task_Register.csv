@@ -1,0 +1,25 @@
+track,task_id,stage,task,entry_condition,exit_condition,priority
+COMMON,COM-01,Freeze,Freeze v11 source results and hashes,v11 package available,hash receipt created,P0
+COMMON,COM-02,Protocol,Create protocol_v12_top3 and seed registry,COM-01 complete,candidates splits metrics locked,P0
+ABC,ABC-01,Data,Generate alpha-action object labels,COM-02 complete,no leakage and label audit pass,P0
+ABC,ABC-02,Model,Train fixed HGB object risk model,ABC-01 complete,development risk-coverage report complete,P0
+ABC,ABC-03,Calibration,Calibrate low-tail probabilities,ABC-02 complete,reliability and Brier checks pass,P0
+ABC,ABC-04,Algorithm,Implement exact image risk-budget allocator,ABC-03 complete,solver matches brute force tests,P0
+ABC,ABC-05,Selection,Freeze B_image and calibration method,ABC-04 complete,one challenger locked,P0
+ABC,ABC-06,Confirmatory,Run seven-seed calibration utility test,ABC-05 complete,promotion status assigned,P0
+ABC,ABC-07,External,Run frozen real proposal pilot,assets available,same-direction or blocked status recorded,P1
+A,A-01,Audit,Classify branch semantics and verify stop has no side effect,COM-02 complete,structural branch invariant tests pass,P0
+A,A-02,Logging,Implement qualification logging and propensities,A-01 complete,branch sample targets feasible,P0
+A,A-03,Qualification,Implement branch CP bounds and ESS support gate,A-02 complete,qualification receipts produced,P0
+A,A-04,Compiler,Implement fallback graph and branch compiler,A-03 complete,acyclic deterministic graph tests pass,P0
+A,A-05,Development,Select state-branch parent and exploration rate,A-04 complete,one compiler configuration locked,P0
+A,A-06,Confirmatory,Run natural calibration utility and test,A-05 complete,promotion status assigned,P0
+C-MIX,C-01,Feasibility,Compute full-information robust headroom,COM-02 complete,existing bank sufficient or E_C decision locked,P0
+C-MIX,C-02,Model,Fit deployable latent component model,C-01 complete,component stability audit pass,P0
+C-MIX,C-03,Mixture,Estimate target weights and L1 uncertainty set,C-02 complete,bootstrap coverage audit pass,P0
+C-MIX,C-04,Optimizer,Implement robust completion-first policy enumeration,C-03 complete,LP and exhaustive checks pass,P0
+C-MIX,C-05,ShiftGate,Implement mixture activation gate,C-04 complete,mixture vs guardrail discrimination locked,P1
+C-MIX,C-06,Selection,Freeze final challenger,C-05 complete,one policy algorithm locked,P0
+C-MIX,C-07,Confirmatory,Run partial-feedback calibration utility and test,C-06 complete,promotion status assigned,P0
+COMMON,COM-03,Verification,Reaggregate all raw results,all confirmatory runs complete,numeric receipt pass,P0
+COMMON,COM-04,Packaging,Build claim ledger manifest and frozen ZIP,COM-03 complete,CRC and SHA256 pass,P0

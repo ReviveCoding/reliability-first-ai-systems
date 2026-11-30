@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "objects": 4,
+      "images": 20,
+      "elapsed_seconds": 0.011331200999961766,
+      "max_risk": 0.003282579672837172,
+      "mean_selected_action": 2.4375
+    },
+    {
+      "objects": 10,
+      "images": 20,
+      "elapsed_seconds": 0.3201923480000346,
+      "max_risk": 0.003977005805431823,
+      "mean_selected_action": 2.54
+    },
+    {
+      "objects": 20,
+      "images": 20,
+      "elapsed_seconds": 0.930169984000031,
+      "max_risk": 0.003965863316310105,
+      "mean_selected_action": 2.18
+    },
+    {
+      "objects": 40,
+      "images": 20,
+      "elapsed_seconds": 2.2809601289999932,
+      "max_risk": 0.003960911072622189,
+      "mean_selected_action": 1.65375
+    }
+  ],
+  "note": "Engineering scalability benchmark; not a scientific performance result."
+}

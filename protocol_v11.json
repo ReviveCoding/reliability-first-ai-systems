@@ -1,0 +1,20 @@
+{
+  "version": "v11",
+  "framework": "Reference-Constrained Selective Intervention",
+  "development_seeds": [1501, 1507, 1511],
+  "confirmation_seeds": [1601, 1607, 1613, 1621, 1627, 1637, 1657],
+  "tracks": {
+    "A": "reference-first evidence guard with hard source/state receipts, support gating, and branch certificates",
+    "PHT": "risk-feasible amplitude frontier plus a calibrated residual-quantile candidate",
+    "ABC": "object-level multi-action scalar-to-per-edge refinement with selection-conditioned risk control",
+    "C_Mix": "baseline-shrunk partial-feedback expert stacking for mixture shift",
+    "C_Recovery": "oracle-gated staged recovery with rollback and human review"
+  },
+  "familywise_error_budget": {
+    "risk": 0.02,
+    "completion": 0.02,
+    "utility": 0.01
+  },
+  "test_policy": "No threshold, feature, or candidate changes after confirmatory test access.",
+  "integration_gate": "Run only if A and C-Recovery are both PROMOTED."
+}

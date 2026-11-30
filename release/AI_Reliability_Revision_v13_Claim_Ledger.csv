@@ -1,0 +1,7 @@
+claim_id,status,supported_claim,required_limitation
+A_DIRECT,LIMITED_SUPPORT,"Synthetic branch compiler certified 7/7 and improved harm, completion, and cost.",Controlled simulator receipts; mean/max fallback limits failed.
+A_SECURITY,DIAGNOSTIC_ONLY,Independent integrity hardening blocked named receipt attacks without harmful commits.,Assumes perfect detection and fail-closed stop; semantic prompt injection remained.
+ABC_SYNTHETIC,LIMITED_SUPPORT,"Risk-matched allocator candidate improved image risk, F1, and excess under synthetic fixed correspondence.",No KITTI-trained correction pipeline or NMS/missing-detection evaluation.
+ABC_KITTI,DIAGNOSTIC_ONLY,COCO YOLOv8n proposal audit measured real KITTI candidate headroom.,Not official AP or allocator performance; only 29.4% recall-0.9 feasibility.
+CMIX,LIMITED_SUPPORT,Label-free shift-gated expert adaptation improved controlled mixture-shift utility and completion.,Uniform completion gain below 3 pp; no real propensity-bearing logs.
+GENERAL_SAFETY,PROHIBITED,Production or general AI safety superiority.,No live production evaluation or external independent reproduction.

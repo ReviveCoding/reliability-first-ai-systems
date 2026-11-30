@@ -1,44 +1,79 @@
 # Reliability-First AI Systems
 
-Private research archive for risk-calibrated decision policies across agent verification, prognostics, object localization, and recovery.
+Research code for risk-calibrated decisions in agent verification, prognostics, object localization, and recovery.
 
-This repository records the frozen v10 findings, protocol, claim boundaries, and release metadata. It preserves positive, negative, and inconclusive results from controlled synthetic and simulation-based experiments. It is not a production safety system.
+The current source snapshot is v13. It includes the earlier implementations, 277 contract tests, frozen protocols, baseline data, result summaries, and claim ledgers. The experiments preserve positive, negative, and inconclusive findings.
 
-## v10 status
+## Current research tracks
 
-| Track | Status | Supported finding |
-|---|---|---|
-| Agent verification | `UNCERTIFIED` | Conditional routing increased completion but raised harm and failed direct certification in all five seeds. |
-| Prognostics | `CERTIFIED_NO_GAIN` | A weak amplitude path reduced synthetic maintenance waste by 4.17%, below the preregistered 7% practical threshold. |
-| Box correction | `CERTIFIED_NO_GAIN` | An object-structured router reduced image risk by 0.95 percentage point, excess area by 5.76%, and improved F1 by 1.496% relative, but narrowly missed preregistered practical thresholds. |
-| Recovery adaptation | `CERTIFIED_NO_GAIN` | Cross-fitted family selection improved mixture-shift utility by about 0.019 to 0.023, without consistent gains across all regimes. |
-| Integrated A-C | `SKIPPED_PREREQUISITE` | The factorial integration was not run because the standalone promotion conditions were not met. |
+| Track | Implemented method | Evidence and remaining limit |
+| --- | --- | --- |
+| Agent verification | Receipt-stratified branch compilation | Seven of seven seeds passed direct certification in the controlled simulator. Mean and worst-seed fallback limits were not met. |
+| Object localization | Risk-matched scalar and per-edge allocation | Synthetic image risk fell by 0.709 percentage points, F1 improved by 1.74% relative, and excess area fell by 6.57%. Practical improvement thresholds were not met. |
+| Recovery adaptation | Observable-shift gating with expert adaptation | Mixture-shift utility and completion improved. The uniform-error completion gain was 2.790 percentage points, below the 3-point target. |
+| Prognostics | Alarm calibration and optional LSTM studies | Earlier implementations and baseline data remain available. v13 does not claim a new prognostics improvement. |
 
-## Evidence boundaries
+These results come primarily from controlled synthetic and simulation studies. The KITTI proposal audit is diagnostic: it does not establish performance of a trained correction pipeline or official detection AP. The repository does not establish production safety or performance of a live language-model agent.
 
-The current evidence does not establish production safety, live LLM-agent performance, exact reproduction of the original MATLAB PHT implementation, or performance on a pretrained real detector with NMS. Agent and recovery experiments are controlled synthetic studies. The prognostics study uses simulated C-MAPSS-style engine data. The main box study uses synthetic fixed-correspondence geometry.
+## Install and test
 
-## Repository contents
+Python 3.12 is the verified environment.
 
-- `docs/RESULTS_V10.md`: supported quantitative findings
-- `docs/RESULTS_V10_KO.md`: Korean technical summary
-- `docs/LIMITATIONS.md`: threats to validity and non-claims
-- `docs/CLAIMS_LEDGER.csv`: approved and restricted claims
-- `protocol_v10.json`: frozen experimental contract
-- `RELEASE_NOTES.md`: v0.10.0 research-preview notes
+```bash
+python -m venv .venv
+# Linux or macOS:
+source .venv/bin/activate
+# Windows PowerShell:
+# .venv\Scripts\Activate.ps1
 
-The complete frozen source-and-results bundle is maintained separately from Git history because it contains large raw artifacts. The private release created from this repository is an archival research-preview snapshot, not the full multi-million-row reproducibility bundle.
-
-## Release
-
-Prepared tag:
-
-```text
-v0.10.0-research-preview
+python -m pip install -r requirements-v4-lock.txt
+python -m pytest -q
+python smoke_v13.py --output smoke_receipt.json
+python tools/verify_source_snapshot.py
 ```
 
-The release is kept private and as a draft prerelease until the large frozen bundle is attached and independently rechecked.
+The historical LSTM programs additionally require PyTorch. It is not required for the current contract tests or v13 smoke checks.
+
+## Repository layout
+
+| Path | Contents |
+| --- | --- |
+| `experiments/` | Versioned implementations, including all v13 methods |
+| `analysis/` | Aggregation, reporting, and comparison code |
+| `tests/` | Contract and regression tests |
+| `baseline_v2/data/` | Frozen baseline data used by the tests and prognostics studies |
+| `protocol_v13.json` | Frozen v13 evaluation contract |
+| `full_v13/results/` | Per-seed summaries, audits, and protocols |
+| `release/` | Original v13 reports, verification receipts, and claim ledger |
+| `docs/TECHNICAL_REPORT.md` | Comprehensive technical report in English |
+| `docs/ARCHIVE_V10_README.md` | Previous documentation-only archive description |
+
+The versioned source and historical reports are preserved as research records. Instructions in older README files refer to their corresponding historical packages.
+
+## Full result reproduction
+
+The original v13 package contains 5,467,000 confirmatory rows and a recorded independent aggregation check with 1,078 comparisons. Its SHA-256 is:
+
+```text
+734350d1f275ff2ebf5b1d42d0638af4d034447215e9c7009790771492a5ad1e
+```
+
+Three compressed raw-result files are kept in that frozen package rather than Git history. Source, required baseline data, tests, protocols, and result summaries are tracked here. The exact omitted paths and hashes are recorded in `release/SOURCE_RECOVERY.json`.
+
+After extracting the full package, run:
+
+```bash
+python verify_v13.py --root /path/to/AI_Reliability_Revision_v13
+```
+
+Do not interpret the source-integrity check or unit tests as a rerun of the full confirmatory experiments.
+
+## Claims and release history
+
+Read `release/AI_Reliability_Revision_v13_Claim_Ledger.csv` and `docs/TECHNICAL_REPORT.md` before citing a result. Security attack names and statements about untested live systems are part of the research evidence.
+
+The existing `v0.10.0-research-preview` tag and draft release preserve the earlier documentation snapshot. The v13 source restoration is recorded in later commits and does not retag that historical release.
 
 ## Access and redistribution
 
-Private internal research material. Redistribution is not authorized. Third-party data and software remain governed by their original licenses and terms.
+Private internal research material. Redistribution is not authorized. Third-party data and software retain their original licenses and terms.

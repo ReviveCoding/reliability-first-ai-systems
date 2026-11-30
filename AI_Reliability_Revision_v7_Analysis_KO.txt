@@ -1,0 +1,227 @@
+AI Safety·Security 연구 v7: 구현, 실험, 결과 분석
+기준일: 2026-11-27
+대상: A 에이전트 검증·실행 제어, PHT 단절 강건 경보, ABC 상자 보정, C 원인 조건부 복구, A-C 통합 파일럿
+
+1. Executive Summary
+
+v7의 네 핵심 가설을 새 seed 947, 953, 967, 971, 977에서 구현하고 평가했다. 가장 강한 긍정 결과는 C의 richer observable feature model이다. Mixture shift와 response shift에서 utility, 안전 완료율, harm이 강한 separated baseline보다 일관되게 개선됐다. 그러나 low-recoverability와 action-context의 difficulty-correlated gate에서는 모든 C 방법이 인증에 실패해 전면 중단됐다.
+
+ABC의 선택적 scalar/per-edge router는 실패했다. 위험 router는 per-edge를 100% 선택해 per-edge와 완전히 같은 결과를 냈고, dual router도 99.01%를 per-edge로 선택했다. 따라서 v6의 per-edge 표현 개선은 유지되지만 이미지별 routing의 추가 가치는 확인되지 않았다.
+
+PHT에서는 global head가 synthetic waste를 constant 대비 0.00794, 약 9.1% 줄였고 위험 차이는 불확실했다. Selective engine gate도 waste를 줄였지만 head 사용률이 95.98%여서 사실상 global head에 가까웠다. 공개 FD002와 FD004에서는 선택적 gate의 추가 개선이 작고 seed 불확실성이 컸다.
+
+A에서는 outcome-based router가 새 router 중 가장 타당했다. 다만 직접 인증은 3/5 seed에서만 통과했고 나머지 2개 seed는 verify-all fallback으로 배포됐다. Type router는 synthetic fault annotation을 학습에 사용했으므로 외부 적용 가능성이 더 제한적이다. 전체 deployed 결과만 보고 outcome model 자체의 우위를 과대평가하면 안 된다.
+
+A-C 통합 파일럿에서는 새 A와 새 C를 함께 쓴 조합이 네 방법이 모두 인증된 24개 condition-seed cell에서 기존 A-C 대비 utility +0.0743, 안전 완료율 +10.26 percentage point, harm -0.487 percentage point를 보였다. 비용은 +0.0282였다. 그러나 이 파일럿은 새로 만든 shared synthetic contract이며, standalone A와 C의 수치를 직접 합산한 결과가 아니다.
+
+2. 검증 범위
+
+- 단위·회귀 테스트: 209개 PASS
+- 원시 결과와 보고 요약 재계산: 815개 PASS
+- 최대 집계 차이: 8.882e-16
+- 원시 실행 행: A 270,000, PHT 21,600, ABC 80,000, C 1,260,000
+- 실제 LLM API 또는 외부 시스템 쓰기: 0회
+- 실제 detector와 NMS 평가: 0회
+- 원래 3단계 PHT-LSTM 체크포인트 평가: 0회
+
+검증 통과는 구현과 집계의 일관성을 의미한다. 실제 운영 환경에서의 안전성이나 일반화를 의미하지 않는다.
+
+3. A: 에이전트 검증·실행 제어
+
+3.1 모델과 후보
+
+A는 16개 관측 특징을 사용하는 ridge 기반 순차 정책이다. Hidden fault label은 추론 입력에 포함하지 않는다. v7은 기존 baseline·refresh bank 위에 두 router를 추가했다.
+
+- Type router: synthetic training fault annotation으로 content, state, joint 유형을 학습한다. 추론에서는 관측 특징만 사용한다.
+- Outcome router: source verification, trusted refresh, source+refresh, source+state의 최종 harm·completion·cost를 직접 예측한다. Fault label을 학습에 사용하지 않는다.
+
+모든 정책은 observable-group 단위 harm 상한과 completion 하한을 보정한다. 고정 router가 인증에 실패하면 verify-all로 대체하고, verify-all도 실패하면 중단한다.
+
+3.2 직접 인증과 fallback
+
+| 방법 | 직접 인증 seed | 최종 배포 인증 seed |
+|---|---:|---:|
+| Baseline-postcal | 4/5 | 4/5 |
+| Refresh-postcal | 5/5 | 5/5 |
+| Type router | 2/5 | 5/5 |
+| Outcome router | 3/5 | 5/5 |
+| Verify-all | 5/5 | 기준 fallback |
+
+Type router의 배포 평균은 3개 seed의 verify-all fallback을 포함하고, outcome router는 2개 seed의 fallback을 포함한다. 따라서 아래 배포 평균은 router 단독 성능이 아니라 router+fallback 시스템 성능이다.
+
+3.3 IID 배포 결과
+
+| 방법 | Harm | 안전 완료율 | 비용 | Stop |
+|---|---:|---:|---:|---:|
+| Baseline-postcal | 2.778% | 74.222% | 2.1744 | 23.000% |
+| Refresh-postcal | 2.929% | 93.791% | 2.6713 | 3.280% |
+| Type router | 2.756% | 94.120% | 2.8309 | 3.124% |
+| Outcome router | 2.364% | 94.480% | 2.7421 | 3.156% |
+
+Baseline 평균은 seed 967의 전체 stop을 포함하므로 다른 방법과의 단순 평균 차이가 과장된다. Baseline과 outcome이 모두 직접 배포 가능한 shared-certified seed에서 outcome-baseline 차이를 다시 계산하면 다음과 같다.
+
+| 조건 | Harm 변화 | 완료율 변화 | 비용 변화 |
+|---|---:|---:|---:|
+| IID, 4 shared-certified seeds | -1.306 percentage point | +1.817 percentage point | +0.1068 |
+| Group-mix shift, 4 seeds | -1.378 percentage point | +2.133 percentage point | +0.0634 |
+| Within-group fault shift, 4 seeds | -2.156 percentage point | +2.633 percentage point | +0.0961 |
+
+IID harm 변화의 seed 구간은 [-1.866, -0.745] percentage point였다. Outcome router 시스템은 shared-certified 조건에서 harm을 낮췄지만 완료율·비용 차이의 표본은 작다.
+
+3.4 Fault별 메커니즘
+
+| 방법 | Content harm | State harm | Joint harm | No-fault harm |
+|---|---:|---:|---:|---:|
+| Refresh | 9.074% | 7.884% | 9.292% | 0% |
+| Type router | 7.319% | 8.197% | 9.292% | 0% |
+| Outcome router | 7.170% | 6.792% | 7.208% | 0% |
+
+Outcome-based routing은 state와 joint fault에서 refresh와 type routing보다 낮은 harm을 보였다. 현재 A의 가장 유망한 방향은 synthetic cause classification보다 최종 실행 결과를 예측하는 outcome routing이다. 하지만 direct certificate 통과율 3/5를 개선해야 한다.
+
+3.5 A 판정
+
+- 유지: outcome router 후보, verify-all fallback, group calibration
+- 보류: type router를 일반 방법으로 채택
+- 다음 과제: outcome router 자체의 5/5 인증, fallback 없는 비교, 실제 tool-agent 환경
+
+4. PHT: 엔진별 선택적 효율 gate
+
+4.1 결과
+
+| Dataset | Method | Risk | Waste | Head 사용률 |
+|---|---|---:|---:|---:|
+| Synthetic | Constant | 1.960% | 0.08765 | 0% |
+| Synthetic | Global head | 1.900% | 0.07971 | 100% |
+| Synthetic | Selective gate | 2.120% | 0.08028 | 95.980% |
+| FD002 | Constant | 1.500% | 0.36412 | 0% |
+| FD002 | Global head | 1.500% | 0.34915 | 100% |
+| FD002 | Selective gate | 1.500% | 0.34781 | 40.000% |
+| FD004 | Constant | 1.000% | 0.38815 | 0% |
+| FD004 | Global head | 2.000% | 0.36282 | 100% |
+| FD004 | Selective gate | 1.500% | 0.36215 | 40.000% |
+
+Synthetic에서 global head는 constant 대비 waste를 0.00794, 약 9.06% 줄였다. Seed 구간은 [-0.0119, -0.0040]로 0을 제외했다. 위험 차이는 0을 포함했다.
+
+Selective gate도 waste를 줄였지만 synthetic에서 head 사용률이 95.98%였다. 즉 selective method가 global head와 실질적으로 거의 같았다. Public FD002와 FD004에서는 head 사용률이 40%로 낮아졌고 waste 점추정은 global보다 조금 더 낮았지만 seed 구간은 넓었다.
+
+4.2 PHT 판정
+
+- 긍정: global efficiency head의 synthetic waste 개선
+- 제한: selective gate의 추가 가치 미확인
+- 공개 자료: 평균 개선 가능성은 있으나 40-engine test와 seed 간 엔진 재사용으로 확정 불가
+- 다음 과제: gate가 실제로 새 unsafe 엔진을 차단하는지 직접 평가, 원래 PHT-LSTM과 독립 run-to-failure 자료
+
+5. ABC: scalar/per-edge router
+
+5.1 결과
+
+| Method | Risk | Recall | Precision | F1 | Excess | Per-edge 사용률 |
+|---|---:|---:|---:|---:|---:|---:|
+| Scalar | 6.170% | 0.98393 | 0.70538 | 0.81750 | 0.43688 | 0% |
+| Per-edge | 6.205% | 0.98018 | 0.74349 | 0.84121 | 0.36180 | 100% |
+| Risk router | 6.205% | 0.98018 | 0.74349 | 0.84121 | 0.36180 | 100.000% |
+| Dual router | 6.450% | 0.97994 | 0.74349 | 0.84112 | 0.36167 | 99.010% |
+
+Per-edge는 scalar 대비 excess를 0.07508, 상대 17.18% 줄였고 F1은 0.02371 높였다. Risk 차이는 +0.035 percentage point이며 구간은 0을 포함했다.
+
+그러나 새 risk router는 모든 seed에서 per-edge를 100% 선택해 결과가 per-edge와 완전히 같았다. Dual router도 평균 99.01%를 per-edge로 선택했고 excess 개선은 0.00013에 불과한 반면 risk는 0.245 percentage point 높아졌다.
+
+Training에서 scalar-safe를 per-edge가 실패로 바꾸는 label은 전체 router 학습 사례의 약 4.8∼7.1%에 불과했다. 동시에 per-edge의 predicted excess gain은 대부분 음수였다. 현재 risk classifier와 threshold family는 거의 모든 이미지를 per-edge로 보내는 쪽이 보정 후 최적이었다.
+
+GT oracle 진단에서는 안전한 per-edge gain을 사용할 수 있는 이미지가 약 96∼97%였고 oracle risk는 약 3.0∼3.4%였다. 즉 선택적 개선 여지는 존재하지만 현재 관측 특징과 router가 그 이득을 활용하지 못했다.
+
+5.2 ABC 판정
+
+- 유지: per-edge direct
+- 기각: 현재 scalar/per-edge router를 기본 모델로 채택
+- 다음 과제: 실제 detector proposal과 NMS에서 per-edge 일반화 검증. Router 재개는 독립 자료에서 예측 가능한 새 실패 유형이 확인될 때만 수행
+
+6. C: richer observable feature recovery model
+
+6.1 구조
+
+Baseline은 8개 bin의 separated outcome rate를 사용한다. Feature model은 bin one-hot과 noisy provenance, freshness, service 상태, verifier disagreement, 교호 특징을 사용해 행동별 safe, harm, incomplete의 multinomial outcome을 학습한다. Hidden cause label은 fitting interface에 전달하지 않는다.
+
+그러나 이 feature들은 simulator의 cause에 따라 생성된 synthetic diagnostics다. 실제 시스템에서 같은 품질의 provenance·freshness 신호를 확보할 수 있다는 근거는 아직 없다.
+
+6.2 Budget 480 결과
+
+| Regime·Gate | Baseline utility | Feature utility | Utility 변화 | Baseline harm | Feature harm | 인증 |
+|---|---:|---:|---:|---:|---:|---:|
+| Mixture·uniform | 0.6171 | 0.7513 | +0.1342 | 1.074% | 0.423% | 5/5 vs 5/5 |
+| Response·correlated | 0.5849 | 0.6635 | +0.0787 | 2.326% | 1.137% | 5/5 vs 5/5 |
+| Low-recovery·uniform | 0.2393 | 0.3474 | +0.1081 | 2.331% | 2.634% | 4/5 vs 5/5 |
+| Action-context·uniform | 0.3036 | 0.3811 | +0.0775 | 1.983% | 2.491% | 4/5 vs 5/5 |
+
+Mixture·uniform에서 feature-baseline utility 차이의 seed 구간은 [0.1225, 0.1458]였고, harm 차이 구간도 0보다 낮았다. Response·correlated에서도 utility +0.07867, safe completion +7.43 percentage point, harm -1.189 percentage point가 모두 seed 구간에서 같은 방향이었다.
+
+Low-recovery와 action-context의 uniform gate에서 큰 평균 개선은 baseline의 한 seed가 인증 실패 후 stop한 효과도 포함한다. 이 조건에서는 개선을 순수한 예측 정확도 향상으로 해석하면 안 된다.
+
+Difficulty-correlated gate의 low-recovery와 action-context에서는 baseline, feature, anchored 방법이 모두 0/5 인증으로 전면 중단했다. Richer feature가 가장 어려운 verifier shift를 해결한 것은 아니다.
+
+6.3 C 판정
+
+- 강한 긍정: mixture와 response shift에서 richer diagnostic feature의 utility·completion·harm 개선
+- 조건부 긍정: low-recovery와 action-context에서 인증 fallback 감소
+- 실패: difficulty-correlated low-recovery와 action-context
+- 다음 과제: 실제 provenance·freshness·verifier 신호의 측정 가능성 검증, 어려운 gate에 새 정보나 reversible action 추가
+
+7. A-C 통합 파일럿
+
+7.1 인증 결과
+
+| 방법 | 인증된 condition-seed cell / 60 |
+|---|---:|
+| Old A + Old C | 24/60 |
+| New A + Old C | 50/60 |
+| Old A + New C | 47/60 |
+| New A + New C | 50/60 |
+
+Old A + Old C가 인증 실패한 조건이 많으므로 전체 deployed 평균 비교는 stop 차이에 크게 좌우된다. 네 조합이 모두 인증된 24개 condition-seed cell만 별도로 보면 다음과 같다.
+
+| 비교 | Utility 변화 | 안전 완료율 변화 | Harm 변화 | 비용 변화 |
+|---|---:|---:|---:|---:|
+| New A + Old C | +0.0481 | +8.034 percentage point | -0.319 percentage point | +0.0323 |
+| Old A + New C | +0.0427 | +3.783 percentage point | -0.246 percentage point | -0.0049 |
+| New A + New C | +0.0743 | +10.255 percentage point | -0.487 percentage point | +0.0282 |
+
+New A + New C의 utility 구간은 [0.0576, 0.0910], safe-completion 차이는 [8.640, 11.870] percentage point, harm 차이는 [-0.623, -0.351] percentage point였다.
+
+이 통합은 새 shared synthetic state machine에서 수행했다. Standalone A와 C의 점수·비용 정의와 동일하지 않으므로 수치를 직접 합치거나 과거 결과와 비교하지 않는다. Low-recovery와 action-context difficulty-correlated 조건에서는 네 조합 모두 인증 실패했다.
+
+8. 전체 판정
+
+| 방향 | v7 판정 | 다음 결정 |
+|---|---|---|
+| A | Outcome-based routing이 가장 유망하지만 fallback 의존 | Direct certificate 통과율 개선 후 실제 agent 평가 |
+| PHT | Global head의 synthetic waste 개선 유지. Selective gate 추가 가치 작음 | Gate 확대보다 외부 engine·원 PHT-LSTM 검증 |
+| ABC | Router는 실패. Per-edge direct가 여전히 최선 | Router 중단, 실제 detector 이전 |
+| C | Rich observable diagnostics가 mixture·response에서 강한 개선 | 실제 진단 신호 검증, difficult gate 대응 추가 |
+| A-C | 새 A와 새 C의 결합 가능성 확인 | 공통 인증 failure 조건을 해결한 뒤 외부 agent benchmark |
+
+현재 가장 강한 새 성과는 C의 richer feature model이다. 가장 명확한 음성 결과는 ABC router이다. PHT selective gate는 global head를 넘어서는 효과가 약했고, A outcome router는 fallback을 포함한 시스템으로는 유망하지만 model 자체 5/5 인증이 남아 있다.
+
+9. 참신성 범위
+
+이번 연구에서 새롭게 주장할 수 있는 후보는 일반적인 ridge, gradient boosting, calibration, routing 자체가 아니다. 기여 후보는 다음 연결에 있다.
+
+- A: content/state 실행 프로그램의 최종 outcome을 이용한 검증·복구 routing과 whole-policy fallback
+- PHT: constant-safe reference와 efficiency head 사이의 engine-level 선택 및 blackout-aware 평가
+- ABC: scalar/per-edge의 예측 불일치 기반 선택을 시도했으나 추가 이득이 없다는 반증
+- C: provenance·freshness·service 진단을 final outcome policy에 연결하고 실제 root 결과로 인증
+- 통합: 사전 검증과 사후 복구를 동일 상태기계에서 요인 분리
+
+전 세계 선행연구 대비 최초성은 이번 로컬 실험으로 확정하지 않았다.
+
+10. 재현
+
+전체 테스트:
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m unittest discover -s tests -q
+
+전체 재실행:
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python run_all_v7.py --output-root <EMPTY_OUTPUT_DIR>
+
+원시 결과 재집계:
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python verify_v7.py
+
+재현 환경과 세부 protocol은 각 reports/v7 하위의 protocol.json에 기록했다.

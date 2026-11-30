@@ -1,0 +1,146 @@
+{
+  "status": "PASS",
+  "tracks": {
+    "A": {
+      "raw_rows": 840000,
+      "saved_rows": 28,
+      "matched_rows": 28,
+      "checks": 112,
+      "max_abs_error": 6.661338147750939e-16
+    },
+    "C_Mix": {
+      "raw_rows": 3402000,
+      "saved_rows": 189,
+      "matched_rows": 189,
+      "checks": 756,
+      "max_abs_error": 9.020562075079397e-17
+    },
+    "ABC": {
+      "raw_rows": 1225000,
+      "saved_rows": 35,
+      "matched_rows": 35,
+      "checks": 210,
+      "max_abs_error": 1.1102230246251565e-16
+    }
+  },
+  "total_raw_rows": 5467000,
+  "total_checks": 1078,
+  "max_abs_error": 6.661338147750939e-16,
+  "files": [
+    {
+      "path": "full_v13/results/a/audit.json",
+      "bytes": 89382,
+      "sha256": "962e3497fddeedfa8eb81d8430c2b2795f59c96e2d16ed55aefd425f0f942df3"
+    },
+    {
+      "path": "full_v13/results/a/per_seed.csv",
+      "bytes": 4101,
+      "sha256": "b44ce2c8f08d69ef7af463e66b1533d8165e2188293375f84d42ca479085b7e1"
+    },
+    {
+      "path": "full_v13/results/a/protocol.json",
+      "bytes": 548,
+      "sha256": "b349e636f278a6c5cd8918ac4d1eef4a3e9f6ae70b3c92fa7ff23edd1d9bcfa0"
+    },
+    {
+      "path": "full_v13/results/a/summary.json",
+      "bytes": 113360,
+      "sha256": "84d38b569b307022b594110a85d0188c3f5cee4a6c699a8d758f721b860a9230"
+    },
+    {
+      "path": "full_v13/results/a/test_roots.csv.gz",
+      "bytes": 20652379,
+      "sha256": "1ae7ca53b95aeb18d4fd56dab9f98fc14c3ecf15f59eb337c19640f816076e77"
+    },
+    {
+      "path": "full_v13/results/a_fallback_semantics_audit.json",
+      "bytes": 1388,
+      "sha256": "6985b6020d103c3ba6e63aa3df249984f8c01cccb4e880b0a302d7b177f7416e"
+    },
+    {
+      "path": "full_v13/results/a_receipt_attack/per_seed.csv",
+      "bytes": 14279,
+      "sha256": "4cd29bc0a981223a75b1ab99e57bca60ec61ec805338f0a3515d90dd9d217800"
+    },
+    {
+      "path": "full_v13/results/a_receipt_attack/summary.json",
+      "bytes": 29752,
+      "sha256": "d3f49f3989dcc2cf0a71f8be8de88e254da38ecb6b444cdf8d49410edaa59e9a"
+    },
+    {
+      "path": "full_v13/results/abc/audit.json",
+      "bytes": 133457,
+      "sha256": "6ad6d903d4f0e0e1b1a08ca919e1296b3dc3ff94981d854536fce0b48c0dbedb"
+    },
+    {
+      "path": "full_v13/results/abc/per_seed.csv",
+      "bytes": 7342,
+      "sha256": "fb392edfc3538a61e1b046bcc747fa193914f0dc3772bfa2bedde3270e0443c9"
+    },
+    {
+      "path": "full_v13/results/abc/protocol.json",
+      "bytes": 759,
+      "sha256": "6fd0a4e31642e94bee59c28f01d7638c15ab8fd2a17065f58c57a619fc061f97"
+    },
+    {
+      "path": "full_v13/results/abc/summary.json",
+      "bytes": 153122,
+      "sha256": "d2ad4f2f4ed4dbb9bcfb7b70acc41f4ce49ff45f72697b6c11eecda4a4b7dfb4"
+    },
+    {
+      "path": "full_v13/results/abc/test_roots.csv.gz",
+      "bytes": 26949226,
+      "sha256": "21a6834171895f7b5162d73482c9e280d52b49f44789d105252a493793a6254d"
+    },
+    {
+      "path": "full_v13/results/abc_variable_object_dp_benchmark.json",
+      "bytes": 824,
+      "sha256": "2a2f38dee587ef9710f62e5801939857fe99326f0bfdc437cd33070d76124348"
+    },
+    {
+      "path": "full_v13/results/c_mix/audit.json",
+      "bytes": 632083,
+      "sha256": "b4b9e439e2a0982b08942cfd1e1e523454270fcc98002b4e4e24b5466f81c243"
+    },
+    {
+      "path": "full_v13/results/c_mix/per_seed.csv",
+      "bytes": 32894,
+      "sha256": "8f58c92697e3ff962bb282cd90eb9ffaa90f73e9a580155177c56a6ad0e637b6"
+    },
+    {
+      "path": "full_v13/results/c_mix/protocol.json",
+      "bytes": 577,
+      "sha256": "243fc95217c45d1ce7ba62b0d6c4d0f664682e5b8d95e9e7e969ef8d6e002509"
+    },
+    {
+      "path": "full_v13/results/c_mix/summary.json",
+      "bytes": 722343,
+      "sha256": "745bb8758861630670fa6a3047c587ccb4e595b0e122907c84c61753e89962fb"
+    },
+    {
+      "path": "full_v13/results/c_mix/test_roots.csv.gz",
+      "bytes": 12389830,
+      "sha256": "e9e0a99ecfaefcfbd0f924e3733dfb832757b2b873fd47abe2717918690d173c"
+    },
+    {
+      "path": "full_v13/results/external_status.json",
+      "bytes": 1427,
+      "sha256": "3ffd7b46572e4950e5125f60ebb4e4d3d9043d0ea395011bbe14bc6b386d1987"
+    },
+    {
+      "path": "full_v13/results/kitti_proposal_audit_summary.json",
+      "bytes": 1419,
+      "sha256": "2c7a33990b2491d0c63919f8f6a8b5b1e68a9dcd187c90a6be0555807877c303"
+    },
+    {
+      "path": "full_v13/results/run_all_summary.json",
+      "bytes": 199,
+      "sha256": "73e0824970c29ac6f3d4586f3ddf1ce2f04720dc600a502a22e28e398fa0d012"
+    },
+    {
+      "path": "full_v13/results/task_register.csv",
+      "bytes": 1333,
+      "sha256": "732a22473600cd4e1c579a39651ac220e411ea1f84fb1ecb337f7046aab69431"
+    }
+  ]
+}

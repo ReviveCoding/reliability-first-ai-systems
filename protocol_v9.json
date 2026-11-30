@@ -1,0 +1,31 @@
+{
+  "version": "v9",
+  "confirmation_seeds": [1301, 1303, 1307, 1319, 1327],
+  "projects": {
+    "A": {
+      "primary_method": "anchored_conditional_medium",
+      "risk_limit": 0.06,
+      "completion_floor": 0.88,
+      "primary_requirement": "5/5 direct certification with content-fault non-worsening"
+    },
+    "PHT": {
+      "alpha_grid": [0.0, 0.25, 0.5, 0.75, 1.0],
+      "relative_risk_limit": 0.003,
+      "minimum_waste_gain": 0.005
+    },
+    "ABC": {
+      "whole_image_risk_limit": 0.085,
+      "incremental_failure_limit": 0.005,
+      "minimum_excess_reduction": 0.07,
+      "minimum_relative_f1_gain": 0.015
+    },
+    "C": {
+      "primary_tier": "medium",
+      "harm_limit": 0.05,
+      "completion_floor": 0.40,
+      "stable_selection": "positive one-sided DR lower bound in two independent selection folds"
+    }
+  },
+  "integration_rule": "Run A-C factorial only if both standalone promotion gates pass.",
+  "external_scope": "No real LLM/AgentDojo, original MATLAB PHT checkpoint, or real pretrained detector/NMS execution was available."
+}

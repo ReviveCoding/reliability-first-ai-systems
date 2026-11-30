@@ -1,0 +1,25 @@
+{
+  "status": "DIAGNOSTIC_COMPLETED",
+  "model": "YOLOv8n COCO pretrained",
+  "split": "KITTI object CAL",
+  "images": 299,
+  "groups": 14,
+  "gt_objects": 1239,
+  "proposal_feasibility_recall90": 0.2937853107344633,
+  "same_class_iou01_coverage": 0.9233252623083131,
+  "mean_best_iou": 0.6562395980561119,
+  "mean_best_region_recall": 0.748859200036416,
+  "mean_oracle_excess_ratio_feasible": 0.521106837275528,
+  "class_summary": {
+    "Car": {"n": 437, "feasible_recall90": 0.40045766590389015, "iou01_coverage": 0.9794050343249427, "mean_best_iou": 0.6891118281031337, "mean_best_region_recall": 0.8275302018010462},
+    "Pedestrian": {"n": 670, "feasible_recall90": 0.282089552238806, "iou01_coverage": 0.9880597014925373, "mean_best_iou": 0.7276828879963271, "mean_best_region_recall": 0.8046811339842067},
+    "Cyclist": {"n": 132, "feasible_recall90": 0.0, "iou01_coverage": 0.4090909090909091, "mean_best_iou": 0.18478377388571363, "mean_best_region_recall": 0.20507190067154335}
+  },
+  "elapsed_seconds": 35.03186750411987,
+  "limitations": [
+    "COCO-pretrained YOLOv8n is not a KITTI-trained detector.",
+    "Post-NMS proposals only; this is proposal-headroom diagnostic, not official AP or v13 allocator performance.",
+    "COCO car/person/bicycle mapped to KITTI Car/Pedestrian/Cyclist."
+  ],
+  "remote_output": "C:/Users/bjw-0/Downloads/ABC_Localization_UNIFIED_v8/work/v13_kitti_proposal_audit.json"
+}

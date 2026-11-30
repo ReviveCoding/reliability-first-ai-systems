@@ -1,0 +1,13 @@
+{
+  "tests_passed": 277,
+  "raw_rows": 5467000,
+  "numeric_checks": 1078,
+  "max_abs_error": 6.661338147750939e-16,
+  "track_elapsed_seconds": {
+    "A": 259.151893622,
+    "ABC": 1825.0629634709999,
+    "C_Mix": 180.703629598
+  },
+  "external_images": 299,
+  "external_gt_objects": 1239
+}

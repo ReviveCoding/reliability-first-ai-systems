@@ -1,0 +1,43 @@
+{
+  "experiment": "ABC_v13",
+  "development_seeds": [
+    1801,
+    1807,
+    1811
+  ],
+  "confirmation_seeds": [
+    1901,
+    1907,
+    1913,
+    1931,
+    1933,
+    1949,
+    1951
+  ],
+  "target_risk": 0.05,
+  "sizes": {
+    "head_train": 8000,
+    "lambda_dev": 9000,
+    "risk_train": 50000,
+    "probcal": 12000,
+    "selection": 18000,
+    "policy_cal": 30000,
+    "utility": 18000,
+    "test": 35000
+  },
+  "actions": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "budgets": [
+    0.0025,
+    0.003,
+    0.0035,
+    0.004
+  ],
+  "safety_deployment_rule": "deploy if certified and positive utility; practical thresholds only affect scientific promotion",
+  "source_sha256": "1f7db4c1130d40193bd49f7764a9c14c71badc86b3abcff4ba1b2aa469241c0d"
+}

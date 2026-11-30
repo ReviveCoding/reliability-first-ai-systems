@@ -1,0 +1,31 @@
+{
+  "source_package": "AI_Reliability_Revision_v13.zip",
+  "source_package_sha256": "734350d1f275ff2ebf5b1d42d0638af4d034447215e9c7009790771492a5ad1e",
+  "source_package_bytes": 68331308,
+  "original_manifest_file_count": 206,
+  "raw_results_outside_git": [
+    {
+      "path": "full_v13/results/a/test_roots.csv.gz",
+      "bytes": 20652379,
+      "sha256": "1ae7ca53b95aeb18d4fd56dab9f98fc14c3ecf15f59eb337c19640f816076e77"
+    },
+    {
+      "path": "full_v13/results/abc/test_roots.csv.gz",
+      "bytes": 26949226,
+      "sha256": "21a6834171895f7b5162d73482c9e280d52b49f44789d105252a493793a6254d"
+    },
+    {
+      "path": "full_v13/results/c_mix/test_roots.csv.gz",
+      "bytes": 12389830,
+      "sha256": "e9e0a99ecfaefcfbd0f924e3733dfb832757b2b873fd47abe2717918690d173c"
+    }
+  ],
+  "fresh_local_checks": {
+    "pytest_passed": 277,
+    "pytest_seconds": 6.01,
+    "smoke_status": "PASS",
+    "python": "3.12.14"
+  },
+  "baseline_restoration": "Identical SHA-256 files restored from the original v0.10.0 private reproducibility bundle.",
+  "algorithm_changes": false
+}

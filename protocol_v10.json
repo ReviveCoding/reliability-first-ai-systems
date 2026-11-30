@@ -1,42 +1,62 @@
 {
-  "project": "Reliability-First AI Systems",
-  "version": "v0.10.0-research-preview",
-  "visibility": "private",
-  "evidence_scope": "controlled synthetic and simulation-based studies",
+  "version": "v10-draft",
+  "created_date": "2026-11-28",
   "confirmation_seeds": [1409, 1423, 1433, 1447, 1451],
-  "tracks": {
-    "agent_verification": {
-      "status": "UNCERTIFIED",
-      "primary_guardrails": ["group harm upper <= 0.06", "group safe-completion lower >= 0.88"]
-    },
-    "prognostics": {
-      "status": "CERTIFIED_NO_GAIN",
-      "primary_guardrails": ["absolute risk certified", "relative risk upper <= 0.003", "waste reduction target >= 0.07"]
-    },
-    "box_correction": {
-      "status": "CERTIFIED_NO_GAIN",
-      "primary_guardrails": ["whole-image risk noninferiority", "incremental-failure upper <= 0.005", "excess reduction target >= 0.07"]
-    },
-    "recovery_adaptation": {
-      "status": "CERTIFIED_NO_GAIN",
-      "primary_guardrails": ["harm upper <= 0.05", "absolute safe-completion frontier"]
-    },
-    "integrated_agent_recovery": {
-      "status": "SKIPPED_PREREQUISITE"
-    }
+  "global_rules": {
+    "freeze_before_test": true,
+    "direct_and_fallback_reported_separately": true,
+    "counterfactual_branches_are_not_independent": true,
+    "status_values": [
+      "PROMOTED",
+      "CERTIFIED_NO_GAIN",
+      "UNCERTIFIED",
+      "INCONCLUSIVE",
+      "STRUCTURAL_LIMIT",
+      "ENGINEERING_FAILURE",
+      "SKIPPED_PREREQUISITE",
+      "BLOCKED_ASSET_MISSING"
+    ]
   },
-  "verification": {
-    "tests_passed": 248,
-    "aggregate_checks_passed": 2567,
-    "raw_rows_reaggregated": 4161200,
-    "max_absolute_aggregate_error": 8.88e-16,
-    "quick_reproduction": "PASS",
-    "zip_crc": "PASS"
+  "A": {
+    "primary_candidate": "content_safe_anchored_conditional_medium",
+    "risk_limit": 0.06,
+    "completion_floor": 0.88,
+    "overall_noninferiority_margin": 0.003,
+    "content_noninferiority_margin": 0.003,
+    "minimum_completion_gain": 0.01,
+    "maximum_cost_increase_fraction": 0.01,
+    "maximum_no_fault_compound_verification": 0.50
   },
-  "non_claims": [
-    "production safety",
-    "live LLM-agent performance",
-    "exact MATLAB PHT reproduction",
-    "pretrained real-detector and NMS performance"
-  ]
+  "PHT": {
+    "alpha_grid": [0.0, 0.1, 0.2, 0.25, 0.35, 0.5],
+    "development_only_alpha": [0.75, 1.0],
+    "absolute_risk_limit": 0.05,
+    "relative_risk_margin": 0.003,
+    "minimum_waste_reduction_fraction": 0.07,
+    "maximum_new_unsafe_fraction": 0.01
+  },
+  "ABC": {
+    "incremental_failure_limit": 0.005,
+    "whole_risk_noninferiority_margin": 0.003,
+    "minimum_per_edge_object_usage": 0.50,
+    "minimum_excess_reduction_fraction": 0.07,
+    "minimum_relative_f1_gain": 0.015
+  },
+  "C": {
+    "primary_diagnostic_tier": "medium",
+    "harm_limit": 0.05,
+    "completion_floor": 0.40,
+    "family_selection_lower_bound": 0.005,
+    "minimum_utility_gain": 0.02,
+    "minimum_completion_gain": 0.03,
+    "minimum_stop_reduction": 0.20,
+    "maximum_reversible_plan_usage": 0.70
+  },
+  "integration": {
+    "run_only_if_A_and_C_promoted": true,
+    "minimum_utility_gain": 0.03,
+    "minimum_completion_gain": 0.05,
+    "harm_noninferiority_margin": 0.003,
+    "maximum_cost_increase_fraction": 0.03
+  }
 }

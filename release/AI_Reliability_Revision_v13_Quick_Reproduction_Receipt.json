@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "source": "fresh extraction of AI_Reliability_Revision_v13.zip",
+  "tests": "277 passed",
+  "smoke": {
+    "status": "PASS",
+    "checks": {
+      "A": {
+        "roots": 300,
+        "strong_fraction": 0.5433333333333333,
+        "finite": true
+      },
+      "ABC": {
+        "images": 300,
+        "frontier_points": 5,
+        "selected_lambda": 0.45
+      },
+      "C_Mix": {
+        "roots": 400,
+        "shift_score": 0.16136065358104054,
+        "finite": true
+      }
+    },
+    "elapsed_seconds": 0.07536455800027397
+  },
+  "zip_crc": "PASS"
+}

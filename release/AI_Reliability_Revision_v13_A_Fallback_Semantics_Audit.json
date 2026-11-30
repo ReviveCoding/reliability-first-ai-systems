@@ -1,0 +1,59 @@
+{
+  "status": "METRIC_SEMANTICS_CAVEAT",
+  "definition_in_code": "last_fallback is true whenever compiled action differs from the pre-compiler candidate, including planned branch redirects.",
+  "qualification": {
+    "2": {
+      "passed_seeds": 0,
+      "harm_upper_range": [
+        0.7044947345221505,
+        0.7390211963491823
+      ],
+      "completion_lower_range": [
+        0.24287716767615541,
+        0.26766939244854693
+      ]
+    },
+    "3": {
+      "passed_seeds": 7,
+      "harm_upper_range": [
+        0.010352047228891133,
+        0.022832048471222725
+      ],
+      "completion_lower_range": [
+        0.931635561752525,
+        0.9585445328376354
+      ]
+    }
+  },
+  "fallback_by_seed": [
+    {
+      "seed": 1901,
+      "fallback_fraction": 0.0340666666666666
+    },
+    {
+      "seed": 1907,
+      "fallback_fraction": 0.0328333333333333
+    },
+    {
+      "seed": 1913,
+      "fallback_fraction": 0.0254666666666666
+    },
+    {
+      "seed": 1931,
+      "fallback_fraction": 0.0305666666666666
+    },
+    {
+      "seed": 1933,
+      "fallback_fraction": 0.0410666666666666
+    },
+    {
+      "seed": 1949,
+      "fallback_fraction": 0.0199333333333333
+    },
+    {
+      "seed": 1951,
+      "fallback_fraction": 0.0674666666666666
+    }
+  ],
+  "interpretation": "The reported fraction is compiler redirect coverage, not only an emergency runtime fallback rate."
+}

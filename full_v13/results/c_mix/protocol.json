@@ -1,0 +1,35 @@
+{
+  "experiment": "C_Mix_v13",
+  "development_seeds": [
+    1801,
+    1807,
+    1811
+  ],
+  "confirmation_seeds": [
+    1901,
+    1907,
+    1913,
+    1931,
+    1933,
+    1949,
+    1951
+  ],
+  "activation": "shift_score_only",
+  "activation_threshold": 0.15,
+  "partial_weights": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "sizes": {
+    "source": 8000,
+    "adapt": 6000,
+    "mixture": 4500,
+    "selection": 14000,
+    "calibration": 7000,
+    "utility": 7000,
+    "test": 18000
+  },
+  "source_sha256": "184b9bc1439bb49dd72d6b76932c1fbbc54a63b5bf0790c159add35748cecbc2"
+}

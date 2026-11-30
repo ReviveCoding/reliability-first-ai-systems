@@ -1,0 +1,14 @@
+priority,task,status,evidence
+P0,C-Mix remove regime-label activation,COMPLETE,label-free shift score; 7/7 mixture activation and 0 non-mixture activations
+P0,A define mean and max-seed fallback limits,COMPLETE,mean<=3% and max<=5% preregistered in v13
+P0,ABC separate safety deployment and scientific promotion,COMPLETE,distinct safety_deployed and science_deployed arms
+P0,C-Mix rename method to shift-gated expert adaptation,COMPLETE,v13 report and limitations
+P1,A receipt-stratified program-3 qualification,COMPLETE,program 3 qualified 7/7; fallback tail remained
+P1,ABC risk-matched scalar baseline,IN_PROGRESS,full 7-seed confirmatory run
+P1,ABC proposal oracle audit,COMPLETE,KITTI CAL diagnostic completed
+P1,C-Mix partial activation and completion-first selector,COMPLETE,weights evaluated; full weight selected in all active cells
+P1,ABC variable-object allocator,COMPLETE,conservative DP implemented and tested through 40 objects
+P2,KITTI frozen proposal E1,PARTIAL_DIAGNOSTIC,COCO YOLOv8n headroom only; trained KITTI proposals unavailable
+P2,A receipt corruption benchmark,COMPLETE,integrity and semantic attacks evaluated
+P2,C-Mix real logging pilot,BLOCKED_EXTERNAL_ASSET,no propensity-bearing real logs
+P2,ABC NMS and missing-detection E2-E3,BLOCKED_EXTERNAL_ASSET,no compatible trained detector/correction pipeline

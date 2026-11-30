@@ -1,0 +1,13 @@
+{
+  "version": "v12-top3",
+  "framework": "Certificate-Aware Branch and Risk Budget Compilation",
+  "development_seeds": [1501, 1507, 1511],
+  "confirmation_seeds": [1709, 1721, 1733, 1741, 1753, 1777, 1789],
+  "tracks": {
+    "ABC": "image-level incremental-risk budget allocator with fixed HGB object-action risk model",
+    "A": "branch-admissible evidence guard with structural stop semantics, independent branch qualification, and propensity support",
+    "C_Mix": "robust latent-mixture completion-first recovery optimizer with shift activation"
+  },
+  "test_policy": "No feature, threshold, budget, branch, or candidate changes after confirmatory test access.",
+  "external_policy": "Real detector and live tool-agent claims remain blocked until external assets are executed."
+}

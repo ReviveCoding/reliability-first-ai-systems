@@ -1,25 +1,11 @@
-# Reliability-First AI Systems v0.10.0 Research Preview
+# Source restoration for the v13 research snapshot
 
-This private prerelease freezes the v10 research record for four reliability-first decision-policy tracks.
+This update restores the experiment implementations, analysis programs, test suite, baseline data, frozen protocols, and result summaries that were missing from the repository.
 
-## Included in this archival snapshot
+The original v13 algorithms and recorded results are unchanged. A source-integrity check verifies the restored files against the frozen package manifest. Research CI installs the verified Python 3.12 environment and runs all 277 contract tests and the v13 smoke checks.
 
-- quantitative v10 results in English and Korean
-- frozen protocol metadata and confirmation seeds
-- approved and restricted claim ledger
-- explicit limitations and non-claims
-- positive, negative, and inconclusive findings
-- repository source archive generated from the tagged private commit
+The comprehensive English technical report is included under `docs/`. The previous v10 documentation remains available as a historical archive, and the existing v0.10.0 tag and draft release are unchanged.
 
-## Main supported findings
+The three compressed confirmatory row files remain in the full frozen v13 package. This commit does not claim that the complete binary package has been attached to a new GitHub Release.
 
-- Prognostics: a weak amplitude path reduced synthetic maintenance waste by 4.17%, below the preregistered 7% practical threshold.
-- Box correction: the object-structured router reduced synthetic image risk by 0.95 percentage point, excess area by 5.76%, and improved F1 by 1.496% relative.
-- Recovery adaptation: cross-fitted family selection improved mixture-shift utility by approximately 0.019 to 0.023, without consistent gains across all regimes.
-- Agent verification: conditional routing improved completion but increased harm and failed direct certification in every seed.
-
-## Important boundaries
-
-This is not a production safety system. No live LLM-agent evaluation, exact original MATLAB PHT reproduction, pretrained real-detector/NMS evaluation, or production deployment is claimed.
-
-The draft prerelease contains the tagged repository snapshot. The large frozen multi-million-row reproducibility bundle is maintained separately and must be attached only after a separate transfer and checksum audit.
+The reported findings retain their original limits: controlled synthetic studies, unmet practical or fallback thresholds, and diagnostic external checks rather than production safety validation.

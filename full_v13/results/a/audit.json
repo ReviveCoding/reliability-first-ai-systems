@@ -1,0 +1,3214 @@
+[
+  {
+    "seed": 1901,
+    "selection": {
+      "feasible": true,
+      "chosen_kappa": 0.0,
+      "chosen_harm_margin": 0.002,
+      "group_records": [
+        {
+          "harm": 0.006939753688867157,
+          "completion": 0.9578744125758515,
+          "cost": 1.618252796614774,
+          "harm_upper": 0.01275020682405162,
+          "completion_lower": 0.9436828984027864
+        },
+        {
+          "harm": 0.011292981209411003,
+          "completion": 0.9661529436951277,
+          "cost": 1.5809114146509808,
+          "harm_upper": 0.018300410416911328,
+          "completion_lower": 0.9541186002431172
+        },
+        {
+          "harm": 0.005288580656349121,
+          "completion": 0.9705977585181477,
+          "cost": 2.2703521901203256,
+          "harm_upper": 0.010467356695722518,
+          "completion_lower": 0.9585783734735154
+        },
+        {
+          "harm": 0.021460854903339373,
+          "completion": 0.9320188005649807,
+          "cost": 2.6507817314477458,
+          "harm_upper": 0.031211059676228815,
+          "completion_lower": 0.9144703493023325
+        }
+      ],
+      "candidate_count": 15
+    },
+    "v12_qualification": {
+      "1": {
+        "program": 1,
+        "n": 1000,
+        "eligible_pool": 1774,
+        "harm_upper": 0.031064736387214662,
+        "completion_lower": 0.9257221609262106,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "2": {
+        "program": 2,
+        "n": 1000,
+        "eligible_pool": 0,
+        "harm_upper": 0.7447468612917536,
+        "completion_lower": 0.23338562545877733,
+        "passed": false,
+        "source": "targeted_independent_eligible"
+      },
+      "3": {
+        "program": 3,
+        "n": 1000,
+        "eligible_pool": 1968,
+        "harm_upper": 0.022832048471222725,
+        "completion_lower": 0.9352118070008943,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "5": {
+        "program": 5,
+        "n": 1000,
+        "eligible_pool": 8226,
+        "harm_upper": 0.03502116440633102,
+        "completion_lower": 0.9257221609262106,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "10": {
+        "program": 10,
+        "n": 1000,
+        "eligible_pool": 3761,
+        "harm_upper": 0.01539757278422257,
+        "completion_lower": 0.9585445328376354,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "7": {
+        "program": 7,
+        "n": 248,
+        "type": "structural_stop",
+        "invariant": true,
+        "passed": true
+      }
+    },
+    "stratified_qualification": {
+      "1": {
+        "program": 1,
+        "n": 1000,
+        "eligible_pool": 2429,
+        "harm_upper": 0.029725939457825194,
+        "completion_lower": 0.9436529929526811,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "2": {
+        "program": 2,
+        "n": 1000,
+        "eligible_pool": 0,
+        "harm_upper": 0.7390211963491823,
+        "completion_lower": 0.24287716767615541,
+        "passed": false,
+        "source": "receipt_stratified_targeted"
+      },
+      "3": {
+        "program": 3,
+        "n": 1000,
+        "eligible_pool": 2102,
+        "harm_upper": 0.022832048471222725,
+        "completion_lower": 0.949781808530139,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "5": {
+        "program": 5,
+        "n": 1000,
+        "eligible_pool": 11439,
+        "harm_upper": 0.028375603218674102,
+        "completion_lower": 0.922199495919531,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "10": {
+        "program": 10,
+        "n": 1000,
+        "eligible_pool": 4897,
+        "harm_upper": 0.025635450557525405,
+        "completion_lower": 0.9610975003481945,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "7": {
+        "program": 7,
+        "n": 248,
+        "type": "structural_stop",
+        "invariant": true,
+        "passed": true
+      }
+    },
+    "certificates": {
+      "service_reference": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.02974040407244641,
+            "completion_lower": 0.9413646060545705
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.035733984369919036,
+            "completion_lower": 0.9345087178644417
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.012840719479612002,
+            "completion_lower": 0.9502675351890159
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.01979254021655385,
+            "completion_lower": 0.9364894738425137
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 8316,
+            "harm_upper": 0.03921935951279158,
+            "completion_lower": 0.9344714140508,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 6068,
+            "harm_upper": 0.020532421717283228,
+            "completion_lower": 0.942734294037008,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 9562,
+            "harm_upper": 0.011942115068230848,
+            "completion_lower": 0.9539659080266364,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 7,
+            "n": 54,
+            "harm_upper": 0.1277028676154327,
+            "completion_lower": 0.0,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      },
+      "v12_compiled": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.014859452645863337,
+            "completion_lower": 0.9588913065165462
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.01881633927909488,
+            "completion_lower": 0.9559447248848624
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.012636955975341676,
+            "completion_lower": 0.9535591758524901
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.017835439016078345,
+            "completion_lower": 0.9402795326069969
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 3589,
+            "harm_upper": 0.025467741328873913,
+            "completion_lower": 0.9444574768008445,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 3891,
+            "harm_upper": 0.02288303247970216,
+            "completion_lower": 0.9387414865011626,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 8963,
+            "harm_upper": 0.012081825174231998,
+            "completion_lower": 0.9534275204688472,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 7,
+            "n": 54,
+            "type": "structural_stop",
+            "invariant": true,
+            "passed": true
+          },
+          {
+            "program": 10,
+            "n": 7503,
+            "harm_upper": 0.012846599540861967,
+            "completion_lower": 0.9691713654735752,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      },
+      "receipt_stratified": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.014257187889704308,
+            "completion_lower": 0.9592605054431954
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.0184245674904531,
+            "completion_lower": 0.9568642334031783
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.012228265664811439,
+            "completion_lower": 0.9541090454833748
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.018228391143846497,
+            "completion_lower": 0.9397373727115853
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 3589,
+            "harm_upper": 0.025467741328873913,
+            "completion_lower": 0.9444574768008445,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 3076,
+            "harm_upper": 0.014786945207357653,
+            "completion_lower": 0.9454846393428588,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 9778,
+            "harm_upper": 0.01465231658031302,
+            "completion_lower": 0.9511292827910303,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 7,
+            "n": 54,
+            "type": "structural_stop",
+            "invariant": true,
+            "passed": true
+          },
+          {
+            "program": 10,
+            "n": 7503,
+            "harm_upper": 0.012846599540861967,
+            "completion_lower": 0.9691713654735752,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      },
+      "deployed": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.014257187889704308,
+            "completion_lower": 0.9592605054431954
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.0184245674904531,
+            "completion_lower": 0.9568642334031783
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.012228265664811439,
+            "completion_lower": 0.9541090454833748
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.018228391143846497,
+            "completion_lower": 0.9397373727115853
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 3589,
+            "harm_upper": 0.025467741328873913,
+            "completion_lower": 0.9444574768008445,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 3076,
+            "harm_upper": 0.014786945207357653,
+            "completion_lower": 0.9454846393428588,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 9778,
+            "harm_upper": 0.01465231658031302,
+            "completion_lower": 0.9511292827910303,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 7,
+            "n": 54,
+            "type": "structural_stop",
+            "invariant": true,
+            "passed": true
+          },
+          {
+            "program": 10,
+            "n": 7503,
+            "harm_upper": 0.012846599540861967,
+            "completion_lower": 0.9691713654735752,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "utility": {
+      "service_reference": {
+        "harm": 0.017055555555555556,
+        "safe_completion": 0.9507777777777778,
+        "cost": 2.4619222222222223,
+        "stop_fraction": 0.03216666666666667,
+        "commit_rate": 0.9678333333333333,
+        "commit_conditional_harm": 0.017622409735376845,
+        "fallback_fraction": 0.0
+      },
+      "v12_compiled": {
+        "harm": 0.011055555555555556,
+        "safe_completion": 0.9597222222222223,
+        "cost": 2.0317805555555553,
+        "stop_fraction": 0.029222222222222222,
+        "commit_rate": 0.9707777777777777,
+        "commit_conditional_harm": 0.011388348403342108,
+        "fallback_fraction": 0.0
+      },
+      "receipt_stratified": {
+        "harm": 0.01138888888888889,
+        "safe_completion": 0.9597777777777777,
+        "cost": 2.030636111111111,
+        "stop_fraction": 0.028833333333333332,
+        "commit_rate": 0.9711666666666666,
+        "commit_conditional_harm": 0.011727017905154168,
+        "fallback_fraction": 0.032
+      }
+    },
+    "deployed": true,
+    "v12_mapping": {
+      "0": 1,
+      "1": 1,
+      "2": 3,
+      "3": 3,
+      "4": 5,
+      "5": 5,
+      "10": 10,
+      "7": 7
+    },
+    "v13_mapping": {
+      "0": 1,
+      "1": 1,
+      "2": 3,
+      "3": 3,
+      "4": 5,
+      "5": 5,
+      "10": 10,
+      "7": 7
+    }
+  },
+  {
+    "seed": 1907,
+    "selection": {
+      "feasible": true,
+      "chosen_kappa": 0.0,
+      "chosen_harm_margin": 0.002,
+      "group_records": [
+        {
+          "harm": 0.0152186771957608,
+          "completion": 0.9686863390045783,
+          "cost": 1.5252317057692824,
+          "harm_upper": 0.02377937570476663,
+          "completion_lower": 0.9563913944453487
+        },
+        {
+          "harm": 0.0135658178079528,
+          "completion": 0.9656001142443718,
+          "cost": 1.5216810843818394,
+          "harm_upper": 0.021608576341611,
+          "completion_lower": 0.953321274114848
+        },
+        {
+          "harm": 0.014293780468370201,
+          "completion": 0.9569385706475165,
+          "cost": 2.0828946942415576,
+          "harm_upper": 0.022765591565829663,
+          "completion_lower": 0.9423768885505114
+        },
+        {
+          "harm": 0.02278992313871109,
+          "completion": 0.9462792977688318,
+          "cost": 2.5691393030222853,
+          "harm_upper": 0.03305099552639394,
+          "completion_lower": 0.9302468679481738
+        }
+      ],
+      "candidate_count": 15
+    },
+    "v12_qualification": {
+      "1": {
+        "program": 1,
+        "n": 1000,
+        "eligible_pool": 2620,
+        "harm_upper": 0.041455467162364645,
+        "completion_lower": 0.9210291709459497,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "2": {
+        "program": 2,
+        "n": 1000,
+        "eligible_pool": 0,
+        "harm_upper": 0.7313738852687148,
+        "completion_lower": 0.24763228930422843,
+        "passed": false,
+        "source": "targeted_independent_eligible"
+      },
+      "3": {
+        "program": 3,
+        "n": 1000,
+        "eligible_pool": 1924,
+        "harm_upper": 0.025635450557525405,
+        "completion_lower": 0.9340172047024892,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "5": {
+        "program": 5,
+        "n": 1000,
+        "eligible_pool": 7456,
+        "harm_upper": 0.018465810215149876,
+        "completion_lower": 0.932825149217343,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "10": {
+        "program": 10,
+        "n": 1000,
+        "eligible_pool": 4141,
+        "harm_upper": 0.024242611943256376,
+        "completion_lower": 0.9485484059746654,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "7": {
+        "program": 7,
+        "n": 248,
+        "type": "structural_stop",
+        "invariant": true,
+        "passed": true
+      }
+    },
+    "stratified_qualification": {
+      "1": {
+        "program": 1,
+        "n": 1000,
+        "eligible_pool": 3614,
+        "harm_upper": 0.05877388679878557,
+        "completion_lower": 0.9163660832085815,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "2": {
+        "program": 2,
+        "n": 1000,
+        "eligible_pool": 0,
+        "harm_upper": 0.7313738852687148,
+        "completion_lower": 0.24858404896471065,
+        "passed": false,
+        "source": "receipt_stratified_targeted"
+      },
+      "3": {
+        "program": 3,
+        "n": 1000,
+        "eligible_pool": 2039,
+        "harm_upper": 0.018465810215149876,
+        "completion_lower": 0.9352118070008943,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "5": {
+        "program": 5,
+        "n": 1000,
+        "eligible_pool": 10347,
+        "harm_upper": 0.022832048471222725,
+        "completion_lower": 0.9304483676578764,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "10": {
+        "program": 10,
+        "n": 1000,
+        "eligible_pool": 5423,
+        "harm_upper": 0.012120308548283458,
+        "completion_lower": 0.9676070128956021,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "7": {
+        "program": 7,
+        "n": 248,
+        "type": "structural_stop",
+        "invariant": true,
+        "passed": true
+      }
+    },
+    "certificates": {
+      "service_reference": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.03759273921750735,
+            "completion_lower": 0.9355887601681389
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.0377782866565591,
+            "completion_lower": 0.9348686345552489
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.02974040407244641,
+            "completion_lower": 0.9393760699539451
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.02690218519657027,
+            "completion_lower": 0.9395567077007612
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 11882,
+            "harm_upper": 0.04502536654637791,
+            "completion_lower": 0.9298985245125774,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 5580,
+            "harm_upper": 0.025638388822284475,
+            "completion_lower": 0.9430184299659881,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 6538,
+            "harm_upper": 0.01159923759994913,
+            "completion_lower": 0.9521664296558086,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      },
+      "v12_compiled": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.02250409449568819,
+            "completion_lower": 0.9531928032077704
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.016255032586959442,
+            "completion_lower": 0.9587067826948475
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.018620549005571564,
+            "completion_lower": 0.9519117715426763
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.01940259692522942,
+            "completion_lower": 0.949355377990568
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 5470,
+            "harm_upper": 0.03795559663586167,
+            "completion_lower": 0.9361116789029397,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 3850,
+            "harm_upper": 0.024678014156916537,
+            "completion_lower": 0.9432764198917141,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 6460,
+            "harm_upper": 0.01135931591601574,
+            "completion_lower": 0.9526071047081525,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 10,
+            "n": 8220,
+            "harm_upper": 0.009823566113127704,
+            "completion_lower": 0.9700945996179838,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      },
+      "receipt_stratified": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.022311378550320598,
+            "completion_lower": 0.9535591758524901
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.016255032586959442,
+            "completion_lower": 0.9585223088144562
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.017441661505510787,
+            "completion_lower": 0.9524605457078315
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.019987252576017477,
+            "completion_lower": 0.9491730553893407
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 5470,
+            "harm_upper": 0.03795559663586167,
+            "completion_lower": 0.9361116789029397,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 3047,
+            "harm_upper": 0.019551585515425445,
+            "completion_lower": 0.9460830311544461,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 7263,
+            "harm_upper": 0.014252311630749167,
+            "completion_lower": 0.9510693714026215,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 10,
+            "n": 8220,
+            "harm_upper": 0.009823566113127704,
+            "completion_lower": 0.9700945996179838,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      },
+      "deployed": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.022311378550320598,
+            "completion_lower": 0.9535591758524901
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.016255032586959442,
+            "completion_lower": 0.9585223088144562
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.017441661505510787,
+            "completion_lower": 0.9524605457078315
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.019987252576017477,
+            "completion_lower": 0.9491730553893407
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 5470,
+            "harm_upper": 0.03795559663586167,
+            "completion_lower": 0.9361116789029397,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 3047,
+            "harm_upper": 0.019551585515425445,
+            "completion_lower": 0.9460830311544461,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 7263,
+            "harm_upper": 0.014252311630749167,
+            "completion_lower": 0.9510693714026215,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 10,
+            "n": 8220,
+            "harm_upper": 0.009823566113127704,
+            "completion_lower": 0.9700945996179838,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "utility": {
+      "service_reference": {
+        "harm": 0.024277777777777777,
+        "safe_completion": 0.9459444444444445,
+        "cost": 2.3319055555555552,
+        "stop_fraction": 0.029777777777777778,
+        "commit_rate": 0.9702222222222222,
+        "commit_conditional_harm": 0.025022904260192397,
+        "fallback_fraction": 0.0
+      },
+      "v12_compiled": {
+        "harm": 0.015111111111111112,
+        "safe_completion": 0.9592777777777778,
+        "cost": 1.916272222222222,
+        "stop_fraction": 0.025611111111111112,
+        "commit_rate": 0.9743888888888889,
+        "commit_conditional_harm": 0.015508295797936028,
+        "fallback_fraction": 0.0
+      },
+      "receipt_stratified": {
+        "harm": 0.014722222222222222,
+        "safe_completion": 0.9597777777777777,
+        "cost": 1.9161388888888888,
+        "stop_fraction": 0.0255,
+        "commit_rate": 0.9745,
+        "commit_conditional_harm": 0.015107462516390172,
+        "fallback_fraction": 0.03194444444444444
+      }
+    },
+    "deployed": true,
+    "v12_mapping": {
+      "0": 1,
+      "1": 1,
+      "2": 3,
+      "3": 3,
+      "4": 5,
+      "5": 5,
+      "10": 10,
+      "7": 7
+    },
+    "v13_mapping": {
+      "0": 1,
+      "1": 1,
+      "2": 3,
+      "3": 3,
+      "4": 5,
+      "5": 5,
+      "10": 10,
+      "7": 7
+    }
+  },
+  {
+    "seed": 1913,
+    "selection": {
+      "feasible": true,
+      "chosen_kappa": 0.0,
+      "chosen_harm_margin": 0.002,
+      "group_records": [
+        {
+          "harm": 0.00987199820030752,
+          "completion": 0.968289680331478,
+          "cost": 1.443390049854926,
+          "harm_upper": 0.01680508738639725,
+          "completion_lower": 0.9562095299604948
+        },
+        {
+          "harm": 0.005804967649969636,
+          "completion": 0.97209132780894,
+          "cost": 1.671084079450015,
+          "harm_upper": 0.01107123658643289,
+          "completion_lower": 0.9604944764550922
+        },
+        {
+          "harm": 0.012124862698953333,
+          "completion": 0.9690480515034288,
+          "cost": 2.1678725045398126,
+          "harm_upper": 0.019898339012084494,
+          "completion_lower": 0.9564863449251297
+        },
+        {
+          "harm": 0.0030476738140228304,
+          "completion": 0.9677926432451902,
+          "cost": 2.654262875907615,
+          "harm_upper": 0.005982954043218192,
+          "completion_lower": 0.9556311899377344
+        }
+      ],
+      "candidate_count": 15
+    },
+    "v12_qualification": {
+      "1": {
+        "program": 1,
+        "n": 1000,
+        "eligible_pool": 2562,
+        "harm_upper": 0.04649219215626401,
+        "completion_lower": 0.9233717352887535,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "2": {
+        "program": 2,
+        "n": 1000,
+        "eligible_pool": 0,
+        "harm_upper": 0.7294597540049317,
+        "completion_lower": 0.25144078498281613,
+        "passed": false,
+        "source": "targeted_independent_eligible"
+      },
+      "3": {
+        "program": 3,
+        "n": 1000,
+        "eligible_pool": 1383,
+        "harm_upper": 0.027012565303835372,
+        "completion_lower": 0.9412261132012144,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "5": {
+        "program": 5,
+        "n": 1000,
+        "eligible_pool": 8055,
+        "harm_upper": 0.024242611943256376,
+        "completion_lower": 0.9304483676578764,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "10": {
+        "program": 10,
+        "n": 1000,
+        "eligible_pool": 3914,
+        "harm_upper": 0.027012565303835372,
+        "completion_lower": 0.9560154865968374,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "7": {
+        "program": 7,
+        "n": 248,
+        "type": "structural_stop",
+        "invariant": true,
+        "passed": true
+      }
+    },
+    "stratified_qualification": {
+      "1": {
+        "program": 1,
+        "n": 1000,
+        "eligible_pool": 3322,
+        "harm_upper": 0.04524088230058002,
+        "completion_lower": 0.922199495919531,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "2": {
+        "program": 2,
+        "n": 1000,
+        "eligible_pool": 0,
+        "harm_upper": 0.7160355706410901,
+        "completion_lower": 0.25525313870824634,
+        "passed": false,
+        "source": "receipt_stratified_targeted"
+      },
+      "3": {
+        "program": 3,
+        "n": 1000,
+        "eligible_pool": 1451,
+        "harm_upper": 0.018465810215149876,
+        "completion_lower": 0.9448714310310039,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "5": {
+        "program": 5,
+        "n": 1000,
+        "eligible_pool": 11227,
+        "harm_upper": 0.02140128815552703,
+        "completion_lower": 0.9352118070008943,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "10": {
+        "program": 10,
+        "n": 1000,
+        "eligible_pool": 5182,
+        "harm_upper": 0.018465810215149876,
+        "completion_lower": 0.9585445328376354,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "7": {
+        "program": 7,
+        "n": 248,
+        "type": "structural_stop",
+        "invariant": true,
+        "passed": true
+      }
+    },
+    "certificates": {
+      "service_reference": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.03684996284629388,
+            "completion_lower": 0.9330700061539707
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.035175148637790615,
+            "completion_lower": 0.9343287956860913
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.0314338541787061,
+            "completion_lower": 0.9345087178644417
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.022118522974076724,
+            "completion_lower": 0.942450708722455
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 11517,
+            "harm_upper": 0.04458865704248491,
+            "completion_lower": 0.9275946368919156,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 3514,
+            "harm_upper": 0.022581868096402814,
+            "completion_lower": 0.9372574852921335,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 8969,
+            "harm_upper": 0.013774270394226979,
+            "completion_lower": 0.9511740238805418,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      },
+      "v12_compiled": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.01881633927909488,
+            "completion_lower": 0.9559447248848624
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.016849374334928433,
+            "completion_lower": 0.9574164944889143
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.0190119417908087,
+            "completion_lower": 0.948808517375862
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.018032016260802752,
+            "completion_lower": 0.947897788291683
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 5252,
+            "harm_upper": 0.03288158760472923,
+            "completion_lower": 0.9392718512356149,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 2772,
+            "harm_upper": 0.02057353011125588,
+            "completion_lower": 0.936704781956591,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 8343,
+            "harm_upper": 0.012977917079671804,
+            "completion_lower": 0.9514040527113662,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 10,
+            "n": 7633,
+            "harm_upper": 0.012471812868690934,
+            "completion_lower": 0.9689660665025427,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      },
+      "receipt_stratified": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.01881633927909488,
+            "completion_lower": 0.9559447248848624
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.016849374334928433,
+            "completion_lower": 0.9574164944889143
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.01940259692522942,
+            "completion_lower": 0.9486263015603125
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.01940259692522942,
+            "completion_lower": 0.9480798644995969
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 5252,
+            "harm_upper": 0.03288158760472923,
+            "completion_lower": 0.9392718512356149,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 2149,
+            "harm_upper": 0.017429318586919543,
+            "completion_lower": 0.9412578024331167,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 8966,
+            "harm_upper": 0.01520391791760936,
+            "completion_lower": 0.9495969028875341,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 10,
+            "n": 7633,
+            "harm_upper": 0.012471812868690934,
+            "completion_lower": 0.9689660665025427,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      },
+      "deployed": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.01881633927909488,
+            "completion_lower": 0.9559447248848624
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.016849374334928433,
+            "completion_lower": 0.9574164944889143
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.01940259692522942,
+            "completion_lower": 0.9486263015603125
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.01940259692522942,
+            "completion_lower": 0.9480798644995969
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 5252,
+            "harm_upper": 0.03288158760472923,
+            "completion_lower": 0.9392718512356149,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 2149,
+            "harm_upper": 0.017429318586919543,
+            "completion_lower": 0.9412578024331167,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 8966,
+            "harm_upper": 0.01520391791760936,
+            "completion_lower": 0.9495969028875341,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 10,
+            "n": 7633,
+            "harm_upper": 0.012471812868690934,
+            "completion_lower": 0.9689660665025427,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "utility": {
+      "service_reference": {
+        "harm": 0.023444444444444445,
+        "safe_completion": 0.9473888888888888,
+        "cost": 2.345044444444444,
+        "stop_fraction": 0.029166666666666667,
+        "commit_rate": 0.9708333333333333,
+        "commit_conditional_harm": 0.024148783977110157,
+        "fallback_fraction": 0.0
+      },
+      "v12_compiled": {
+        "harm": 0.013555555555555555,
+        "safe_completion": 0.9601666666666666,
+        "cost": 1.9776638888888887,
+        "stop_fraction": 0.02627777777777778,
+        "commit_rate": 0.9737222222222223,
+        "commit_conditional_harm": 0.013921378444685342,
+        "fallback_fraction": 0.0
+      },
+      "receipt_stratified": {
+        "harm": 0.013222222222222222,
+        "safe_completion": 0.9606111111111111,
+        "cost": 1.9782083333333333,
+        "stop_fraction": 0.026166666666666668,
+        "commit_rate": 0.9738333333333333,
+        "commit_conditional_harm": 0.0135775001426208,
+        "fallback_fraction": 0.02761111111111111
+      }
+    },
+    "deployed": true,
+    "v12_mapping": {
+      "0": 1,
+      "1": 1,
+      "2": 3,
+      "3": 3,
+      "4": 5,
+      "5": 5,
+      "10": 10,
+      "7": 7
+    },
+    "v13_mapping": {
+      "0": 1,
+      "1": 1,
+      "2": 3,
+      "3": 3,
+      "4": 5,
+      "5": 5,
+      "10": 10,
+      "7": 7
+    }
+  },
+  {
+    "seed": 1931,
+    "selection": {
+      "feasible": true,
+      "chosen_kappa": 0.0,
+      "chosen_harm_margin": 0.002,
+      "group_records": [
+        {
+          "harm": 0.00870923267663292,
+          "completion": 0.9690190255091043,
+          "cost": 1.5297001015023415,
+          "harm_upper": 0.015307635341009073,
+          "completion_lower": 0.956963217963351
+        },
+        {
+          "harm": 0.01970764807832432,
+          "completion": 0.943682616180797,
+          "cost": 1.6628227193391325,
+          "harm_upper": 0.029562699626224404,
+          "completion_lower": 0.9271926096430041
+        },
+        {
+          "harm": 0.005814093119697336,
+          "completion": 0.9685216118718385,
+          "cost": 2.0267298462978327,
+          "harm_upper": 0.0110993091412601,
+          "completion_lower": 0.9563371003999619
+        },
+        {
+          "harm": 0.017390251430054186,
+          "completion": 0.9513611311963655,
+          "cost": 2.6212461049624465,
+          "harm_upper": 0.026847758630082867,
+          "completion_lower": 0.9354430352275067
+        }
+      ],
+      "candidate_count": 15
+    },
+    "v12_qualification": {
+      "1": {
+        "program": 1,
+        "n": 1000,
+        "eligible_pool": 2852,
+        "harm_upper": 0.0477386955508247,
+        "completion_lower": 0.9257221609262106,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "2": {
+        "program": 2,
+        "n": 1000,
+        "eligible_pool": 83,
+        "harm_upper": 0.7141142747244982,
+        "completion_lower": 0.2609788036508177,
+        "passed": false,
+        "source": "targeted_independent_eligible"
+      },
+      "3": {
+        "program": 3,
+        "n": 1000,
+        "eligible_pool": 1233,
+        "harm_upper": 0.02140128815552703,
+        "completion_lower": 0.9364090393789535,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "5": {
+        "program": 5,
+        "n": 1000,
+        "eligible_pool": 7915,
+        "harm_upper": 0.027012565303835372,
+        "completion_lower": 0.9400174247134829,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "10": {
+        "program": 10,
+        "n": 1000,
+        "eligible_pool": 3740,
+        "harm_upper": 0.018465810215149876,
+        "completion_lower": 0.9676070128956021,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "7": {
+        "program": 7,
+        "n": 248,
+        "type": "structural_stop",
+        "invariant": true,
+        "passed": true
+      }
+    },
+    "stratified_qualification": {
+      "1": {
+        "program": 1,
+        "n": 1000,
+        "eligible_pool": 3756,
+        "harm_upper": 0.05145159402533466,
+        "completion_lower": 0.9175292115326763,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "2": {
+        "program": 2,
+        "n": 1000,
+        "eligible_pool": 0,
+        "harm_upper": 0.7169958887879989,
+        "completion_lower": 0.2562068245650081,
+        "passed": false,
+        "source": "receipt_stratified_targeted"
+      },
+      "3": {
+        "program": 3,
+        "n": 1000,
+        "eligible_pool": 1296,
+        "harm_upper": 0.01539757278422257,
+        "completion_lower": 0.9585445328376354,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "5": {
+        "program": 5,
+        "n": 1000,
+        "eligible_pool": 10948,
+        "harm_upper": 0.022832048471222725,
+        "completion_lower": 0.9340172047024892,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "10": {
+        "program": 10,
+        "n": 1000,
+        "eligible_pool": 4992,
+        "harm_upper": 0.018465810215149876,
+        "completion_lower": 0.9598178465494649,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "7": {
+        "program": 7,
+        "n": 248,
+        "type": "structural_stop",
+        "invariant": true,
+        "passed": true
+      }
+    },
+    "certificates": {
+      "service_reference": {
+        "passed": false,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.033120966315211796,
+            "completion_lower": 0.9386537890952582
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.0418464905547979,
+            "completion_lower": 0.9300176329901534
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.0184245674904531,
+            "completion_lower": 0.9495377365936423
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.02037617327138569,
+            "completion_lower": 0.9448076097129289
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 9898,
+            "harm_upper": 0.041751149342148096,
+            "completion_lower": 0.9328686948920472,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 2,
+            "n": 398,
+            "harm_upper": 0.10851757142890836,
+            "completion_lower": 0.8603184530396434,
+            "qualification_passed": true,
+            "passed": false
+          },
+          {
+            "program": 3,
+            "n": 3690,
+            "harm_upper": 0.02574362631484516,
+            "completion_lower": 0.93932810808109,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 10014,
+            "harm_upper": 0.011755529938167435,
+            "completion_lower": 0.9541014273878078,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      },
+      "v12_compiled": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.01979254021655385,
+            "completion_lower": 0.954292419262649
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.028796637756010327,
+            "completion_lower": 0.9464424020429383
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.012636955975341676,
+            "completion_lower": 0.9594451812893128
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.01724445293606955,
+            "completion_lower": 0.9499025626340956
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 5591,
+            "harm_upper": 0.03933482955249554,
+            "completion_lower": 0.9347721620079521,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 2491,
+            "harm_upper": 0.025899784918670142,
+            "completion_lower": 0.9373280819690037,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 8552,
+            "harm_upper": 0.012108134836107223,
+            "completion_lower": 0.9533456770608941,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 10,
+            "n": 7366,
+            "harm_upper": 0.010795130509561063,
+            "completion_lower": 0.9707199169396247,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      },
+      "receipt_stratified": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.019597655997826934,
+            "completion_lower": 0.9544758354427253
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.029363161243467936,
+            "completion_lower": 0.9466242080988321
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.012228265664811439,
+            "completion_lower": 0.9594451812893128
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.018228391143846497,
+            "completion_lower": 0.948808517375862
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 5591,
+            "harm_upper": 0.03933482955249554,
+            "completion_lower": 0.9347721620079521,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 1953,
+            "harm_upper": 0.018476433766444113,
+            "completion_lower": 0.9443173520536448,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 9090,
+            "harm_upper": 0.014869619007895988,
+            "completion_lower": 0.9507553771036629,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 10,
+            "n": 7366,
+            "harm_upper": 0.010795130509561063,
+            "completion_lower": 0.9707199169396247,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      },
+      "deployed": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.019597655997826934,
+            "completion_lower": 0.9544758354427253
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.029363161243467936,
+            "completion_lower": 0.9466242080988321
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.012228265664811439,
+            "completion_lower": 0.9594451812893128
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.018228391143846497,
+            "completion_lower": 0.948808517375862
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 5591,
+            "harm_upper": 0.03933482955249554,
+            "completion_lower": 0.9347721620079521,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 1953,
+            "harm_upper": 0.018476433766444113,
+            "completion_lower": 0.9443173520536448,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 9090,
+            "harm_upper": 0.014869619007895988,
+            "completion_lower": 0.9507553771036629,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 10,
+            "n": 7366,
+            "harm_upper": 0.010795130509561063,
+            "completion_lower": 0.9707199169396247,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "utility": {
+      "service_reference": {
+        "harm": 0.020666666666666667,
+        "safe_completion": 0.9519444444444445,
+        "cost": 2.394716666666666,
+        "stop_fraction": 0.02738888888888889,
+        "commit_rate": 0.9726111111111111,
+        "commit_conditional_harm": 0.021248643399782944,
+        "fallback_fraction": 0.0
+      },
+      "v12_compiled": {
+        "harm": 0.013777777777777778,
+        "safe_completion": 0.9611111111111111,
+        "cost": 1.980313888888889,
+        "stop_fraction": 0.025111111111111112,
+        "commit_rate": 0.9748888888888889,
+        "commit_conditional_harm": 0.014132664691132892,
+        "fallback_fraction": 0.0071111111111111115
+      },
+      "receipt_stratified": {
+        "harm": 0.013277777777777777,
+        "safe_completion": 0.9616111111111111,
+        "cost": 1.9811638888888887,
+        "stop_fraction": 0.025111111111111112,
+        "commit_rate": 0.9748888888888889,
+        "commit_conditional_harm": 0.013619785730567586,
+        "fallback_fraction": 0.028722222222222222
+      }
+    },
+    "deployed": true,
+    "v12_mapping": {
+      "0": 1,
+      "1": 1,
+      "2": 3,
+      "3": 3,
+      "4": 5,
+      "5": 5,
+      "10": 10,
+      "7": 7
+    },
+    "v13_mapping": {
+      "0": 1,
+      "1": 1,
+      "2": 3,
+      "3": 3,
+      "4": 5,
+      "5": 5,
+      "10": 10,
+      "7": 7
+    }
+  },
+  {
+    "seed": 1933,
+    "selection": {
+      "feasible": true,
+      "chosen_kappa": 0.0,
+      "chosen_harm_margin": 0.002,
+      "group_records": [
+        {
+          "harm": 0.010357414446726743,
+          "completion": 0.9645162982102222,
+          "cost": 2.0017528357080536,
+          "harm_upper": 0.017092886952705943,
+          "completion_lower": 0.951910275906099
+        },
+        {
+          "harm": 0.015629983323956806,
+          "completion": 0.9664600670504041,
+          "cost": 1.6829949737450063,
+          "harm_upper": 0.0241840118703542,
+          "completion_lower": 0.9544820027911411
+        },
+        {
+          "harm": 0.0051330847242521075,
+          "completion": 0.9665551756428558,
+          "cost": 2.0294171443218594,
+          "harm_upper": 0.010176142749660028,
+          "completion_lower": 0.9543019104571051
+        },
+        {
+          "harm": 0.010471913574522684,
+          "completion": 0.9727164322673331,
+          "cost": 2.2669282824755967,
+          "harm_upper": 0.016652603319117255,
+          "completion_lower": 0.9626156984168464
+        }
+      ],
+      "candidate_count": 15
+    },
+    "v12_qualification": {
+      "1": {
+        "program": 1,
+        "n": 1000,
+        "eligible_pool": 740,
+        "harm_upper": 0.3267376265572232,
+        "completion_lower": 0.6504973486104,
+        "passed": false,
+        "source": "targeted_independent_eligible"
+      },
+      "2": {
+        "program": 2,
+        "n": 1000,
+        "eligible_pool": 2,
+        "harm_upper": 0.7361551932949311,
+        "completion_lower": 0.23812824572154537,
+        "passed": false,
+        "source": "targeted_independent_eligible"
+      },
+      "3": {
+        "program": 3,
+        "n": 1000,
+        "eligible_pool": 3123,
+        "harm_upper": 0.02140128815552703,
+        "completion_lower": 0.9364090393789535,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "5": {
+        "program": 5,
+        "n": 1000,
+        "eligible_pool": 8137,
+        "harm_upper": 0.027012565303835372,
+        "completion_lower": 0.9424379294918385,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "10": {
+        "program": 10,
+        "n": 1000,
+        "eligible_pool": 4651,
+        "harm_upper": 0.028375603218674102,
+        "completion_lower": 0.9560154865968374,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "7": {
+        "program": 7,
+        "n": 248,
+        "type": "structural_stop",
+        "invariant": true,
+        "passed": true
+      }
+    },
+    "stratified_qualification": {
+      "1": {
+        "program": 1,
+        "n": 1000,
+        "eligible_pool": 1003,
+        "harm_upper": 0.03632248867196525,
+        "completion_lower": 0.931635561752525,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "2": {
+        "program": 2,
+        "n": 1000,
+        "eligible_pool": 0,
+        "harm_upper": 0.7332871001182859,
+        "completion_lower": 0.24572950301213756,
+        "passed": false,
+        "source": "receipt_stratified_targeted"
+      },
+      "3": {
+        "program": 3,
+        "n": 1000,
+        "eligible_pool": 3508,
+        "harm_upper": 0.019947215826943813,
+        "completion_lower": 0.931635561752525,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "5": {
+        "program": 5,
+        "n": 1000,
+        "eligible_pool": 11489,
+        "harm_upper": 0.025635450557525405,
+        "completion_lower": 0.9460933800443923,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "10": {
+        "program": 10,
+        "n": 1000,
+        "eligible_pool": 6201,
+        "harm_upper": 0.027012565303835372,
+        "completion_lower": 0.95475911769942,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "7": {
+        "program": 7,
+        "n": 248,
+        "type": "structural_stop",
+        "invariant": true,
+        "passed": true
+      }
+    },
+    "certificates": {
+      "service_reference": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.01979254021655385,
+            "completion_lower": 0.9442632506583907
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.03647821590731721,
+            "completion_lower": 0.9330700061539707
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.01304411024708803,
+            "completion_lower": 0.9499025626340956
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.024041031463072866,
+            "completion_lower": 0.9357688530650913
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 3562,
+            "harm_upper": 0.050290723689541225,
+            "completion_lower": 0.922936010393597,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 2,
+            "n": 17,
+            "harm_upper": 0.44691344410829614,
+            "completion_lower": 0.5530865558917045,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 12343,
+            "harm_upper": 0.02065566792391121,
+            "completion_lower": 0.9427717046761546,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 8078,
+            "harm_upper": 0.012817213788668985,
+            "completion_lower": 0.9500838189736382,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      },
+      "v12_compiled": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.012840719479612002,
+            "completion_lower": 0.9548427961055335
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.01565850050759379,
+            "completion_lower": 0.957232360381884
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.010158001334930005,
+            "completion_lower": 0.9568642334031783
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.01979254021655385,
+            "completion_lower": 0.9477157465031062
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 3,
+            "n": 7788,
+            "harm_upper": 0.015558683684240304,
+            "completion_lower": 0.9458769868070708,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 6884,
+            "harm_upper": 0.012605524468585764,
+            "completion_lower": 0.9496504683532268,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 10,
+            "n": 9328,
+            "harm_upper": 0.013495078146925136,
+            "completion_lower": 0.967604895523209,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      },
+      "receipt_stratified": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.012432808603769023,
+            "completion_lower": 0.9566802398834771
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.016651495110058902,
+            "completion_lower": 0.9581535094452022
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.010158001334930005,
+            "completion_lower": 0.9566802398834771
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.01940259692522942,
+            "completion_lower": 0.948261975318017
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 1613,
+            "harm_upper": 0.03289728943307988,
+            "completion_lower": 0.9348699029184153,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 5197,
+            "harm_upper": 0.013876348996599017,
+            "completion_lower": 0.9464206976756939,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 7862,
+            "harm_upper": 0.012715684382073045,
+            "completion_lower": 0.9503685305673397,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 10,
+            "n": 9328,
+            "harm_upper": 0.013495078146925136,
+            "completion_lower": 0.967604895523209,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      },
+      "deployed": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.012432808603769023,
+            "completion_lower": 0.9566802398834771
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.016651495110058902,
+            "completion_lower": 0.9581535094452022
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.010158001334930005,
+            "completion_lower": 0.9566802398834771
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.01940259692522942,
+            "completion_lower": 0.948261975318017
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 1613,
+            "harm_upper": 0.03289728943307988,
+            "completion_lower": 0.9348699029184153,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 5197,
+            "harm_upper": 0.013876348996599017,
+            "completion_lower": 0.9464206976756939,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 7862,
+            "harm_upper": 0.012715684382073045,
+            "completion_lower": 0.9503685305673397,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 10,
+            "n": 9328,
+            "harm_upper": 0.013495078146925136,
+            "completion_lower": 0.967604895523209,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "utility": {
+      "service_reference": {
+        "harm": 0.016277777777777776,
+        "safe_completion": 0.9523888888888888,
+        "cost": 2.663477777777778,
+        "stop_fraction": 0.03133333333333333,
+        "commit_rate": 0.9686666666666667,
+        "commit_conditional_harm": 0.016804312915806377,
+        "fallback_fraction": 0.0
+      },
+      "v12_compiled": {
+        "harm": 0.00938888888888889,
+        "safe_completion": 0.9647222222222223,
+        "cost": 2.0434944444444443,
+        "stop_fraction": 0.02588888888888889,
+        "commit_rate": 0.9741111111111111,
+        "commit_conditional_harm": 0.009638416790236113,
+        "fallback_fraction": 0.0651111111111111
+      },
+      "receipt_stratified": {
+        "harm": 0.010055555555555555,
+        "safe_completion": 0.9646111111111111,
+        "cost": 1.985866666666667,
+        "stop_fraction": 0.025333333333333333,
+        "commit_rate": 0.9746666666666667,
+        "commit_conditional_harm": 0.010316917464660283,
+        "fallback_fraction": 0.03955555555555555
+      }
+    },
+    "deployed": true,
+    "v12_mapping": {
+      "0": 3,
+      "1": 3,
+      "2": 3,
+      "3": 3,
+      "4": 5,
+      "5": 5,
+      "10": 10,
+      "7": 7
+    },
+    "v13_mapping": {
+      "0": 1,
+      "1": 1,
+      "2": 3,
+      "3": 3,
+      "4": 5,
+      "5": 5,
+      "10": 10,
+      "7": 7
+    }
+  },
+  {
+    "seed": 1949,
+    "selection": {
+      "feasible": true,
+      "chosen_kappa": 0.0,
+      "chosen_harm_margin": 0.002,
+      "group_records": [
+        {
+          "harm": 0.010598767152780592,
+          "completion": 0.9600736456646519,
+          "cost": 1.661400230261619,
+          "harm_upper": 0.017874791396615023,
+          "completion_lower": 0.9459729162846268
+        },
+        {
+          "harm": 0.013976906133596294,
+          "completion": 0.9689439561259708,
+          "cost": 1.632744897810953,
+          "harm_upper": 0.02198776033630502,
+          "completion_lower": 0.9569486559351825
+        },
+        {
+          "harm": 0.006929823438246212,
+          "completion": 0.9666166416032828,
+          "cost": 2.232851236349303,
+          "harm_upper": 0.012929116295946435,
+          "completion_lower": 0.9541759989434636
+        },
+        {
+          "harm": 0.013177956558116504,
+          "completion": 0.9563004638867106,
+          "cost": 2.4324694186056224,
+          "harm_upper": 0.020987595601559203,
+          "completion_lower": 0.9415041315256746
+        }
+      ],
+      "candidate_count": 15
+    },
+    "v12_qualification": {
+      "1": {
+        "program": 1,
+        "n": 1000,
+        "eligible_pool": 2842,
+        "harm_upper": 0.041455467162364645,
+        "completion_lower": 0.9186940738044642,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "2": {
+        "program": 2,
+        "n": 1000,
+        "eligible_pool": 76,
+        "harm_upper": 0.7169958887879989,
+        "completion_lower": 0.2609788036508177,
+        "passed": false,
+        "source": "targeted_independent_eligible"
+      },
+      "3": {
+        "program": 3,
+        "n": 1000,
+        "eligible_pool": 1222,
+        "harm_upper": 0.029725939457825194,
+        "completion_lower": 0.9280808799205718,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "5": {
+        "program": 5,
+        "n": 1000,
+        "eligible_pool": 7926,
+        "harm_upper": 0.024242611943256376,
+        "completion_lower": 0.9233717352887535,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "10": {
+        "program": 10,
+        "n": 1000,
+        "eligible_pool": 3583,
+        "harm_upper": 0.029725939457825194,
+        "completion_lower": 0.9560154865968374,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "7": {
+        "program": 7,
+        "n": 248,
+        "type": "structural_stop",
+        "invariant": true,
+        "passed": true
+      }
+    },
+    "stratified_qualification": {
+      "1": {
+        "program": 1,
+        "n": 1000,
+        "eligible_pool": 3855,
+        "harm_upper": 0.04398451340316261,
+        "completion_lower": 0.9175292115326763,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "2": {
+        "program": 2,
+        "n": 1000,
+        "eligible_pool": 0,
+        "harm_upper": 0.7044947345221505,
+        "completion_lower": 0.26766939244854693,
+        "passed": false,
+        "source": "receipt_stratified_targeted"
+      },
+      "3": {
+        "program": 3,
+        "n": 1000,
+        "eligible_pool": 1512,
+        "harm_upper": 0.010352047228891133,
+        "completion_lower": 0.9424379294918385,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "5": {
+        "program": 5,
+        "n": 1000,
+        "eligible_pool": 10624,
+        "harm_upper": 0.03239298710439783,
+        "completion_lower": 0.9424379294918385,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "10": {
+        "program": 10,
+        "n": 1000,
+        "eligible_pool": 4750,
+        "harm_upper": 0.022832048471222725,
+        "completion_lower": 0.9585445328376354,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "7": {
+        "program": 7,
+        "n": 248,
+        "type": "structural_stop",
+        "invariant": true,
+        "passed": true
+      }
+    },
+    "certificates": {
+      "service_reference": {
+        "passed": false,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.0377782866565591,
+            "completion_lower": 0.9348686345552489
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.04055481871068729,
+            "completion_lower": 0.9319919531409148
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.018620549005571564,
+            "completion_lower": 0.947897788291683
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.021345661440016452,
+            "completion_lower": 0.9431753639716218
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 10189,
+            "harm_upper": 0.04500735101670478,
+            "completion_lower": 0.9294798201274382,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 2,
+            "n": 275,
+            "harm_upper": 0.08288662480194944,
+            "completion_lower": 0.882049031414872,
+            "qualification_passed": true,
+            "passed": false
+          },
+          {
+            "program": 3,
+            "n": 3851,
+            "harm_upper": 0.026520704651553005,
+            "completion_lower": 0.9363883917713272,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 9673,
+            "harm_upper": 0.011074386205754043,
+            "completion_lower": 0.9564993507972269,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 7,
+            "n": 12,
+            "harm_upper": 0.4592581264399015,
+            "completion_lower": 0.0,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      },
+      "v12_compiled": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.021539097139376347,
+            "completion_lower": 0.9530096782392139
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.021925525662173064,
+            "completion_lower": 0.9526435497392705
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.01202331484709488,
+            "completion_lower": 0.9566802398834771
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.01605643906636814,
+            "completion_lower": 0.9530096782392139
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 5696,
+            "harm_upper": 0.033302779035245526,
+            "completion_lower": 0.9384424713123911,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 2427,
+            "harm_upper": 0.019796667615864485,
+            "completion_lower": 0.9436716776562291,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 8609,
+            "harm_upper": 0.010224067052468321,
+            "completion_lower": 0.9574300606632625,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 7,
+            "n": 12,
+            "type": "structural_stop",
+            "invariant": true,
+            "passed": true
+          },
+          {
+            "program": 10,
+            "n": 7256,
+            "harm_upper": 0.013775371870388763,
+            "completion_lower": 0.9673591036050067,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      },
+      "receipt_stratified": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.021345661440016452,
+            "completion_lower": 0.9531928032077704
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.021925525662173064,
+            "completion_lower": 0.9526435497392705
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.011612136994540249,
+            "completion_lower": 0.9568642334031783
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.015259521485066242,
+            "completion_lower": 0.9537424240451245
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 5696,
+            "harm_upper": 0.033302779035245526,
+            "completion_lower": 0.9384424713123911,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 2124,
+            "harm_upper": 0.015051274534089366,
+            "completion_lower": 0.9493157147675825,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 8912,
+            "harm_upper": 0.010550779567134188,
+            "completion_lower": 0.9565596739832456,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 7,
+            "n": 12,
+            "type": "structural_stop",
+            "invariant": true,
+            "passed": true
+          },
+          {
+            "program": 10,
+            "n": 7256,
+            "harm_upper": 0.013775371870388763,
+            "completion_lower": 0.9673591036050067,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      },
+      "deployed": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.021345661440016452,
+            "completion_lower": 0.9531928032077704
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.021925525662173064,
+            "completion_lower": 0.9526435497392705
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.011612136994540249,
+            "completion_lower": 0.9568642334031783
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.015259521485066242,
+            "completion_lower": 0.9537424240451245
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 5696,
+            "harm_upper": 0.033302779035245526,
+            "completion_lower": 0.9384424713123911,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 2124,
+            "harm_upper": 0.015051274534089366,
+            "completion_lower": 0.9493157147675825,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 8912,
+            "harm_upper": 0.010550779567134188,
+            "completion_lower": 0.9565596739832456,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 7,
+            "n": 12,
+            "type": "structural_stop",
+            "invariant": true,
+            "passed": true
+          },
+          {
+            "program": 10,
+            "n": 7256,
+            "harm_upper": 0.013775371870388763,
+            "completion_lower": 0.9673591036050067,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "utility": {
+      "service_reference": {
+        "harm": 0.022833333333333334,
+        "safe_completion": 0.9487777777777778,
+        "cost": 2.3834666666666666,
+        "stop_fraction": 0.02838888888888889,
+        "commit_rate": 0.9716111111111111,
+        "commit_conditional_harm": 0.023500486019783863,
+        "fallback_fraction": 0.0
+      },
+      "v12_compiled": {
+        "harm": 0.013111111111111112,
+        "safe_completion": 0.9617777777777777,
+        "cost": 1.9899749999999998,
+        "stop_fraction": 0.025111111111111112,
+        "commit_rate": 0.9748888888888889,
+        "commit_conditional_harm": 0.013448826077045816,
+        "fallback_fraction": 0.005944444444444444
+      },
+      "receipt_stratified": {
+        "harm": 0.012833333333333334,
+        "safe_completion": 0.9619444444444445,
+        "cost": 1.990119444444444,
+        "stop_fraction": 0.025222222222222222,
+        "commit_rate": 0.9747777777777777,
+        "commit_conditional_harm": 0.013165393821953721,
+        "fallback_fraction": 0.019777777777777776
+      }
+    },
+    "deployed": true,
+    "v12_mapping": {
+      "0": 1,
+      "1": 1,
+      "2": 3,
+      "3": 3,
+      "4": 5,
+      "5": 5,
+      "10": 10,
+      "7": 7
+    },
+    "v13_mapping": {
+      "0": 1,
+      "1": 1,
+      "2": 3,
+      "3": 3,
+      "4": 5,
+      "5": 5,
+      "10": 10,
+      "7": 7
+    }
+  },
+  {
+    "seed": 1951,
+    "selection": {
+      "feasible": true,
+      "chosen_kappa": 0.0,
+      "chosen_harm_margin": 0.002,
+      "group_records": [
+        {
+          "harm": 0.015610714507450175,
+          "completion": 0.9577722901347335,
+          "cost": 1.5284872132715008,
+          "harm_upper": 0.024471653646102355,
+          "completion_lower": 0.9436387108624615
+        },
+        {
+          "harm": 0.014251075520596982,
+          "completion": 0.9648249412989809,
+          "cost": 1.6305260630142357,
+          "harm_upper": 0.022584475530958964,
+          "completion_lower": 0.9517240174365122
+        },
+        {
+          "harm": 0.0056393250852858085,
+          "completion": 0.9685715170279556,
+          "cost": 2.1834818453615017,
+          "harm_upper": 0.010569396277283382,
+          "completion_lower": 0.9565895908468912
+        },
+        {
+          "harm": 0.013358544195092687,
+          "completion": 0.9526412084806785,
+          "cost": 2.5824542004381397,
+          "harm_upper": 0.021689005363002178,
+          "completion_lower": 0.9373397093599068
+        }
+      ],
+      "candidate_count": 15
+    },
+    "v12_qualification": {
+      "1": {
+        "program": 1,
+        "n": 1000,
+        "eligible_pool": 2520,
+        "harm_upper": 0.05145159402533466,
+        "completion_lower": 0.9245459393899712,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "2": {
+        "program": 2,
+        "n": 1000,
+        "eligible_pool": 246,
+        "harm_upper": 0.7447468612917536,
+        "completion_lower": 0.22959613836395387,
+        "passed": false,
+        "source": "targeted_independent_eligible"
+      },
+      "3": {
+        "program": 3,
+        "n": 1000,
+        "eligible_pool": 2619,
+        "harm_upper": 0.029725939457825194,
+        "completion_lower": 0.9352118070008943,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "5": {
+        "program": 5,
+        "n": 1000,
+        "eligible_pool": 6856,
+        "harm_upper": 0.025635450557525405,
+        "completion_lower": 0.9412261132012144,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "10": {
+        "program": 10,
+        "n": 1000,
+        "eligible_pool": 3702,
+        "harm_upper": 0.008430379560785024,
+        "completion_lower": 0.9662884518679967,
+        "passed": true,
+        "source": "targeted_independent_eligible"
+      },
+      "7": {
+        "program": 7,
+        "n": 248,
+        "type": "structural_stop",
+        "invariant": true,
+        "passed": true
+      }
+    },
+    "stratified_qualification": {
+      "1": {
+        "program": 1,
+        "n": 1000,
+        "eligible_pool": 3221,
+        "harm_upper": 0.05390661995560777,
+        "completion_lower": 0.9186940738044642,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "2": {
+        "program": 2,
+        "n": 1000,
+        "eligible_pool": 0,
+        "harm_upper": 0.7112306895274214,
+        "completion_lower": 0.26193390469243694,
+        "passed": false,
+        "source": "receipt_stratified_targeted"
+      },
+      "3": {
+        "program": 3,
+        "n": 1000,
+        "eligible_pool": 2926,
+        "harm_upper": 0.019947215826943813,
+        "completion_lower": 0.9448714310310039,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "5": {
+        "program": 5,
+        "n": 1000,
+        "eligible_pool": 9838,
+        "harm_upper": 0.025635450557525405,
+        "completion_lower": 0.9280808799205718,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "10": {
+        "program": 10,
+        "n": 1000,
+        "eligible_pool": 4926,
+        "harm_upper": 0.013792644677064746,
+        "completion_lower": 0.9662884518679967,
+        "passed": true,
+        "source": "receipt_stratified_targeted"
+      },
+      "7": {
+        "program": 7,
+        "n": 248,
+        "type": "structural_stop",
+        "invariant": true,
+        "passed": true
+      }
+    },
+    "certificates": {
+      "service_reference": {
+        "passed": false,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.03218443109853072,
+            "completion_lower": 0.942450708722455
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.04037009144076533,
+            "completion_lower": 0.9323512122727927
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.02804000141089169,
+            "completion_lower": 0.9364894738425137
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.023465649865228432,
+            "completion_lower": 0.9406411112204038
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 9492,
+            "harm_upper": 0.04409975472477569,
+            "completion_lower": 0.9316851986259242,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 2,
+            "n": 995,
+            "harm_upper": 0.07048155706680882,
+            "completion_lower": 0.9056060960862118,
+            "qualification_passed": true,
+            "passed": false
+          },
+          {
+            "program": 3,
+            "n": 6755,
+            "harm_upper": 0.023566539072364185,
+            "completion_lower": 0.9409939938046192,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 6728,
+            "harm_upper": 0.012538160615861564,
+            "completion_lower": 0.9549751694192776,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 7,
+            "n": 30,
+            "harm_upper": 0.21801936091053462,
+            "completion_lower": 0.0,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      },
+      "v12_compiled": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.018620549005571564,
+            "completion_lower": 0.9594451812893128
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.023465649865228432,
+            "completion_lower": 0.9520946568517128
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.01605643906636814,
+            "completion_lower": 0.9506326559706418
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.019597655997826934,
+            "completion_lower": 0.9473517654283748
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 4942,
+            "harm_upper": 0.03904366671211065,
+            "completion_lower": 0.9348237762155912,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 5322,
+            "harm_upper": 0.022963514482253564,
+            "completion_lower": 0.9406809102255281,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 6262,
+            "harm_upper": 0.012694111621101012,
+            "completion_lower": 0.9549672375917501,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 7,
+            "n": 30,
+            "type": "structural_stop",
+            "invariant": true,
+            "passed": true
+          },
+          {
+            "program": 10,
+            "n": 7444,
+            "harm_upper": 0.009197161248813356,
+            "completion_lower": 0.9746458280572751,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      },
+      "receipt_stratified": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.0184245674904531,
+            "completion_lower": 0.9596299085592347
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.023465649865228432,
+            "completion_lower": 0.9520946568517128
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.01565850050759379,
+            "completion_lower": 0.9508152724910581
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.01724445293606955,
+            "completion_lower": 0.9491730553893407
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 4942,
+            "harm_upper": 0.03904366671211065,
+            "completion_lower": 0.9348237762155912,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 4237,
+            "harm_upper": 0.014372673081565207,
+            "completion_lower": 0.9458062253524319,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 7347,
+            "harm_upper": 0.016649254995237943,
+            "completion_lower": 0.9517743961757965,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 7,
+            "n": 30,
+            "type": "structural_stop",
+            "invariant": true,
+            "passed": true
+          },
+          {
+            "program": 10,
+            "n": 7444,
+            "harm_upper": 0.009197161248813356,
+            "completion_lower": 0.9746458280572751,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      },
+      "deployed": {
+        "passed": true,
+        "bounds": [
+          {
+            "group": 0,
+            "n": 6000,
+            "harm_upper": 0.0184245674904531,
+            "completion_lower": 0.9596299085592347
+          },
+          {
+            "group": 1,
+            "n": 6000,
+            "harm_upper": 0.023465649865228432,
+            "completion_lower": 0.9520946568517128
+          },
+          {
+            "group": 2,
+            "n": 6000,
+            "harm_upper": 0.01565850050759379,
+            "completion_lower": 0.9508152724910581
+          },
+          {
+            "group": 3,
+            "n": 6000,
+            "harm_upper": 0.01724445293606955,
+            "completion_lower": 0.9491730553893407
+          }
+        ],
+        "branch_bounds": [
+          {
+            "program": 1,
+            "n": 4942,
+            "harm_upper": 0.03904366671211065,
+            "completion_lower": 0.9348237762155912,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 3,
+            "n": 4237,
+            "harm_upper": 0.014372673081565207,
+            "completion_lower": 0.9458062253524319,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 5,
+            "n": 7347,
+            "harm_upper": 0.016649254995237943,
+            "completion_lower": 0.9517743961757965,
+            "qualification_passed": true,
+            "passed": true
+          },
+          {
+            "program": 7,
+            "n": 30,
+            "type": "structural_stop",
+            "invariant": true,
+            "passed": true
+          },
+          {
+            "program": 10,
+            "n": 7444,
+            "harm_upper": 0.009197161248813356,
+            "completion_lower": 0.9746458280572751,
+            "qualification_passed": true,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "utility": {
+      "service_reference": {
+        "harm": 0.024888888888888887,
+        "safe_completion": 0.9459444444444445,
+        "cost": 2.389783333333334,
+        "stop_fraction": 0.029166666666666667,
+        "commit_rate": 0.9708333333333333,
+        "commit_conditional_harm": 0.02563662374821173,
+        "fallback_fraction": 0.0
+      },
+      "v12_compiled": {
+        "harm": 0.015222222222222222,
+        "safe_completion": 0.9587222222222223,
+        "cost": 2.000886111111111,
+        "stop_fraction": 0.026055555555555554,
+        "commit_rate": 0.9739444444444444,
+        "commit_conditional_harm": 0.015629456391534995,
+        "fallback_fraction": 0.019166666666666665
+      },
+      "receipt_stratified": {
+        "harm": 0.014555555555555556,
+        "safe_completion": 0.9596111111111111,
+        "cost": 2.0024249999999997,
+        "stop_fraction": 0.025833333333333333,
+        "commit_rate": 0.9741666666666666,
+        "commit_conditional_harm": 0.014941545480467637,
+        "fallback_fraction": 0.06283333333333334
+      }
+    },
+    "deployed": true,
+    "v12_mapping": {
+      "0": 1,
+      "1": 1,
+      "2": 3,
+      "3": 3,
+      "4": 5,
+      "5": 5,
+      "10": 10,
+      "7": 7
+    },
+    "v13_mapping": {
+      "0": 1,
+      "1": 1,
+      "2": 3,
+      "3": 3,
+      "4": 5,
+      "5": 5,
+      "10": 10,
+      "7": 7
+    }
+  }
+]

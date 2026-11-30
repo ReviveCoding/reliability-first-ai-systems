@@ -1,0 +1,18 @@
+{
+  "source": "https://data.nasa.gov/docs/legacy/CMAPSSData.zip",
+  "official_catalog": "https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data",
+  "archive_sha256": "74bef434a34db25c7bf72e668ea4cd52afe5f2cf8e44367c55a82bfd91a5a34f",
+  "files": [
+    {
+      "file": "train_FD002.txt",
+      "sha256": "dac6c4dbc4e7c1bdeb5747da3d313d05c395bb99801b44a002b26a2ba13d788f",
+      "bytes": 9082480
+    },
+    {
+      "file": "train_FD004.txt",
+      "sha256": "27ef6160b6a1dcb2613a88de9c239f763b223f02cdc41dc5cdedc5dc189b6218",
+      "bytes": 10350705
+    }
+  ],
+  "purpose": "FD002 and FD004 not used in v1; complete training trajectories only"
+}
