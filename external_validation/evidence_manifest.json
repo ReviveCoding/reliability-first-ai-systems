@@ -32,8 +32,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "87afc32b3517dbd88d80c7dff25a033284b9b9ea83e571ccb3ddbf151d15f27c",
-      "bytes": 11934
+      "sha256": "17f40cc35c90ba83a21af64a57dab82a5b9a0252bf8d148e11da846e9e0fc931",
+      "bytes": 12786
     },
     {
       "path": "audit_pilot.py",
@@ -42,8 +42,8 @@
     },
     {
       "path": "bootstrap.py",
-      "sha256": "feabbb6789bd608ad67dc91944e2d80191edd51d322e521f21db33bbd7b0e744",
-      "bytes": 5621
+      "sha256": "0536ff4574fccce9ecfe624530ec5fe0df03c0c9ee410ef4bb1714d5f5ecb2c2",
+      "bytes": 9409
     },
     {
       "path": "check_evidence.py",
@@ -87,8 +87,8 @@
     },
     {
       "path": "prepare_3b.py",
-      "sha256": "d209cdbd5751da9ce81b63045097677e6c398919dca2c12396149d16bdd629d2",
-      "bytes": 754
+      "sha256": "d705ccecc5b8ff2444954779cdbded003d7458ff106f9cf9fd7c64fb0ccd6f79",
+      "bytes": 2062
     },
     {
       "path": "protocol.json",
@@ -177,13 +177,18 @@
     },
     {
       "path": "run_agentdojo.py",
-      "sha256": "5cfa4d7622c8cdeebf885f1a05908248717a44edf4e7a35b9d59f53b4a3b7a21",
-      "bytes": 22113
+      "sha256": "1184ee379fdb0bd122c4a1995f2d563090a7c9fa994d7afdcea105bdf34eab16",
+      "bytes": 26464
     },
     {
       "path": "runtime_completion.json",
       "sha256": "558239742a0e006c9f5374ee8d72e16370195bfb47d834fe04f3b74e4ca79caf",
       "bytes": 678
+    },
+    {
+      "path": "runtime_paths.py",
+      "sha256": "75cbbd407f11447d94ffb411303e025389e18c5b4f159100e235649382cfe5e5",
+      "bytes": 7643
     },
     {
       "path": "trial_results.csv",

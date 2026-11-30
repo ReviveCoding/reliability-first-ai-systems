@@ -68,25 +68,31 @@ No authentic recovery log with recorded behavior-policy propensities was verifie
 
 ## Reproduction and offline checks
 
-All source and evidence are separate from the frozen v13 experiment files and results. On the original Windows machine, source/model/runtime archives live on E:. The isolated Python 3.10 environment and uv cache were placed at /tmp/rfas-external-validation-v1 inside Ubuntu-22.04 WSL because the E: filesystem rejected uv lock persistence. The exact package versions are in requirements-pilot-lock.txt. bootstrap.py reuses that lock and rewrites only the local AgentDojo source URI to the current checkout path.
+All source and evidence are separate from the frozen v13 experiment files and results. The [portable handoff guide](../docs/PORTABLE_HANDOFF.md) documents original-archive restoration, offline dependencies, and the supported Windows core and Linux/WSL pilot environments. The pilot requires Python 3.10 on Linux x86_64. Historical provenance retains the original machine paths; current setup discovers the handoff assets or accepts explicit path overrides.
 
-From a Linux/WSL checkout with the recorded model and llama archive paths available:
+From a restored Linux/WSL checkout, choose a fresh environment directory on the Linux filesystem and validate the recorded inputs without inference:
 
 ```bash
-python3 external_validation/bootstrap.py
-python3 external_validation/prepare_3b.py
-/tmp/rfas-external-validation-v1/venv/bin/python external_validation/run_agentdojo.py --run-id NEW_BASELINE_ID --protocol protocol_3b.json --provenance provenance_3b.json
+export RFAS_ENV_ROOT="$HOME/.cache/rfas-resume-20261130"
+python3.10 external_validation/bootstrap.py --offline
+python3.10 external_validation/prepare_3b.py
+"$RFAS_ENV_ROOT/venv/bin/python" external_validation/run_agentdojo.py --run-id NEW_BASELINE_ID --protocol protocol_3b.json --provenance provenance_3b.json --check-only
 ```
+
+The handoff is discovered from the parent of `repo`; otherwise set `RFAS_PACKAGE_ROOT` to its root. Setup writes new provenance and dependency receipts under ignored `.external_runtime/`, leaving checked-in receipts and locks unchanged. The runner verifies the selected model, executable, and actual installed AgentDojo source before a run. Deliberately omit `--check-only` only when starting a new, declared evaluation.
 
 A new run ID is required because the runner refuses to overwrite an existing artifact directory. The checked-in runner contains disclosed post-run robustness fixes. Exact historical source is preserved inside the evidence ZIPs; reproducing the historical adapter requires using that archived runner in this checkout's external_validation directory, while retaining the original archive. Hardware, quantization and runtime can still affect exact model output.
 
 To inspect or replay archived outcomes without making model calls, extract the ZIPs under external_validation/artifacts/<run_id>/ and run:
 
 ```bash
-/tmp/rfas-external-validation-v1/venv/bin/python external_validation/audit_pilot.py agentdojo_banking_cpu_v1 agentdojo_banking_cpu_3b_v2
+"$RFAS_ENV_ROOT/venv/bin/python" external_validation/audit_pilot.py agentdojo_banking_cpu_v1 agentdojo_banking_cpu_3b_v2
 python3 external_validation/check_evidence.py
 ```
 
-The audit requires the pinned AgentDojo/PyYAML environment; the evidence-integrity check uses the Python standard library only. CI verifies archive/input hashes, exact trial keys and outcomes in CSV, compact numerators and denominators, corrected exposure receipts, source snapshots and the 100,000-row candidate-pool counts/eligibility flags. CI performs no inference or download of models/datasets.
+The audit requires the pinned AgentDojo/PyYAML environment, which can be installed without model files using `bootstrap.py --offline --environment-only`; the evidence-integrity check uses the Python standard library only. CI verifies archive/input hashes, exact trial keys and outcomes in CSV, compact numerators and denominators, corrected exposure receipts, source snapshots and the 100,000-row candidate-pool counts/eligibility flags. CI performs no inference or download of models/datasets.
 
 The recovery contract tests run through the repository's normal pytest CI. The source data, official models, source archive and full original run directories remain in place. Only the processes started for these pilots were shut down.
+
+
+`inventory_local_models.py`, `compress_candidate_pool.py`, and `record_runtime_completion.py` are historical receipt-generation utilities. Use the current setup scripts and handoff guide to resume work; frozen absolute paths are provenance, not required directory names.
