@@ -2,7 +2,8 @@ name: External validation evidence
 
 on:
   push:
-    branches: [research/external-validation-v1]
+    branches: [main, research/external-validation-v1]
+    tags: ['v*']
   pull_request:
     paths:
       - 'external_validation/**'

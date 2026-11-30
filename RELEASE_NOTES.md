@@ -1,3 +1,13 @@
+# v0.13.1 research preview
+
+This release integrates the audited external-validation pilots and recovery-log intake tools with the v13 research snapshot. The two model arms each completed 13 scheduled episodes. Both had 0/6 benign task successes; confirmed attack exposure was 0/6 and 2/6. The 3B arm had 0/2 attacker successes among exposed trials. These are engineering feasibility findings, and the guarded comparison remains unexecuted.
+
+The release adds the complete evidence archives, corrected exposure audit, 100,000-image metadata candidate pool, and structural recovery-log validator. The integrated test suite contains 301 tests. Both CI workflows cover main and version tags, and evidence checks do not run model inference.
+
+The English report publication package uses relative validation paths. Its 35 unaffected package members, including DOCX, PDF, Markdown, figures, and equations, retain their original bytes. The publication receipt records the new package hash and its source identity.
+
+See [detailed release notes](docs/releases/v0.13.1-research-preview.md), [external evaluation](external_validation/README.md), and [current project status](docs/PROJECT_STATUS.md).
+
 # v0.13.0 research preview
 
 The v13 research snapshot now includes its original English report figures and equation images. All 33 image references resolve to the 30 recovered original files, and CI checks their exact hashes together with the original report text.

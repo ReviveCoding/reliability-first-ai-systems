@@ -1,6 +1,6 @@
 # Project status
 
-Updated November 30, 2026. This page describes the completed v13 research snapshot and its remaining external-validation work.
+Updated November 30, 2026. This page describes the completed v13 research snapshot, the integrated external pilots, and the remaining validation requirements.
 
 ## Research snapshot
 
@@ -8,13 +8,23 @@ The v13 implementations, baseline data, frozen protocols, test suite, summaries,
 
 | Area | Completed evidence | Remaining requirement |
 | --- | --- | --- |
-| Tool-using AI control | Direct certification in seven seeds; lower harm and cost with higher safe completion; receipt-attack diagnostics | Separate planned redirection from emergency fallback; evaluate semantic verification and a live tool-agent benchmark |
+| Tool-using AI control | Direct certification in seven seeds; lower harm and cost with higher safe completion; receipt-attack diagnostics | Separate planned redirection from emergency fallback; establish benign live-agent utility before a semantic-defense comparison |
 | Object localization | Risk-matched scalar baseline and allocator evaluation completed in seven seeds; calibration and held-out risk confirmation passed | Trained detector proposals, a genuinely untouched evaluation split, and correction evaluation including NMS and missing detections |
 | Shift adaptation | Ground-truth shift labels removed; 21 target cells activated and 42 non-target cells left unchanged | Real recovery logs with action propensities; mixed and boundary shifts; uniform-error completion target |
 | Maintenance decisions | Candidate efficiency gains and paired unsafe transitions evaluated | A policy that preserves paired safety and succeeds on an external engine cohort |
 | Human-assisted recovery | Automation and human-review trade-off quantified | Effective automated recovery under a fixed human-review budget |
 
 The three primary controlled tracks retain their original modest-gain assessment. This release does not upgrade their scientific claims or satisfy the external-validation requirements.
+
+## External pilots and data readiness
+
+The integrated AgentDojo baseline pilots each evaluated all 13 scheduled episodes. Qwen2.5-1.5B and Qwen2.5-3B each had 0/6 benign task successes. Confirmed attack exposure was 0/6 and 2/6 respectively, with 0/2 attacker successes among the exposed 3B trials. The two models are reported separately. The conditional guarded comparison was not run because its benign-utility gate failed.
+
+The evidence archives preserve requests, responses, mock state, original outcomes, executed source and exact model/runtime provenance. A separate derived audit corrects exposure measurement and reproduces all 26 objective outcomes from recorded state. These results are feasibility evidence and do not validate a v13 defense.
+
+The 100,000-image BDD100K candidate pool records previous use as unknown and all confirmatory eligibility as false. No untouched cohort was created. A local detector baseline is identified, but a compatible real correction pipeline remains unverified. No authentic propensity-bearing recovery log was verified; the 24-test intake validator checks structural consistency and explicitly does not authenticate provenance or estimate policy performance.
+
+See [pilot results and reproduction](../external_validation/README.md), [data-readiness records](../external_validation/readiness/), and [recovery-log intake](../external_validation/recovery/README.md).
 
 ## Current task register
 
@@ -33,4 +43,4 @@ The full-result check covers 5,467,000 rows and 1,078 aggregate comparisons. A f
 - [Archive, report, and fresh reaggregation verification](../release/DELIVERY_VERIFICATION.json)
 - [External-validation requirements](../release/AI_Reliability_Revision_v13_External_Status.json)
 
-The private `v0.13.0-research-preview` release packages the source revision, original full research archive, original English report package, individual DOCX and PDF documents, and checksums. Follow-up external validation is developed on a separate research branch and is not counted as v13 evidence.
+The private `v0.13.1-research-preview` release packages the integrated source, original full research archive, external pilot evidence, individual English DOCX and PDF documents, a portable report package, and checksums. The portable package changes only validation-file paths and their checksum, as recorded in [REPORT_PUBLICATION.json](../release/REPORT_PUBLICATION.json). The original `v0.13.0-research-preview` snapshot remains available. External pilot findings are distinct from the frozen v13 confirmatory evidence.
