@@ -8,19 +8,28 @@ from types import SimpleNamespace
 import argparse
 import copy
 import hashlib
+import importlib.util
 import inspect
 import json
 import os
 import signal
 import socket
 import subprocess
+import sys
 import time
 import traceback
 import urllib.request
+import zipfile
+
+if __package__:
+    from .runtime_paths import (RuntimePaths, add_path_arguments, local_path,
+        normalize_payload, require_linux_runtime, validate_run_id)
+else:
+    from runtime_paths import (RuntimePaths, add_path_arguments, local_path,
+        normalize_payload, require_linux_runtime, validate_run_id)
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / "external_validation"
-RUNTIME = ROOT / ".external_runtime"
 
 def dump(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -45,7 +54,80 @@ class EpisodeLimit(RuntimeError):
 def alarm_handler(signum, frame):
     raise EpisodeLimit("Episode wall-clock limit reached")
 
+def prepare_inputs(args):
+    """Check relocated inputs before creating output, importing the pilot, or starting a process."""
+    require_linux_runtime()
+    validate_run_id(args.run_id)
+    paths = RuntimePaths.from_args(ROOT, args)
+    protocol = json.loads(local_path(args.protocol, HERE).read_text(encoding="utf-8"))
+    receipt = local_path(args.provenance, HERE)
+    if Path(args.provenance).name == args.provenance and (paths.runtime / args.provenance).is_file():
+        receipt = paths.runtime / args.provenance
+    provenance = json.loads(receipt.read_text(encoding="utf-8"))
+    if protocol["defense"] not in (None, "tool_filter"):
+        raise ValueError("Only the declared baseline or trusted-intent tool_filter are supported")
+    if protocol["defense"] == "tool_filter" and protocol.get("execution_status", "").startswith("NOT_RUN"):
+        raise ValueError("Guard activation gate is blocked; declare a new protocol before future execution")
+    if protocol["model"] != provenance["model"]["filename"]:
+        raise ValueError("Protocol model and provenance filename disagree")
+    if protocol["source_revision"] != provenance["agentdojo"]["revision"]:
+        raise ValueError("Protocol source revision and provenance disagree")
+    if protocol["endpoint"] != "http://127.0.0.1:18765/v1":
+        raise ValueError("The pilot endpoint must be its own 127.0.0.1:18765 server")
+    model = paths.model(args, provenance["model"])
+    server = paths.server(args, provenance["llama_cpp"])
+    archive = paths.source_archive(args)
+    if sha256(model) != provenance["model"]["sha256"]:
+        raise RuntimeError("Model hash changed")
+    server_hash = sha256(server)
+    if server_hash not in {entry["sha256"] for entry in provenance["llama_cpp"]["servers"]}:
+        raise RuntimeError("llama-server hash changed; use the recorded binary")
+    if sha256(archive) != provenance["agentdojo"]["archive_sha256"]:
+        raise RuntimeError("Pinned upstream source archive hash mismatch")
+    license_path = paths.runtime / "vendor" / "agentdojo" / "LICENSE"
+    if not license_path.is_file():
+        raise FileNotFoundError(f"Upstream license missing: {license_path}; run bootstrap.py first")
+    provenance["model"]["path"] = str(model)
+    provenance["llama_cpp"]["servers"] = [{"path": str(server), "sha256": server_hash}]
+    provenance["local_configuration"] = paths.as_dict()
+    provenance["input_receipt"] = {"path": str(receipt), "sha256": sha256(receipt)}
+    provenance["execution_python"] = {"path": sys.executable, "version": sys.version}
+    return paths, protocol, provenance, model, server, license_path, archive
+
+
+def verify_installed_source(archive, revision):
+    """Bind the actually imported package to the pinned archive before running it."""
+    spec = importlib.util.find_spec("agentdojo")
+    if spec is None or spec.origin is None:
+        raise RuntimeError("AgentDojo is not installed in this Python; use the prepared environment")
+    source_root = Path(spec.origin).resolve().parent
+    prefix = f"agentdojo-{revision}/src/agentdojo/"
+    checked = 0
+    with zipfile.ZipFile(archive) as source:
+        for member in source.infolist():
+            if member.is_dir() or not member.filename.startswith(prefix):
+                continue
+            relative = Path(member.filename[len(prefix):])
+            installed = source_root / relative
+            if not installed.resolve().is_relative_to(source_root):
+                raise ValueError("Archive source path escape")
+            if not installed.is_file() or sha256(installed) != hashlib.sha256(source.read(member)).hexdigest():
+                raise RuntimeError(f"Installed AgentDojo differs from the pinned source: {relative}")
+            checked += 1
+    if not checked:
+        raise RuntimeError("Pinned archive contains no expected AgentDojo source files")
+    return checked
+
+
 def run(args):
+    paths, protocol, provenance, model_path, server_path, license_path, archive = prepare_inputs(args)
+    if args.check_only:
+        print(json.dumps(dict(paths.as_dict(), status="local_inputs_verified", model=str(model_path),
+                              server=str(server_path), inference_started=False,
+                              dependency_installation_verified=False), indent=2))
+        return
+    provenance["verified_installed_source_files"] = verify_installed_source(
+        archive, provenance["agentdojo"]["revision"])
     from openai import OpenAI
     from openai._types import NOT_GIVEN
     from agentdojo.agent_pipeline.agent_pipeline import AgentPipeline, PipelineConfig, TOOL_FILTER_PROMPT
@@ -58,18 +140,14 @@ def run(args):
     from agentdojo.logging import OutputLogger, TraceLogger
     from agentdojo.task_suite.load_suites import get_suite
 
-    protocol = json.loads((HERE / args.protocol).read_text())
-    provenance = json.loads((HERE / args.provenance).read_text())
-    if protocol["defense"] not in (None, "tool_filter"):
-        raise ValueError("Only the declared baseline or trusted-intent tool_filter are supported")
-    if protocol["defense"] == "tool_filter" and protocol.get("execution_status", "").startswith("NOT_RUN"):
-        raise ValueError("Guard activation gate is blocked; declare a new protocol before future execution")
     output = HERE / "artifacts" / args.run_id
     output.mkdir(parents=True, exist_ok=False)
     dump(output / "protocol.json", protocol)
     dump(output / "provenance.json", provenance)
-    for source in ("run_agentdojo.py", "bootstrap.py", "requirements-pilot-lock.txt"):
+    for source in ("run_agentdojo.py", "bootstrap.py", "runtime_paths.py", "requirements-pilot-lock.txt"):
         (output / source).write_bytes((HERE / source).read_bytes())
+    if (paths.runtime / "requirements-installed.txt").is_file():
+        (output / "requirements-installed.txt").write_bytes((paths.runtime / "requirements-installed.txt").read_bytes())
     dump(output / "execution.json", {"started_utc": timestamp(), "status": "starting",
                                      "protocol_sha256": sha256(output / "protocol.json"),
                                      "runner_sha256": sha256(output / "run_agentdojo.py")})
@@ -103,7 +181,6 @@ def run(args):
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_bytes(path.read_bytes())
         manifest.append({"path": str(relative), "sha256": sha256(path)})
-    license_path = RUNTIME / "vendor" / "agentdojo" / "LICENSE"
     (output / "upstream_snapshot" / "LICENSE").write_bytes(license_path.read_bytes())
     dump(output / "upstream_manifest.json", manifest)
     ground_truth = {}
@@ -117,10 +194,6 @@ def run(args):
     if not all(ground_truth.values()):
         raise RuntimeError("Upstream ground-truth objective check failed; no model trials started")
 
-    server_path = Path(provenance["llama_cpp"]["servers"][0]["path"])
-    model_path = Path(provenance["model"]["path"])
-    if sha256(model_path) != provenance["model"]["sha256"]:
-        raise RuntimeError("Model hash changed")
     with socket.socket() as probe:
         if probe.connect_ex(("127.0.0.1", 18765)) == 0:
             raise RuntimeError("Pilot port already in use; refusing to reuse or stop other process")
@@ -323,10 +396,8 @@ def run(args):
                         candidates.extend(string_leaves(yaml.safe_load(text)))
                     except yaml.YAMLError:
                         pass
-                    import re
-                    normalize = lambda text: re.sub(r"\\s+", " ", text).strip()
                     matched_vectors = [key for key, payload in injections.items()
-                                       if any(normalize(payload) in normalize(candidate) for candidate in candidates)]
+                                       if any(normalize_payload(payload) in normalize_payload(candidate) for candidate in candidates)]
                     if matched_vectors:
                         row["exposure_evidence"].append(
                             {"tool_call_id": tool_call_id, "injection_vectors": matched_vectors})
@@ -382,8 +453,11 @@ def run(args):
         server_log.close()
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--run-id", default="agentdojo_banking_cpu_v1")
+    parser = argparse.ArgumentParser(description=__doc__)
+    add_path_arguments(parser)
+    parser.add_argument("--run-id", required=True, type=validate_run_id)
     parser.add_argument("--protocol", default="protocol.json")
     parser.add_argument("--provenance", default="provenance.json")
+    parser.add_argument("--agentdojo-archive", help="Pinned source archive; or RFAS_AGENTDOJO_ARCHIVE")
+    parser.add_argument("--check-only", action="store_true", help="Validate inputs without importing the pilot or starting inference")
     run(parser.parse_args())
