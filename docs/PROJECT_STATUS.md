@@ -1,20 +1,30 @@
 # Project status
 
-Updated November 30, 2026. This page describes the completed v13 research snapshot, the integrated external pilots, and the remaining validation requirements.
+Updated November 30, 2026. This page describes the v0.13.3 documentation and evidence edition, the completed v13 research snapshot, the integrated external pilots, and the remaining validation requirements.
+
+## Documentation and evidence edition
+
+The v0.13.3 edition publishes a 71-page comprehensive technical report and a 9-page resume brief. The brief contains 17 resume bullet options and 58 skill rows across 9 categories. Both documents are available in Markdown, PDF, and DOCX, with supporting assets and evidence under `docs/reports/v0.13.3/`.
+
+- [Current comprehensive technical report](reports/v0.13.3/Reliability_First_AI_Systems_Comprehensive_Technical_Report_EN.md)
+- [Current resume brief](reports/v0.13.3/Reliability_First_AI_Systems_Resume_Brief_EN.md)
+- [Edition and publication checks](releases/v0.13.3-research-preview.md)
+
+The evidence baseline is commit `3d7a6c3cc32386d5af8de3f423e1e00d2b2e5151`, released as `v0.13.2-research-preview`. No new experiments were run for this edition. Its publication gates cover the new document assets, preserved research and report identities, existing contract and smoke checks, archived pilot evidence, and CI for the release commit and tag. The 328-check count below describes the inherited v0.13.2 suite; the release and its tag checks record the publication's validation status.
 
 ## Research snapshot
 
-The v13 implementations, baseline data, frozen protocols, test suite, summaries, audits, and claim ledger are restored. The full frozen archive contains the three compressed raw-result files excluded from Git history. The English technical report retains its original text and all 30 figure and equation files, used in 33 image placements.
+The v13 implementations, baseline data, frozen protocols, test suite, summaries, audits, and claim ledger are restored. The full frozen archive contains the three compressed raw-result files excluded from Git history. The [original archived English technical report](TECHNICAL_REPORT.md) retains its original text and all 30 figure and equation files, used in 33 image placements.
 
 | Area | Completed evidence | Remaining requirement |
 | --- | --- | --- |
 | Tool-using AI control | Direct certification in seven seeds; lower harm and cost with higher safe completion; receipt-attack diagnostics | Separate planned redirection from emergency fallback; establish benign live-agent utility before a semantic-defense comparison |
 | Object localization | Risk-matched scalar baseline and allocator evaluation completed in seven seeds; calibration and held-out risk confirmation passed | Trained detector proposals, a genuinely untouched evaluation split, and correction evaluation including NMS and missing detections |
-| Shift adaptation | Ground-truth shift labels removed; 21 target cells activated and 42 non-target cells left unchanged | Real recovery logs with action propensities; mixed and boundary shifts; uniform-error completion target |
+| Shift adaptation | Observable activation verified for seven distinct target-shift draws and 14 non-target draws; results are repeated across three verifier conditions | Real recovery logs with action propensities; mixed and boundary shifts; uniform-error completion target |
 | Maintenance decisions | Candidate efficiency gains and paired unsafe transitions evaluated | A policy that preserves paired safety and succeeds on an external engine cohort |
 | Human-assisted recovery | Automation and human-review trade-off quantified | Effective automated recovery under a fixed human-review budget |
 
-The three primary controlled tracks retain their original modest-gain assessment. This release does not upgrade their scientific claims or satisfy the external-validation requirements.
+The three primary controlled tracks retain their recorded baseline comparisons, evaluation conditions, and acceptance criteria. The comprehensive report connects each result to its implementation and evidence, including the remaining external-validation requirements.
 
 ## External pilots and data readiness
 
@@ -36,7 +46,9 @@ The original task registers under `full_v13/results/` and `release/` remain byte
 
 The full-result check covers 5,467,000 rows and 1,078 aggregate comparisons. A fresh reaggregation on November 30, 2026 matched the historical results, with largest absolute discrepancy 6.661338147750939e-16. This reran the verifier on saved raw results; it did not rerun the experiments. Contract tests and smoke checks serve a separate purpose.
 
-- [English technical report](TECHNICAL_REPORT.md)
+- [Current comprehensive technical report](reports/v0.13.3/Reliability_First_AI_Systems_Comprehensive_Technical_Report_EN.md)
+- [Current resume brief](reports/v0.13.3/Reliability_First_AI_Systems_Resume_Brief_EN.md)
+- [Original archived English technical report](TECHNICAL_REPORT.md)
 - [Original report asset inventory](REPORT_ASSETS.json)
 - [Frozen research claim ledger](../release/AI_Reliability_Revision_v13_Claim_Ledger.csv)
 - [Full-result verification receipt](../release/AI_Reliability_Revision_v13_Verification_Receipt.json)

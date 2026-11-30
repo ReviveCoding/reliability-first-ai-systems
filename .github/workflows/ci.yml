@@ -40,6 +40,8 @@ jobs:
         run: python tools/verify_source_snapshot.py
       - name: Verify complete English report assets
         run: python tools/verify_report_assets.py
+      - name: Verify current report edition and source references
+        run: python tools/verify_publication.py
       - name: Run contract tests
         run: python -m pytest -q -p no:cacheprovider
       - name: Run smoke checks

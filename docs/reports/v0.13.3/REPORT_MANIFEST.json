@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "edition": "v0.13.3-research-preview",
+  "publication_date": "2026-11-30",
+  "research_snapshot": "3d7a6c3cc32386d5af8de3f423e1e00d2b2e5151",
+  "expected_markdown_image_references": 10,
+  "expected_docx_files": 3,
+  "documents": [
+    {
+      "stem": "Reliability_First_AI_Systems_Comprehensive_Technical_Report_EN",
+      "pdf_pages": 71,
+      "tables": 28,
+      "figures": 10
+    },
+    {
+      "stem": "Reliability_First_AI_Systems_Resume_Brief_EN",
+      "pdf_pages": 9,
+      "representative_bullets": 2,
+      "additional_bullets": 15,
+      "skill_rows": 58,
+      "skill_categories": 9
+    }
+  ],
+  "publication_changes": [
+    "Versioned repository and DOI source links",
+    "Corrected manuscript archive-date wording",
+    "Portable figure references and document metadata"
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3011,
+      "sha256": "43b2702608d0dea6b76a96063c2a9811db08185519c27a375a5dc01623e088dc"
+    },
+    {
+      "path": "Reliability_First_AI_Systems_Comprehensive_Technical_Report_EN.docx",
+      "bytes": 1094507,
+      "sha256": "600b53b830904c84a17c5f91db0150c3dc414a9b8f598658e45bae237b0f6d4f"
+    },
+    {
+      "path": "Reliability_First_AI_Systems_Comprehensive_Technical_Report_EN.md",
+      "bytes": 167372,
+      "sha256": "0eb1384af6a95848d0f8251426877a17e841bdfe52f12efc1ef0eb58682a06e5"
+    },
+    {
+      "path": "Reliability_First_AI_Systems_Comprehensive_Technical_Report_EN.pdf",
+      "bytes": 2242232,
+      "sha256": "19320958a64c3725b0c4d13927d5ec874f3237914f4bae1c697b01fedbb8485d"
+    },
+    {
+      "path": "Reliability_First_AI_Systems_Resume_Brief_EN.docx",
+      "bytes": 51715,
+      "sha256": "5102098706d7ed458e89ccea36b72c9f3f21fc54e26d39d4c491fac929d94a3e"
+    },
+    {
+      "path": "Reliability_First_AI_Systems_Resume_Brief_EN.md",
+      "bytes": 29322,
+      "sha256": "4640e3d198d25ea422d01c26a34d129ae8d6d0aac637a21874f9e30089cb8334"
+    },
+    {
+      "path": "Reliability_First_AI_Systems_Resume_Brief_EN.pdf",
+      "bytes": 269851,
+      "sha256": "c4fce15e983223fad7fc021b71c3003607ce53fec7e6e6d9213c70cb7912ac64"
+    },
+    {
+      "path": "assets/figure_01_decision_lifecycle.png",
+      "bytes": 119606,
+      "sha256": "88313c0aad187f3c32149e534892e693124d4f448a8e21b56d81ba78899cc520"
+    },
+    {
+      "path": "assets/figure_02_execution_effects.png",
+      "bytes": 74636,
+      "sha256": "6013f44bab00d47a0a4c06b1a3cbea8706bb1b868505dfda3ba6c7cade3c3237"
+    },
+    {
+      "path": "assets/figure_03_pht_architecture.png",
+      "bytes": 171169,
+      "sha256": "e442c92e204fe017c472e0cb7ef29ce43cb735ec149959bb541424e204a7c3cd"
+    },
+    {
+      "path": "assets/figure_04_maintenance_tradeoff.png",
+      "bytes": 103919,
+      "sha256": "28e73ea6535023a9b76bc7355493bcf7f87c254b2d3e9a1d0f5a400c41cf3c78"
+    },
+    {
+      "path": "assets/figure_05_localization_tradeoff.png",
+      "bytes": 184324,
+      "sha256": "e6c593bbd8347687af71b22ff29a86f48b21e174b310d182540afa61714ca514"
+    },
+    {
+      "path": "assets/figure_06_recovery_effects.png",
+      "bytes": 91851,
+      "sha256": "8de6e93e1412250358d3619cfc69b20c3a5179eb2aec28fcd7e7a856a4b50600"
+    },
+    {
+      "path": "assets/figure_07_shift_activation.png",
+      "bytes": 102799,
+      "sha256": "b59f48c8a74d041c761ed5ebff3edcad59d1407041f1fa07ad964824ba5faa69"
+    },
+    {
+      "path": "assets/figure_08_human_review.png",
+      "bytes": 130487,
+      "sha256": "69958002165d791bc0ca724943d20b1bf1754c4449f1ad43c501691244ad6e41"
+    },
+    {
+      "path": "assets/figure_09_external_pilot.png",
+      "bytes": 80876,
+      "sha256": "2f465afecf7db6c6ad54f0634232fb89bb8979cca50e8b19a2312c7cca037dad"
+    },
+    {
+      "path": "assets/figure_10_allocator_scaling.png",
+      "bytes": 114893,
+      "sha256": "59fda5ca92ee0c3bdb6dda20d7c2b744014795546323012e57ca1ab972edd4bc"
+    },
+    {
+      "path": "evidence/ABC_Bbox_Manuscript_20260806.docx",
+      "bytes": 5164817,
+      "sha256": "19dad75d6a49fb317f99e6f67edbf447cd136190b8c3e91eadf0874a7ed0f7cc"
+    },
+    {
+      "path": "evidence/AI_Reliability_Revision_v10_Summary.json",
+      "bytes": 969528,
+      "sha256": "1c49514b882ac83bc5f9e69c974315085427c7c3db59b1fe37c95c733784b94b"
+    },
+    {
+      "path": "evidence/AI_Reliability_Revision_v11_Summary.json",
+      "bytes": 1143151,
+      "sha256": "106aeafab42ccbc11c6b706acd31af7cbfe8970212d93a4c049f933626186084"
+    },
+    {
+      "path": "evidence/AI_Reliability_Revision_v5_Summary.json",
+      "bytes": 96793,
+      "sha256": "e875f4c37a6eaec6207d4e04c260c757c7f24019aeaecba4b6931560b53cfbe5"
+    }
+  ]
+}
