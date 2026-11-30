@@ -23,7 +23,7 @@ class PortableRuntimeTests(unittest.TestCase):
     def setUp(self):
         self.temporary = tempfile.TemporaryDirectory()
         self.addCleanup(self.temporary.cleanup)
-        self.root = Path(self.temporary.name)
+        self.root = Path(self.temporary.name).resolve()
         values = {key: "" for key in os.environ if key.startswith("RFAS_")}
         values["XDG_CACHE_HOME"] = str(self.root / "cache")
         self.environment = mock.patch.dict(os.environ, values)
