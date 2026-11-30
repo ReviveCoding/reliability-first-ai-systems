@@ -1,3 +1,19 @@
+# v0.13.3 research preview
+
+This documentation and evidence edition publishes a 71-page comprehensive technical report and a 9-page resume brief in Markdown, PDF, and DOCX. The brief provides 17 resume bullet options and 58 skill rows across 9 categories. Supporting assets and evidence accompany the documents under `docs/reports/v0.13.3/`, and the repository entry points now lead to this edition.
+
+The evidence baseline is commit `3d7a6c3` (`v0.13.2-research-preview`). No new experiments were run, and the original report, frozen research results, pilot evidence, and scientific claim limits remain preserved. Publication checks cover the new edition, existing integrity contracts, contract and smoke tests, archived evidence, release checksums, and final-commit/tag CI.
+
+The planned release assets comprise the individual report documents, a report package, updated source package, standalone Git bundle, verification records, and checksums.
+
+See [detailed release notes](docs/releases/v0.13.3-research-preview.md), [current reports](README.md#current-reports), and [current project status](docs/PROJECT_STATUS.md).
+
+# v0.13.2 research preview
+
+The portability release added configurable runtime paths, standalone Git-bundle restoration, byte-verified original archive transfer, and offline environment setup. It expanded the suite to 328 checks and added Windows and Linux CI. Archived research files and pilot evidence retained their original bytes.
+
+See [portability release notes](docs/releases/v0.13.2-research-preview.md) and the [portable handoff guide](docs/PORTABLE_HANDOFF.md).
+
 # v0.13.1 research preview
 
 This release integrates the audited external-validation pilots and recovery-log intake tools with the v13 research snapshot. The two model arms each completed 13 scheduled episodes. Both had 0/6 benign task successes; confirmed attack exposure was 0/6 and 2/6. The 3B arm had 0/2 attacker successes among exposed trials. These are engineering feasibility findings, and the guarded comparison remains unexecuted.
