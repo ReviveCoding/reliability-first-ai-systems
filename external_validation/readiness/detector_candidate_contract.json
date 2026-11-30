@@ -1,0 +1,119 @@
+{
+  "status": "LOCAL_BASELINE_CANDIDATE_AVAILABLE_NOT_V13_FULL_PIPELINE",
+  "architecture": "Ultralytics YOLOv8n detection model",
+  "weights": {
+    "path": "C:\\Users\\bjw-0\\Downloads\\ABC_Localization_UNIFIED_v8\\work\\pretrained\\yolov8n.pt",
+    "bytes": 6549796,
+    "sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36"
+  },
+  "pretraining": "Official COCO pretrained full detector",
+  "source_url": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8n.pt",
+  "installed_ultralytics_receipt": "8.4.181",
+  "pretraining_receipt": {
+    "path": "C:\\Users\\bjw-0\\Downloads\\ABC_Localization_UNIFIED_v8\\work\\pretrained\\yolov8n.state.json",
+    "bytes": 1073,
+    "sha256": "fd6f3ccd76ea0641326faccbcd19731196af0575337dbaad68af6e42c4219c57"
+  },
+  "official_coco_class_source": {
+    "path": "C:\\Users\\bjw-0\\Downloads\\ABC_Localization_UNIFIED_v8\\.venv\\Lib\\site-packages\\ultralytics\\cfg\\datasets\\coco.yaml",
+    "bytes": 2583,
+    "sha256": "38ed1eb122fad6eed8e18dcf8da56a4b26db9c2064be41530485e2644fae9f7f"
+  },
+  "official_coco_class_count": 80,
+  "bdd_training_category_vocabulary": [
+    "bike",
+    "bus",
+    "car",
+    "drivable area",
+    "lane",
+    "motor",
+    "person",
+    "rider",
+    "traffic light",
+    "traffic sign",
+    "train",
+    "truck"
+  ],
+  "same_name_detection_class_candidates": [
+    {
+      "bdd_category": "bus",
+      "coco_category": "bus",
+      "coco_id": 5,
+      "mapping_status": "NAME_MATCH_REQUIRES_ANNOTATION_POLICY_REVIEW"
+    },
+    {
+      "bdd_category": "car",
+      "coco_category": "car",
+      "coco_id": 2,
+      "mapping_status": "NAME_MATCH_REQUIRES_ANNOTATION_POLICY_REVIEW"
+    },
+    {
+      "bdd_category": "person",
+      "coco_category": "person",
+      "coco_id": 0,
+      "mapping_status": "NAME_MATCH_REQUIRES_ANNOTATION_POLICY_REVIEW"
+    },
+    {
+      "bdd_category": "traffic light",
+      "coco_category": "traffic light",
+      "coco_id": 9,
+      "mapping_status": "NAME_MATCH_REQUIRES_ANNOTATION_POLICY_REVIEW"
+    },
+    {
+      "bdd_category": "train",
+      "coco_category": "train",
+      "coco_id": 6,
+      "mapping_status": "NAME_MATCH_REQUIRES_ANNOTATION_POLICY_REVIEW"
+    },
+    {
+      "bdd_category": "truck",
+      "coco_category": "truck",
+      "coco_id": 7,
+      "mapping_status": "NAME_MATCH_REQUIRES_ANNOTATION_POLICY_REVIEW"
+    }
+  ],
+  "conservative_initial_candidates": [
+    {
+      "bdd_category": "car",
+      "coco_id": 2
+    },
+    {
+      "bdd_category": "person",
+      "coco_id": 0
+    }
+  ],
+  "aliases_requiring_definition_review": [
+    {
+      "bdd_category": "bike",
+      "coco_category": "bicycle"
+    },
+    {
+      "bdd_category": "motor",
+      "coco_category": "motorcycle"
+    }
+  ],
+  "unsupported_direct_equivalences": [
+    "BDD rider cannot be replaced with COCO person without a declared annotation policy.",
+    "KITTI Cyclist is not automatically equivalent to a bicycle box.",
+    "BDD traffic sign is not automatically equivalent to the COCO stop sign class."
+  ],
+  "existing_training_wrapper_note": "src/abc_localization/yolo.py initializes DetectionModel(nc=target_classes) and resets the entire classification branch. Prepared yolov8n.state.pt is training initialization, not a ready frozen BDD classifier.",
+  "existing_kitti_diagnostic_candidate": {
+    "path": "C:\\Users\\bjw-0\\Downloads\\ABC_Localization_UNIFIED_v8\\eval_runs\\kitti_candidate_validation_v1\\YOLO\\detector.pt",
+    "classes": [
+      "Car",
+      "Pedestrian",
+      "Cyclist"
+    ],
+    "bounded_updates": 1024,
+    "scientific_readiness": "NOT_ESTABLISHED; heads lack full-class training support"
+  },
+  "next_gates": [
+    "Resolve complete previous-use image IDs and freeze eligible populations without reusing inspected final data.",
+    "Freeze class semantics, image preprocessing, confidence threshold, NMS and proposal inventory before evaluation.",
+    "Implement and verify the BDD metadata/annotation adapter; do not treat 137 unannotated training images as negative examples.",
+    "Train and freeze compatible real-data correction heads on development-only data, then perform the registered full allocator and NMS evaluation."
+  ],
+  "no_new_download_required_for_baseline": true,
+  "inference_executed_by_this_audit": false
+}

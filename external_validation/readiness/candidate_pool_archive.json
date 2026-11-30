@@ -1,0 +1,20 @@
+{
+  "archive": "readiness/bdd100k_candidate_pool.csv.gz",
+  "archive_bytes": 1239060,
+  "archive_sha256": "9e0058ea7944b03a79260d97306109e3e23e3898d59a484194ff1db8fbf24e17",
+  "restored_bytes": 13420157,
+  "restored_sha256": "1982823fa1aceced09ad4e326ceb4f8f69a14cec632899fcbdc84f3d747a1c96",
+  "rows": 100000,
+  "columns": [
+    "dataset",
+    "published_split",
+    "image_id",
+    "image_relative_path",
+    "annotation_record_present",
+    "previous_use_status",
+    "confirmatory_eligible",
+    "assigned_research_role",
+    "restriction"
+  ],
+  "purpose": "Metadata-only candidate inventory; no assigned calibration/final split and no proof of untouched status."
+}

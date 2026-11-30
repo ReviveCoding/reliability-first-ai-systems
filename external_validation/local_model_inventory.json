@@ -1,0 +1,39 @@
+{
+  "scope": "/mnt/e/Project11/03_Models",
+  "metadata_only": true,
+  "weights_read_or_downloaded": false,
+  "root_directories": [
+    "adapters",
+    "base",
+    "exported",
+    "gguf",
+    "manifests"
+  ],
+  "base_model_directories": [
+    "Qwen2.5-1.5B-Instruct_G2"
+  ],
+  "model_files": [
+    {
+      "relative_path": "adapters/G2_ScaleForge/bank/adapter_model.safetensors",
+      "bytes": 73911112
+    },
+    {
+      "relative_path": "adapters/G2_ScaleForge/code/adapter_model.safetensors",
+      "bytes": 73911112
+    },
+    {
+      "relative_path": "base/Qwen2.5-1.5B-Instruct_G2/model.safetensors",
+      "bytes": 3087467144
+    },
+    {
+      "relative_path": "gguf/G1/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "bytes": 1117320736
+    },
+    {
+      "relative_path": "gguf/G1/qwen2.5-3b-instruct-q4_k_m.gguf",
+      "bytes": 2104932768
+    }
+  ],
+  "stronger_tool_capable_model_verified": false,
+  "global_absence_claimed": false
+}

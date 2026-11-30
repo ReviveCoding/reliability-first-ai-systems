@@ -1,0 +1,4 @@
+# Preserve byte identities of receipts, archives, and executable sources.
+* -text
+readiness/*.json whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+trial_results.csv whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

@@ -1,0 +1,53 @@
+{
+  "created_at_utc": "2026-11-30T14:25:25.006830+00:00",
+  "candidate_pool": {
+    "path": "E:\\Project11\\01_Projects\\Reliability-First-AI-Systems\\verification\\external_readiness_20261130\\bdd100k_candidate_pool.csv",
+    "bytes": 13420157,
+    "sha256": "1982823fa1aceced09ad4e326ceb4f8f69a14cec632899fcbdc84f3d747a1c96"
+  },
+  "pool_rows": 100000,
+  "published_split_image_counts": {
+    "train": 70000,
+    "val": 10000,
+    "test": 20000
+  },
+  "annotated_image_name_counts": {
+    "train": 69863,
+    "val": 10000,
+    "test": 0
+  },
+  "train_images_without_annotation_records": 137,
+  "local_test_labels_available": false,
+  "complete_historical_used_id_registry_available": false,
+  "previous_use_status_for_all_candidates": "UNKNOWN",
+  "confirmatory_eligible_candidates": 0,
+  "new_final_split_created": false,
+  "images_opened": 0,
+  "predictions_run": 0,
+  "model_or_dataset_source_modified": false,
+  "artifacts": [
+    {
+      "path": "E:\\Project11\\01_Projects\\Reliability-First-AI-Systems\\verification\\external_readiness_20261130\\external_data_readiness_inventory.json",
+      "bytes": 7382,
+      "sha256": "4d2c4af0fd22464fedf61b92cf49638e17910b2a57c06b5b5fd93fbfaf940e1c"
+    },
+    {
+      "path": "E:\\Project11\\01_Projects\\Reliability-First-AI-Systems\\verification\\external_readiness_20261130\\detector_candidate_contract.json",
+      "bytes": 4418,
+      "sha256": "b731f6a28a25766d15cb7217a7518720cc49f55b61913d6212e9f579dbda9ae0"
+    },
+    {
+      "path": "E:\\Project11\\01_Projects\\Reliability-First-AI-Systems\\verification\\external_readiness_20261130\\recovery_log_validation_requirements.json",
+      "bytes": 3366,
+      "sha256": "caf7ff19f93eb1295cfa91e539512466a1bb7f365d9481fd202eebdbde0074e5"
+    },
+    {
+      "path": "E:\\Project11\\01_Projects\\Reliability-First-AI-Systems\\verification\\external_readiness_20261130\\recovery_log.schema.json",
+      "bytes": 4321,
+      "sha256": "d82ed5d02af6060b20066fc7df48b1bc9540c405df4cfce39eee34e2dc43527a"
+    }
+  ],
+  "schema_alignment_updated_at_utc": "2026-11-30T14:28:15.026121+00:00",
+  "initial_schema_revision_preserved": "E:\\Project11\\01_Projects\\Reliability-First-AI-Systems\\verification\\external_readiness_20261130\\initial_schema_revision",
+  "requirements_alignment_updated_at_utc": "2026-11-30T14:31:59.698598+00:00"
+}
