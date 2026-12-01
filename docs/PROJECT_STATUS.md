@@ -14,13 +14,14 @@ The two-thread Qwen2.5-7B clean-task pilot recorded 0/6 successes, including two
 
 ## Documentation and evidence edition
 
-The v0.13.3 edition publishes a 71-page comprehensive technical report and a 9-page resume brief. The brief contains 17 resume bullet options and 58 skill rows across 9 categories. Both documents are available in Markdown, PDF, and DOCX, with supporting assets and evidence under `docs/reports/v0.13.3/`.
+The December 1 documentation edition incorporates the experiments released in `v0.14.0-research-preview` at commit `40838afa70cbb0fbdb971a9e3b069482b66092b7`. The comprehensive report has 73 pages, 32 tables and 10 figures. The 11-page resume brief includes 22 bullet options and 63 applied skills across nine categories.
 
-- [Current comprehensive technical report](reports/v0.13.3/Reliability_First_AI_Systems_Comprehensive_Technical_Report_EN.md)
-- [Current resume brief](reports/v0.13.3/Reliability_First_AI_Systems_Resume_Brief_EN.md)
-- [Edition and publication checks](releases/v0.13.3-research-preview.md)
+- [Current comprehensive technical report](reports/v0.14.1/Reliability_First_AI_Systems_Comprehensive_Technical_Report_EN.md)
+- [Current resume brief](reports/v0.14.1/Reliability_First_AI_Systems_Resume_Brief_EN.md)
+- [Current edition, downloadable formats and publication checks](reports/v0.14.1/)
+- [November report edition and historical evidence](reports/v0.13.3/)
 
-The evidence baseline is commit `3d7a6c3cc32386d5af8de3f423e1e00d2b2e5151`, released as `v0.13.2-research-preview`. No new experiments were run for this edition. Its publication gates cover the new document assets, preserved research and report identities, existing contract and smoke checks, archived pilot evidence, and CI for the release commit and tag. The 328-check count below describes the inherited v0.13.2 suite; the release and its tag checks record the publication's validation status.
+The v0.13.2 research snapshot remains the source of the earlier controlled experiments. The December reports cite both fixed research snapshots. The 328-check count in the historical notes below pertains to the November suite.
 
 ## Historical v13 research snapshot
 
