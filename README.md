@@ -4,6 +4,10 @@ Research code for risk-calibrated decisions in agent verification, prognostics, 
 
 The research implementation combines the frozen v13 research snapshot with external evaluation pilots and data-readiness tools. Its v0.13.2 baseline includes 328 checks: 277 from the research snapshot, 24 for recovery-log intake, and 27 for portable setup and restoration. Frozen protocols, baseline data, result summaries, and claim ledgers preserve positive, negative, and inconclusive findings.
 
+## December 2026 external validation
+
+The [December 1 experiment report](external_validation/dec01/README.md) covers trained-detector results on KITTI, transfer to Penn-Fudan, four C-MAPSS alarm evaluations, a prospective file-restoration pilot, and two agent evaluations. The [machine-readable results](external_validation/dec01/results/) include unsuccessful comparisons and their denominators. The [project status](docs/PROJECT_STATUS.md) identifies the remaining data requirements.
+
 ## Current reports
 
 The v0.13.3 documentation and evidence edition consolidates the project through commit `3d7a6c3` (`v0.13.2-research-preview`). It publishes the current comprehensive report and resume brief. No new experiments were run for this edition.
@@ -24,13 +28,13 @@ The [original archived report](docs/TECHNICAL_REPORT.md) remains available with 
 | Recovery adaptation | Observable-shift gating with expert adaptation | Mixture-shift utility and completion improved. The uniform-error completion gain was 2.790 percentage points, below the 3-point target. |
 | Prognostics | Alarm calibration and optional LSTM studies | Earlier implementations and baseline data remain available. v13 does not claim a new prognostics improvement. |
 
-These results come primarily from controlled synthetic and simulation studies. The KITTI proposal audit is diagnostic: it does not establish performance of a trained correction pipeline or official detection AP. The repository does not establish production safety or useful live-agent defense performance.
+These are the frozen v13 results. The December study adds trained-detector AP on local KITTI development drives, an independent pedestrian benchmark, and target-specific maintenance results.
 
 ## External evaluation and data readiness
 
 Two pinned AgentDojo baseline pilots each completed 13 episodes. Both local models had 0/6 benign task successes. Confirmed attack exposure was 0/6 for Qwen2.5-1.5B and 2/6 for Qwen2.5-3B; the 3B run had 0/2 attacker successes among exposed episodes. These feasibility results do not establish useful attack resistance. The guarded comparison was not run because its benign-utility gate failed.
 
-The complete evidence archives, original and corrected measurements, exact source/model identities, and reproduction commands are in [external_validation/](external_validation/README.md). That directory also contains a 100,000-image metadata candidate pool and a structural validator for recovery logs. Previous image use, compatible correction models, and authentic action-time recovery probabilities remain unresolved requirements.
+The [archived external pilots](external_validation/README.md) include recorded outcomes, model and source identities, a 100,000-image BDD100K candidate pool, and the recovery-log validator. The December study records action-time probabilities for two real file-restoration actions. A previously unused KITTI confirmation cohort and logs covering the intended service's four recovery actions remain outstanding.
 
 ## Install and test
 
@@ -59,6 +63,8 @@ The historical LSTM programs additionally require PyTorch. It is not required fo
 The [portable handoff guide](docs/PORTABLE_HANDOFF.md) covers verified archive transfer, standalone Git restoration, offline Windows/Linux core environments, and Linux/WSL pilot setup. The full private handoff on E includes the original packages, models, runtime inputs, and dependency wheels. GitHub source downloads do not include model weights or full external image datasets.
 
 The [v0.13.2 portability release notes](docs/releases/v0.13.2-research-preview.md) describe the new setup and restoration checks. Historical research results, report documents, and pilot evidence archives retain their original bytes.
+
+For the December experiments, the private transfer folder also includes the frozen KITTI inputs, Penn-Fudan archive, matching 7B model shards and Windows CPU vision wheels. The [December reproduction instructions](external_validation/dec01/README.md#reproduction) use relocatable input paths.
 
 ## Repository layout
 
@@ -103,11 +109,11 @@ Do not interpret the source-integrity check or unit tests as a rerun of the full
 
 Read `release/AI_Reliability_Revision_v13_Claim_Ledger.csv` and the [current comprehensive report](docs/reports/v0.13.3/Reliability_First_AI_Systems_Comprehensive_Technical_Report_EN.md) before citing a result. Security attack names and statements about untested live systems are part of the research evidence.
 
-The `v0.13.3-research-preview` edition publishes the comprehensive report and resume brief with their supporting assets and evidence. It retains the existing research results and claim limits.
+The `v0.14.0-research-preview` edition adds the [December external experiments](external_validation/dec01/README.md). The `v0.13.3-research-preview` edition publishes the preceding comprehensive report and resume brief with their supporting assets and evidence.
 
 The `v0.13.1-research-preview` release includes the complete original research archive, integrated source, external pilot evidence, and English report documents. Its portable report package changes only three validation-file paths and the associated checksum; document text, DOCX, PDF, Markdown, figures, and equations retain their original bytes. [REPORT_PUBLICATION.json](release/REPORT_PUBLICATION.json) records both package identities.
 
-The report's 30 original image files are available under `docs/assets/`, and CI verifies all 33 image references and their hashes. See [current project status](docs/PROJECT_STATUS.md), [current release notes](docs/releases/v0.13.3-research-preview.md), the [v0.13.2 portability notes](docs/releases/v0.13.2-research-preview.md), the [v0.13.1 publication notes](docs/releases/v0.13.1-research-preview.md), and the [v0.13.0 snapshot notes](docs/releases/v0.13.0-research-preview.md).
+The report's 30 original image files are available under `docs/assets/`, and CI verifies all 33 image references and their hashes. See [current project status](docs/PROJECT_STATUS.md), the [December experiment report](external_validation/dec01/README.md), the [v0.13.3 report edition](docs/releases/v0.13.3-research-preview.md), the [v0.13.2 portability notes](docs/releases/v0.13.2-research-preview.md), the [v0.13.1 publication notes](docs/releases/v0.13.1-research-preview.md), and the [v0.13.0 snapshot notes](docs/releases/v0.13.0-research-preview.md).
 
 The existing `v0.10.0-research-preview` tag and draft release preserve the earlier documentation snapshot. Archived research records remain unchanged; the current task register explicitly reconciles the completed risk-matched baseline experiment.
 

@@ -1,0 +1,11 @@
+{
+  "population": 203,
+  "readback_hash_matches": 203,
+  "readback_bytes": 32084187,
+  "log_sha256": "20fcd7bb8d34b0b519453b547635b48fa9ce5b7539e4ed298e4082e03fd4cfc2",
+  "archive_sha256": "734350d1f275ff2ebf5b1d42d0638af4d034447215e9c7009790771492a5ad1e",
+  "median_elapsed_seconds": {
+    "original_zip": 0.04179685000053723,
+    "git_blob": 0.19065770000452176
+  }
+}

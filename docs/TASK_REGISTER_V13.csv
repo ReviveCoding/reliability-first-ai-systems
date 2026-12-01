@@ -8,7 +8,7 @@ P1,ABC risk-matched scalar baseline,COMPLETE,IN_PROGRESS,Seven-seed run complete
 P1,ABC proposal oracle audit,COMPLETE,COMPLETE,KITTI CAL diagnostic completed,2026-11-30
 P1,C-Mix partial activation and completion-first selector,COMPLETE,COMPLETE,weights evaluated; full weight selected in all active cells,2026-11-30
 P1,ABC variable-object allocator,COMPLETE,COMPLETE,conservative DP implemented and tested through 40 objects,2026-11-30
-P2,KITTI frozen proposal E1,PARTIAL_DIAGNOSTIC,PARTIAL_DIAGNOSTIC,COCO YOLOv8n headroom only; trained KITTI proposals unavailable,2026-11-30
+P2,KITTI frozen proposal E1,DEVELOPMENT_AUDIT_COMPLETE_CONFIRMATION_OPEN,PARTIAL_DIAGNOSTIC,external_validation/dec01/results/kitti_per_class.json and kitti_argmax.json; 918 development images across 20 drives; untouched KITTI confirmation pending,2026-12-01
 P2,A receipt corruption benchmark,COMPLETE,COMPLETE,integrity and semantic attacks evaluated,2026-11-30
-P2,C-Mix real logging pilot,BLOCKED_EXTERNAL_ASSET,BLOCKED_EXTERNAL_ASSET,no propensity-bearing real logs,2026-11-30
-P2,ABC NMS and missing-detection E2-E3,BLOCKED_EXTERNAL_ASSET,BLOCKED_EXTERNAL_ASSET,no compatible trained detector/correction pipeline,2026-11-30
+P2,C-Mix real logging pilot,TWO_ACTION_PILOT_COMPLETE_TARGET_SERVICE_OPEN,BLOCKED_EXTERNAL_ASSET,external_validation/dec01/results/artifact_recovery.json; 203 prospective offline file recoveries; four-action incident service logs pending,2026-12-01
+P2,ABC NMS and missing-detection E2-E3,DEVELOPMENT_EVALUATION_COMPLETE_CONFIRMATION_OPEN,BLOCKED_EXTERNAL_ASSET,external_validation/dec01/results/kitti_per_class.json and penn_fudan.json; five policies with missed objects and native KITTI AP; untouched KITTI confirmation pending,2026-12-01

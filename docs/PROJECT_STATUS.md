@@ -1,6 +1,16 @@
 # Project status
 
-Updated November 30, 2026. This page describes the v0.13.3 documentation and evidence edition, the completed v13 research snapshot, the integrated external pilots, and the remaining validation requirements.
+Updated December 1, 2026.
+
+## December experiments
+
+The [experiment report and evidence](../external_validation/dec01/README.md) document both trained-detector decoders, all five box policies, the external pedestrian transfer, four engine cohorts, prospective restoration and agent results. The [current task register](TASK_REGISTER_V13.csv) records the three changed research tasks.
+
+On 918 KITTI development images, per-edge correction recovered 58 additional matches among 4,920 annotated objects with the per-class decoder. The full allocator changed which boxes survived suppression on 630 images. On the independent Penn-Fudan masks, all five KITTI-derived policies missed all 423 pedestrians. A previously unused KITTI cohort remains necessary for confirmation.
+
+The restoration pilot logged probabilities before source access on 203 actual file recoveries. The intended four-action incident service still needs its own logs. On C-MAPSS, FD001 met the registered alarm criteria and the other three domains retained the reference alarm. All four evaluations used retrospective complete engine trajectories.
+
+The two-thread Qwen2.5-7B clean-task pilot recorded 0/6 successes, including two timeouts. The upstream reference passed 6/6. The live-agent utility requirement remains open.
 
 ## Documentation and evidence edition
 
@@ -12,7 +22,7 @@ The v0.13.3 edition publishes a 71-page comprehensive technical report and a 9-p
 
 The evidence baseline is commit `3d7a6c3cc32386d5af8de3f423e1e00d2b2e5151`, released as `v0.13.2-research-preview`. No new experiments were run for this edition. Its publication gates cover the new document assets, preserved research and report identities, existing contract and smoke checks, archived pilot evidence, and CI for the release commit and tag. The 328-check count below describes the inherited v0.13.2 suite; the release and its tag checks record the publication's validation status.
 
-## Research snapshot
+## Historical v13 research snapshot
 
 The v13 implementations, baseline data, frozen protocols, test suite, summaries, audits, and claim ledger are restored. The full frozen archive contains the three compressed raw-result files excluded from Git history. The [original archived English technical report](TECHNICAL_REPORT.md) retains its original text and all 30 figure and equation files, used in 33 image placements.
 
@@ -26,7 +36,7 @@ The v13 implementations, baseline data, frozen protocols, test suite, summaries,
 
 The three primary controlled tracks retain their recorded baseline comparisons, evaluation conditions, and acceptance criteria. The comprehensive report connects each result to its implementation and evidence, including the remaining external-validation requirements.
 
-## External pilots and data readiness
+## External pilots and data readiness at v0.13.3
 
 The integrated AgentDojo baseline pilots each evaluated all 13 scheduled episodes. Qwen2.5-1.5B and Qwen2.5-3B each had 0/6 benign task successes. Confirmed attack exposure was 0/6 and 2/6 respectively, with 0/2 attacker successes among the exposed 3B trials. The two models are reported separately. The conditional guarded comparison was not run because its benign-utility gate failed.
 
@@ -38,7 +48,7 @@ See [pilot results and reproduction](../external_validation/README.md), [data-re
 
 ## Current task register
 
-Use [TASK_REGISTER_V13.csv](TASK_REGISTER_V13.csv) for the reconciled status. It corrects one stale entry: the risk-matched scalar baseline experiment is complete, supported by its seven-seed results and verification receipt. Its archived entry said `IN_PROGRESS`.
+Use [TASK_REGISTER_V13.csv](TASK_REGISTER_V13.csv) for the reconciled status. The risk-matched scalar baseline has a seven-seed verification receipt. Three December entries link the trained proposals, correction and suppression results, and real restoration pilot to their new evidence.
 
 The original task registers under `full_v13/results/` and `release/` remain byte-identical to the frozen archive so the original integrity check remains meaningful. The current register records both the archived status and the reconciled status, with evidence paths.
 
@@ -63,3 +73,5 @@ The private `v0.13.1-research-preview` release packages the integrated source, o
 The portability update adds standalone Git-bundle restoration, byte-verified original archive transfer, offline dependency wheelhouses, configurable model/runtime paths, and 27 setup/restoration checks. Windows and Linux core CI cover the expanded 328-check suite; one WSL-specific check is skipped on Windows. Current setup writes only new local runtime receipts, and archived evidence remains immutable. See the [handoff guide](PORTABLE_HANDOFF.md) and [portability release notes](releases/v0.13.2-research-preview.md).
 
 The private E-drive handoff includes both recorded model files and source/runtime archives. BDD100K and KITTI images remain external and are mapped in its dataset registry. The delivery test restores at a separate path on the same host; it is not independent hardware or scientific validation.
+
+The December transfer adds the source, labels, hashes and cached proposals needed for both KITTI decoders, the three parity images, the university's Penn-Fudan archive, the pinned 7B model, and an offline Windows CPU vision wheelhouse. The [December reproduction commands](../external_validation/dec01/README.md#reproduction) work with the new release bundle and its separate private inputs.
