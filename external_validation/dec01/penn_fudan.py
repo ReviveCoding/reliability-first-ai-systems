@@ -68,7 +68,7 @@ def run(args):
     parity = []
     for item in sorted(roster["head"], key=lambda r: r["id"])[:3]:
         row = by_id[item["id"]]
-        image = Path(row["image"])
+        image = (args.kitti_images / (row["id"] + ".png") if args.kitti_images else Path(row["image"]))
         cache = args.cache / (row["id"] + ".npz")
         if sha(image) != row["image_sha256"] or sha(cache) != item["proposal_sha256"]:
             raise ValueError("Parity input identity mismatch")
@@ -139,4 +139,5 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     for name in ("penn", "cache", "detector-source", "detector-run", "kitti-result", "output"):
         p.add_argument("--" + name, required=True, type=Path)
+    p.add_argument("--kitti-images", type=Path, help="Relocated KITTI images for the three hash-checked parity inputs")
     run(p.parse_args())

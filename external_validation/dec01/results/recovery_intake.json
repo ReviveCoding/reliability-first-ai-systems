@@ -1,0 +1,38 @@
+{
+  "format_status": "STRUCTURAL_PASS",
+  "source_sha256": "20fcd7bb8d34b0b519453b547635b48fa9ce5b7539e4ed298e4082e03fd4cfc2",
+  "source_hash_scope": "exact raw bytes consumed during this validation read",
+  "records": 203,
+  "valid_records": 203,
+  "error_count": 0,
+  "errors": [],
+  "errors_truncated": false,
+  "outcome_status_counts": {
+    "observed": 203
+  },
+  "logged_action_counts": {
+    "git_blob": 93,
+    "original_zip": 110
+  },
+  "minimum_logged_action_propensity": 0.5,
+  "deterministic_decisions": 0,
+  "action_support": {
+    "git_blob": {
+      "available_decisions": 203,
+      "positive_probability_decisions": 203
+    },
+    "original_zip": {
+      "available_decisions": 203,
+      "positive_probability_decisions": 203
+    }
+  },
+  "authentic_provenance_verified": false,
+  "scientific_evaluation_performed": false,
+  "limitations": [
+    "A declaration of real_logged is not proof of authentic data or action-time probabilities.",
+    "Source-record hashes and logging-policy provenance require independent verification.",
+    "Positive logged-action propensity does not establish support for every target policy.",
+    "Pending and censored outcomes are counted, not imputed or silently discarded.",
+    "Feature timing, outcome definitions, split independence and cost comparability need review."
+  ]
+}

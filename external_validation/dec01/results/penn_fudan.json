@@ -1,0 +1,99 @@
+{
+  "arms": {
+    "detector": {
+      "images": 170,
+      "pedestrians": 423,
+      "tp": 0,
+      "fn": 423,
+      "fp": 785,
+      "recall": 0.0,
+      "precision": 0.0
+    },
+    "scalar": {
+      "images": 170,
+      "pedestrians": 423,
+      "tp": 0,
+      "fn": 423,
+      "fp": 820,
+      "recall": 0.0,
+      "precision": 0.0
+    },
+    "per_edge": {
+      "images": 170,
+      "pedestrians": 423,
+      "tp": 0,
+      "fn": 423,
+      "fp": 828,
+      "recall": 0.0,
+      "precision": 0.0
+    },
+    "allocator_fixed_survivors": {
+      "images": 170,
+      "pedestrians": 423,
+      "tp": 0,
+      "fn": 423,
+      "fp": 785,
+      "recall": 0.0,
+      "precision": 0.0
+    },
+    "allocator_rerun_nms": {
+      "images": 170,
+      "pedestrians": 423,
+      "tp": 0,
+      "fn": 423,
+      "fp": 814,
+      "recall": 0.0,
+      "precision": 0.0
+    }
+  },
+  "metric": "one-to-one pedestrian boxes at IoU >= 0.5",
+  "comparison_kitti_images": 7182,
+  "identical_image_hashes": 0,
+  "mask_roster_sha256": "58f08d809f587af9167d1200ca9362136d859e9fa406e85be58e4d0680116159",
+  "prediction_sha256": "a42b042d0237bf7f23438e1526c206b435abd68e9c0b3cb851cd80d794c1b1e8",
+  "model_sha256": "13d7632da2b94021be5a6abf4f178a14bfb93ba4275bcda2feba2da1741bf966",
+  "detector_sha256": "316481685413265169919f9bb9e3eb2ebc00c68be8aacd020d3bf2193b8c29c2",
+  "protocol_sha256": "bb8eee60e542d3a134f27428a15f0f361fe17bc5897bd2b671ed07a9c7e246db",
+  "parity": [
+    {
+      "id": "000039",
+      "max_normalized_box_error": 7.263819376623903e-05,
+      "max_score_error": 0.00036744773387908936
+    },
+    {
+      "id": "000063",
+      "max_normalized_box_error": 8.742014567053591e-05,
+      "max_score_error": 0.0004317164421081543
+    },
+    {
+      "id": "000145",
+      "max_normalized_box_error": 5.7379404703850057e-05,
+      "max_score_error": 0.0006072521209716797
+    }
+  ],
+  "image_roster_sha256": "9433cbb030e7b5d70abeec74068e3fb2d342927c51692a7cc123f292ea74caa4",
+  "detector_source_sha256": {
+    "adapters.py": "f5bfd48d5b9e02c6f1d5ab45a3ec31d520e2efd3b191686a8e60b49973810460",
+    "aliases.py": "e70192f1beee742458260a923d6759c11343ac74dfec0a74823053772168dd4c",
+    "archive_loader.py": "45330d7f008c2059b1d2a1a6b00de660907d49814a23b76d15f8a892c6315e4e",
+    "checkpoints.py": "20b41d3fdab26b111b2520567428f03172e9ce2c18c40910377860bab71406be",
+    "config.py": "6ca5b61789e2b92e64ffe911e3e5d9a9355a2ae492101e6bb717944def283a88",
+    "contracts.py": "3080e1b702f9787b6ba58ce33bbaac1dcf583bfcbc85b704d55d434c926f4469",
+    "data.py": "20dcc35ebefc230ef62d26a5a3c7baef9641be2480d155903afc225cf7a54a7f",
+    "detection.py": "5396f9e695888d0176a9c13f5c6ce3f35559b21aa4a3ee78d8b708ee4e912d27",
+    "detection_evaluation.py": "19fd2f1fcec2c4eb8864458568570c75a40f9e62887b72d08ac71adfeb90b13c",
+    "evaluation.py": "d8ea390791b9d7868c1bc96ebe5f2c51236d45b3d2b32a50d6f634c1b78689e6",
+    "gpu_cli.py": "9d0399d89163b72fe1e14d1d609d6f662eec29f41857dd43a1b53662a0539c1e",
+    "integrity.py": "fe9aa843b2bcd08a2d8493a634e4d0fc96c1ed53c03ee89f972bf8a13f7d2277",
+    "partitions.py": "5ed740b74be4e15c762f2715b60e224bad4384cbe424bdb3a85581b647aacbc5",
+    "patching.py": "223354613c68cb1cdf6cf774a3cd2861db0616812a3a33b4ac5f8f6aa47d57b7",
+    "pipeline.py": "1eee9106d4e9d2c9c730881df79a1d31828657bfa1c9618004b40f84c5edce27",
+    "registry.py": "5601f0f256dd3afa6443af496a5a0edf0d09d29bd87c8cdf17bb50387ed42047",
+    "resources.py": "2b0df9890e90930141e13c1ef190f85f58f5600a7a76c977f92b59c5f9ee6343",
+    "runs.py": "e6a7fff940dfea28a2ce5a49dbc78b9025180e943b4fe9a84ff5235782e0e830",
+    "workspace.py": "c42734191a579448d6a21adf2e4ce1fe4065e2ae252ce9d8f7756aa6a50393ff",
+    "yolo.py": "a983947ee0b3851540cd438215c195350796ea94b8e0a589d34380e324c86e3e",
+    "__init__.py": "71063e1a9fb96eda1eebd47143963652380721aed5a91ab779980862e7a41d50",
+    "__main__.py": "a554514b0d7e1eb804a22e8efe8e6e255e7fd11eac9067762561ac8b5e06b665"
+  }
+}
