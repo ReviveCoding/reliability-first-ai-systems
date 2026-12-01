@@ -10,14 +10,14 @@ The [December 1 experiment report](external_validation/dec01/README.md) covers t
 
 ## Current reports
 
-The v0.13.3 documentation and evidence edition consolidates the project through commit `3d7a6c3` (`v0.13.2-research-preview`). It publishes the current comprehensive report and resume brief. No new experiments were run for this edition.
+The December 1 report edition integrates the v0.14.0 experiments at `40838af` with the earlier studies. Both reports link measurements to the evaluation cohort, comparator and original evidence.
 
 | Document | Scope | Formats |
 | --- | --- | --- |
-| Comprehensive technical report | 71 pages covering the research framework, methods, evidence, limitations, reproduction, and continuation | [Markdown](docs/reports/v0.13.3/Reliability_First_AI_Systems_Comprehensive_Technical_Report_EN.md), [PDF](docs/reports/v0.13.3/Reliability_First_AI_Systems_Comprehensive_Technical_Report_EN.pdf), [DOCX](docs/reports/v0.13.3/Reliability_First_AI_Systems_Comprehensive_Technical_Report_EN.docx) |
-| Resume brief | 9 pages with 17 resume bullet options and 58 skill rows across 9 categories | [Markdown](docs/reports/v0.13.3/Reliability_First_AI_Systems_Resume_Brief_EN.md), [PDF](docs/reports/v0.13.3/Reliability_First_AI_Systems_Resume_Brief_EN.pdf), [DOCX](docs/reports/v0.13.3/Reliability_First_AI_Systems_Resume_Brief_EN.docx) |
+| Comprehensive technical report | 73 pages covering the research framework, methods, evidence, limitations, reproduction, and continuation | [Markdown](docs/reports/v0.14.1/Reliability_First_AI_Systems_Comprehensive_Technical_Report_EN.md), [PDF](docs/reports/v0.14.1/Reliability_First_AI_Systems_Comprehensive_Technical_Report_EN.pdf), [DOCX](docs/reports/v0.14.1/Reliability_First_AI_Systems_Comprehensive_Technical_Report_EN.docx) |
+| Resume brief | 11 pages with 22 resume bullet options and 63 skill rows across 9 categories | [Markdown](docs/reports/v0.14.1/Reliability_First_AI_Systems_Resume_Brief_EN.md), [PDF](docs/reports/v0.14.1/Reliability_First_AI_Systems_Resume_Brief_EN.pdf), [DOCX](docs/reports/v0.14.1/Reliability_First_AI_Systems_Resume_Brief_EN.docx) |
 
-The [original archived report](docs/TECHNICAL_REPORT.md) remains available with its original figures and equations. The [v0.13.3 release notes](docs/releases/v0.13.3-research-preview.md) describe the edition and its publication checks.
+The [original archived report](docs/TECHNICAL_REPORT.md) remains available with its original figures and equations. See the [current publication manifest](docs/reports/v0.14.1/REPORT_MANIFEST.json) for file identities and the [previous report edition](docs/reports/v0.13.3/) for the November documents.
 
 ## Current research tracks
 
@@ -78,7 +78,8 @@ For the December experiments, the private transfer folder also includes the froz
 | `full_v13/results/` | Per-seed summaries, audits, and protocols |
 | `release/` | Original v13 records, publication verification, and claim ledger |
 | `external_validation/` | Audited live-model pilots, immutable evidence archives, data readiness, and recovery-log intake |
-| `docs/reports/v0.13.3/` | Current comprehensive report and resume brief, with edition assets and evidence |
+| `docs/reports/v0.14.1/` | Current comprehensive report and resume brief, including the v0.14.0 experiments |
+| `docs/reports/v0.13.3/` | November reports, historical summaries and original manuscript |
 | `docs/TECHNICAL_REPORT.md` | Original archived English technical report, preserved byte for byte |
 | `docs/assets/` | Original English report figures and equations |
 | `docs/PROJECT_STATUS.md` | Reconciled research and delivery status |
@@ -107,9 +108,9 @@ Do not interpret the source-integrity check or unit tests as a rerun of the full
 
 ## Claims and release history
 
-Read `release/AI_Reliability_Revision_v13_Claim_Ledger.csv` and the [current comprehensive report](docs/reports/v0.13.3/Reliability_First_AI_Systems_Comprehensive_Technical_Report_EN.md) before citing a result. Security attack names and statements about untested live systems are part of the research evidence.
+Read `release/AI_Reliability_Revision_v13_Claim_Ledger.csv` and the [current comprehensive report](docs/reports/v0.14.1/Reliability_First_AI_Systems_Comprehensive_Technical_Report_EN.md) before citing a result. Security attack names and statements about untested live systems are part of the research evidence.
 
-The `v0.14.0-research-preview` edition adds the [December external experiments](external_validation/dec01/README.md). The `v0.13.3-research-preview` edition publishes the preceding comprehensive report and resume brief with their supporting assets and evidence.
+The [December report edition](docs/reports/v0.14.1/) incorporates the v0.14.0 results. The `v0.14.0-research-preview` edition adds the [December external experiments](external_validation/dec01/README.md). The `v0.13.3-research-preview` edition publishes the preceding comprehensive report and resume brief with their supporting assets and evidence.
 
 The `v0.13.1-research-preview` release includes the complete original research archive, integrated source, external pilot evidence, and English report documents. Its portable report package changes only three validation-file paths and the associated checksum; document text, DOCX, PDF, Markdown, figures, and equations retain their original bytes. [REPORT_PUBLICATION.json](release/REPORT_PUBLICATION.json) records both package identities.
 

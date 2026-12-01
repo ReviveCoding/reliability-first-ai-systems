@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "edition": "v0.14.1-research-preview",
+  "publication_date": "2026-12-01",
+  "research_snapshot": "40838afa70cbb0fbdb971a9e3b069482b66092b7",
+  "research_release": "v0.14.0-research-preview",
+  "expected_markdown_image_references": 10,
+  "expected_docx_files": 2,
+  "documents": [
+    {
+      "stem": "Reliability_First_AI_Systems_Comprehensive_Technical_Report_EN",
+      "pdf_pages": 73,
+      "tables": 32,
+      "figures": 10,
+      "external_source_urls": 63,
+      "pdf_outline_entries": 107,
+      "editable_math_objects": 100,
+      "verified_contents_entries": 106,
+      "linked_release_summaries": 12
+    },
+    {
+      "stem": "Reliability_First_AI_Systems_Resume_Brief_EN",
+      "pdf_pages": 11,
+      "tables": 1,
+      "figures": 0,
+      "external_source_urls": 31,
+      "pdf_outline_entries": 46,
+      "representative_bullets": 3,
+      "additional_bullets": 19,
+      "skill_rows": 63,
+      "skill_categories": 9,
+      "source_entries": 16
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1923,
+      "sha256": "25d848a0977ec5ab386467848c7208f60813042908fa790ffa286566cdb3a3a8"
+    },
+    {
+      "path": "Reliability_First_AI_Systems_Comprehensive_Technical_Report_EN.docx",
+      "bytes": 1102976,
+      "sha256": "3cc982d481c657bb3c2e8dfba8c59eb8c1ca76788042f4188edf78feb7ad38b0"
+    },
+    {
+      "path": "Reliability_First_AI_Systems_Comprehensive_Technical_Report_EN.md",
+      "bytes": 184130,
+      "sha256": "68edc1bdca932f0b872f70486a56f0f0e043b57f082380f25b3511c197a87660"
+    },
+    {
+      "path": "Reliability_First_AI_Systems_Comprehensive_Technical_Report_EN.pdf",
+      "bytes": 2287194,
+      "sha256": "ae4eb60372baef6513421f2d0e5467ed1811726c695698bea10bb51bc0377f5a"
+    },
+    {
+      "path": "Reliability_First_AI_Systems_Resume_Brief_EN.docx",
+      "bytes": 53865,
+      "sha256": "c21ff76f96821b7487f4c34f7e7a147fe3a3dcfc3a12ac2b1646ead99a413893"
+    },
+    {
+      "path": "Reliability_First_AI_Systems_Resume_Brief_EN.md",
+      "bytes": 36030,
+      "sha256": "3b64d620dcd063577726f82ec12d9a64756129233656760e42d9da41f639a6b9"
+    },
+    {
+      "path": "Reliability_First_AI_Systems_Resume_Brief_EN.pdf",
+      "bytes": 295348,
+      "sha256": "67319e5c90cad70768798c0ba573d3377c385714af2ffa38fadd291beafcf3ae"
+    },
+    {
+      "path": "assets/figure_01_decision_lifecycle.png",
+      "bytes": 119606,
+      "sha256": "88313c0aad187f3c32149e534892e693124d4f448a8e21b56d81ba78899cc520"
+    },
+    {
+      "path": "assets/figure_02_execution_effects.png",
+      "bytes": 74636,
+      "sha256": "6013f44bab00d47a0a4c06b1a3cbea8706bb1b868505dfda3ba6c7cade3c3237"
+    },
+    {
+      "path": "assets/figure_03_pht_architecture.png",
+      "bytes": 171169,
+      "sha256": "e442c92e204fe017c472e0cb7ef29ce43cb735ec149959bb541424e204a7c3cd"
+    },
+    {
+      "path": "assets/figure_04_maintenance_tradeoff.png",
+      "bytes": 103919,
+      "sha256": "28e73ea6535023a9b76bc7355493bcf7f87c254b2d3e9a1d0f5a400c41cf3c78"
+    },
+    {
+      "path": "assets/figure_05_localization_tradeoff.png",
+      "bytes": 184324,
+      "sha256": "e6c593bbd8347687af71b22ff29a86f48b21e174b310d182540afa61714ca514"
+    },
+    {
+      "path": "assets/figure_06_recovery_effects.png",
+      "bytes": 91851,
+      "sha256": "8de6e93e1412250358d3619cfc69b20c3a5179eb2aec28fcd7e7a856a4b50600"
+    },
+    {
+      "path": "assets/figure_07_shift_activation.png",
+      "bytes": 102799,
+      "sha256": "b59f48c8a74d041c761ed5ebff3edcad59d1407041f1fa07ad964824ba5faa69"
+    },
+    {
+      "path": "assets/figure_08_human_review.png",
+      "bytes": 130487,
+      "sha256": "69958002165d791bc0ca724943d20b1bf1754c4449f1ad43c501691244ad6e41"
+    },
+    {
+      "path": "assets/figure_09_external_pilot.png",
+      "bytes": 80876,
+      "sha256": "2f465afecf7db6c6ad54f0634232fb89bb8979cca50e8b19a2312c7cca037dad"
+    },
+    {
+      "path": "assets/figure_10_allocator_scaling.png",
+      "bytes": 114893,
+      "sha256": "59fda5ca92ee0c3bdb6dda20d7c2b744014795546323012e57ca1ab972edd4bc"
+    }
+  ]
+}
