@@ -23,14 +23,15 @@ def iou(a, b):
 class Detections:
     boxes: np.ndarray
     probabilities: np.ndarray
+    label_override: np.ndarray | None = None
 
     @property
     def classes(self):
-        return self.probabilities.argmax(axis=1)
+        return self.probabilities.argmax(axis=1) if self.label_override is None else self.label_override
 
     @property
     def confidence(self):
-        return self.probabilities.max(axis=1)
+        return self.probabilities[np.arange(len(self.boxes)), self.classes]
 
     @property
     def scale(self):
@@ -42,6 +43,14 @@ class Detections:
         return np.column_stack((self.probabilities, np.eye(3)[self.classes], wh, center,
                                 wh.prod(axis=1), self.confidence ** 2))
 
+    def labelled(self, decoder):
+        if decoder == 'argmax':
+            return self
+        if decoder != 'per_class':
+            raise ValueError(f'Unknown decoder: {decoder}')
+        labels = np.tile(np.arange(3), len(self.boxes))
+        return Detections(np.repeat(self.boxes, 3, axis=0), np.repeat(self.probabilities, 3, axis=0), labels)
+
     def shortlist(self, floor, per_class):
         selected = np.zeros(len(self.boxes), dtype=bool)
         order = np.argsort(-self.confidence, kind="stable")
@@ -49,7 +58,7 @@ class Detections:
             candidates = order[(self.confidence[order] >= floor) & (self.classes[order] == cls)]
             selected[candidates[:per_class]] = True
         index = order[selected[order]]
-        return Detections(self.boxes[index], self.probabilities[index])
+        return Detections(self.boxes[index], self.probabilities[index], self.classes[index])
 
 
 def overlaps(boxes, cls, gt_boxes, gt_cls):
@@ -88,7 +97,7 @@ def fit_head(trials, regularization, min_iou, clip):
         features.append(proposals.features()[indices])
         targets.append(residual.clip(-clip, clip))
         exposures += np.bincount(proposals.classes[indices], minlength=3)
-    if not features or not np.all(exposures):
+    if not features:
         raise ValueError(f"Insufficient matched training proposals by class: {exposures}")
     x, y = np.vstack(features), np.vstack(targets)
     target = np.column_stack(((y * DIRECTIONS).mean(axis=1), y))
@@ -105,6 +114,9 @@ def corrected_boxes(p, head, clip):
     y = y.clip(-clip, clip)
     scalar = (p.boxes + y[:, :1] * DIRECTIONS * p.scale).clip(0, 1)
     edge = (p.boxes + y[:, 1:] * p.scale).clip(0, 1)
+    unsupported = np.asarray(head["training_pairs"])[p.classes] == 0
+    scalar[unsupported] = p.boxes[unsupported]
+    edge[unsupported] = p.boxes[unsupported]
     return scalar, edge
 
 

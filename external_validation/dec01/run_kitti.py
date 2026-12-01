@@ -116,7 +116,7 @@ def run(args):
     args.output.mkdir(parents=True, exist_ok=False)
 
     def raw(row):
-        return raw_proposals(args.cache / (row["id"] + ".npz"), cache[row["id"]], proto)
+        return raw_proposals(args.cache / (row["id"] + ".npz"), cache[row["id"]], proto).labelled(args.decoder)
 
     def shortlist(r):
         return r.shortlist(proto["score_floor"], proto["pre_nms_top_per_class"])
@@ -147,7 +147,8 @@ def run(args):
                 result[name] = np.column_stack([boxes, classes, scores, ids]).tolist()
             predictions.write(json.dumps({"id": row["id"], "arms": result}, separators=(",", ":")) + "\n")
     vote = {"prediction_sha256": sha(file), "model_sha256": sha(model_file), "roster_sha256": sha(args.output / "roster.json"),
-            "protocol_sha256": sha(PROTOCOL), "cache_receipt_sha256": sha(args.cache_receipt),
+            "protocol_sha256": sha(PROTOCOL), "amendment_sha256": sha(PROTOCOL.with_name("vision_amendment.json")),
+            "decoder": args.decoder, "cache_receipt_sha256": sha(args.cache_receipt),
             "detector_sha256": expected_model, "dataset_sha256": sha(data_file),
             "native_evaluator_sha256": NATIVE_SHA, "native_validator_receipt_sha256": VALIDATOR_SHA}
     write(args.output / "prediction_seal.json", vote)
@@ -225,4 +226,5 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("detector-run", "cache", "cache-receipt", "native-gt", "native-evaluator", "validator-receipt", "output"):
         parser.add_argument("--" + name, required=True, type=Path)
+    parser.add_argument("--decoder", required=True, choices=("argmax", "per_class"))
     run(parser.parse_args())
