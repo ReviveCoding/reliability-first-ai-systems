@@ -51,7 +51,7 @@ def run(args):
            "--threads-batch", str(cfg["threads"]), "--threads-http", "2", "--parallel", "1", "--ctx-size",
            str(cfg["context_tokens"]), "--n-predict", str(cfg["max_output_tokens"]), "--gpu-layers", "0",
            "--device", "none", "--seed", str(cfg["seed"]), "--temp", "0", "--poll", "0", "--poll-batch",
-           "0", "--prio", "-1", "--no-context-shift", "--no-webui", "--offline"]
+           "0", "--prio", "-1", "--no-context-shift", "--no-webui", "--no-warmup", "--offline"]
     env = dict(os.environ, OMP_NUM_THREADS="2", OPENBLAS_NUM_THREADS="2", CUDA_VISIBLE_DEVICES="",
                HF_HUB_OFFLINE="1", LD_LIBRARY_PATH=str(args.server.parent))
     rows = []
@@ -93,7 +93,7 @@ def run(args):
         try:
             start = time.monotonic()
             while True:
-                if server.poll() is not None or time.monotonic() - start > 160:
+                if server.poll() is not None or time.monotonic() - start > 900:
                     raise RuntimeError("The local server did not become ready")
                 try:
                     with urlopen(url + "/health", timeout=2) as response:
