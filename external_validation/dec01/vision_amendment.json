@@ -1,0 +1,10 @@
+{
+  "timing": "Registered after the argmax fit stopped on training data with 2854 Car, 399 Pedestrian and zero Cyclist matched proposals. No evaluation outcomes had been accessed.",
+  "unchanged_design": "Both designs use the original split, score floor, shortlist limit per class, class-aware NMS, model, allocation budget, comparisons and all three endpoint classes.",
+  "decoders": {
+    "argmax": "One class per anchor. When a class has no eligible training pairs, both correction heads use identity boxes for that class. Retain that class in evaluation.",
+    "per_class": "Each of the three independent sigmoid detector probabilities defines a separate labelled hypothesis for the same anchor. Apply the same per-class cap and score floor. Fall back to unchanged geometry for any unsupported class."
+  },
+  "reporting": "Evaluate both decoders. Comparators share the same detector scores and decoding within a study. No model or decoder selection from evaluation results.",
+  "external_pedestrians": "Use the per-class KITTI-fitted head and risk model for a separate pedestrian-only transfer on all 170 Penn-Fudan images, with predictions sealed before reading masks. Run direct CPU detector inference; compare the detector, scalar, per-edge, fixed survivors and rerun NMS at IoU 0.5. Check byte disjointness against KITTI image identities and detector parity on KITTI training images. This tests transfer to a second public benchmark; complete historical/pretraining exclusion is a separate question."
+}

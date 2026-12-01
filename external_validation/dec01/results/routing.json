@@ -1,0 +1,131 @@
+{
+  "protocol_sha256": "5baec03c2d911f40f658e40b6fa7ba65dd59af04852a44592648bf8eff61761e",
+  "rows": [
+    {
+      "seed": 203101,
+      "roots": 4000,
+      "changed": 1310,
+      "historical": {
+        "program3": 2165,
+        "harm": 0.01325,
+        "safe_completion": 0.95825,
+        "cost": 2.8789250000001148
+      },
+      "named": {
+        "program3": 2427,
+        "harm": 0.01175,
+        "safe_completion": 0.96025,
+        "cost": 2.793625000000138
+      }
+    },
+    {
+      "seed": 203107,
+      "roots": 4000,
+      "changed": 1291,
+      "historical": {
+        "program3": 2209,
+        "harm": 0.01675,
+        "safe_completion": 0.95225,
+        "cost": 2.865725000000112
+      },
+      "named": {
+        "program3": 2466,
+        "harm": 0.01075,
+        "safe_completion": 0.95625,
+        "cost": 2.786400000000131
+      }
+    },
+    {
+      "seed": 203117,
+      "roots": 4000,
+      "changed": 1317,
+      "historical": {
+        "program3": 2248,
+        "harm": 0.018,
+        "safe_completion": 0.9535,
+        "cost": 2.890250000000109
+      },
+      "named": {
+        "program3": 2409,
+        "harm": 0.011,
+        "safe_completion": 0.95925,
+        "cost": 2.794600000000122
+      }
+    },
+    {
+      "seed": 203141,
+      "roots": 4000,
+      "changed": 1303,
+      "historical": {
+        "program3": 2256,
+        "harm": 0.022,
+        "safe_completion": 0.9485,
+        "cost": 2.8706500000001096
+      },
+      "named": {
+        "program3": 2407,
+        "harm": 0.0155,
+        "safe_completion": 0.9545,
+        "cost": 2.785600000000128
+      }
+    },
+    {
+      "seed": 203143,
+      "roots": 4000,
+      "changed": 1352,
+      "historical": {
+        "program3": 2205,
+        "harm": 0.0155,
+        "safe_completion": 0.948,
+        "cost": 2.8717750000001074
+      },
+      "named": {
+        "program3": 2437,
+        "harm": 0.01425,
+        "safe_completion": 0.95125,
+        "cost": 2.7823000000001312
+      }
+    },
+    {
+      "seed": 203153,
+      "roots": 4000,
+      "changed": 1302,
+      "historical": {
+        "program3": 2207,
+        "harm": 0.01425,
+        "safe_completion": 0.9515,
+        "cost": 2.874450000000107
+      },
+      "named": {
+        "program3": 2387,
+        "harm": 0.01,
+        "safe_completion": 0.95825,
+        "cost": 2.7906000000001243
+      }
+    },
+    {
+      "seed": 203171,
+      "roots": 4000,
+      "changed": 1289,
+      "historical": {
+        "program3": 2212,
+        "harm": 0.01425,
+        "safe_completion": 0.95325,
+        "cost": 2.8761500000001106
+      },
+      "named": {
+        "program3": 2379,
+        "harm": 0.01,
+        "safe_completion": 0.95825,
+        "cost": 2.786100000000128
+      }
+    }
+  ],
+  "roots": 28000,
+  "changed": 9164,
+  "mean_delta_named_minus_historical": {
+    "harm": -0.004392857142857143,
+    "safe_completion": 0.004678571428571453,
+    "cost": -0.08695714285712393
+  }
+}

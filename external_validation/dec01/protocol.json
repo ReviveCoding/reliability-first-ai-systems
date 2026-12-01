@@ -1,0 +1,63 @@
+{
+  "edition": "2026-12-01",
+  "base": "604ee5acdcc311a5a867e336a892a1885c5374e5",
+  "vision": {
+    "scope": "Development transfer on real, previously used KITTI research drives. No original TEST or prior CAL labels are part of this evaluation.",
+    "detector": "KITTI-trained ViT",
+    "detector_sha256": "316481685413265169919f9bb9e3eb2ebc00c68be8aacd020d3bf2193b8c29c2",
+    "dataset_sha256": "f660b8371903af6c28571d6389852bb6dfe7b2b2885253255d7c1bf1dffbc3d6",
+    "class_order": [
+      "Car",
+      "Pedestrian",
+      "Cyclist"
+    ],
+    "input_pixels": [
+      640,
+      192
+    ],
+    "head_fit": "First 12 of 20 ABC_FIT drives sorted by SHA256('rfas-kitti-20261201:'+group)",
+    "risk_fit": "Remaining 8 ABC_FIT drives",
+    "evaluation": "All 20 EDGE_FIT drives. Verify drive disjointness from both fitted sets and detector fit/tune.",
+    "score_floor": 0.05,
+    "pre_nms_top_per_class": 32,
+    "nms_iou": 0.5,
+    "max_detections": 30,
+    "fit_match_iou": 0.3,
+    "edge_clip_fraction": 0.25,
+    "ridge": 8,
+    "actions": [
+      0,
+      0.5,
+      1
+    ],
+    "risk_event": "scalar best same-class IoU >= 0.5 and action best IoU < 0.5",
+    "gain": "change in best same-class IoU",
+    "risk_cells": "class and score intervals bounded by 0.2, 0.5, 0.8; add-one risk smoothing",
+    "image_budget": 0.05,
+    "dp_bins": 50,
+    "arms": [
+      "detector",
+      "scalar",
+      "per_edge",
+      "allocator_fixed_survivors",
+      "allocator_rerun_nms"
+    ],
+    "endpoints": [
+      "raw and shortlisted proposal coverage at same-class IoU 0.5/0.7",
+      "all target annotations including missed instances; one-to-one IoU 0.5 diagnostic TP and FN",
+      "local KITTI development-kit 2D AP_R40 by class and difficulty with original neighbor and DontCare fields"
+    ],
+    "decision": "Exploratory measurements only. No selection or retuning using evaluation outcomes."
+  },
+  "recovery": {
+    "scope": "Prospective, actual offline artifact recovery on a new work directory, separate from service incident logs and the four-action v13 policy.",
+    "source_population": "All 203 tracked members of the frozen v13 original manifest; three archive-only raw result files excluded before randomization.",
+    "actions": [
+      "original_zip",
+      "git_blob"
+    ],
+    "policy": "Independent fair coin from OS randomness at each decision; durably write the behavior probabilities and chosen action before reading the chosen source.",
+    "outcomes": "Verify bytes and independent frozen hash before exclusive creation in the isolated recovery directory. Observe the actual materialized bytes and elapsed seconds. Preserve incomplete decisions.",
+    "analysis": "Report support, completion, unsafe writes, latency and event-file hashes. No v13 recovery policy comparison."
+  }
+}

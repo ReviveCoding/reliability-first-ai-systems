@@ -1,0 +1,28 @@
+{
+  "population": 203,
+  "protocol_sha256": "410c17e7f576b94985b871ce4b17293a8d0d13efc26c6f8480276d4ebba86d76",
+  "policy_sha256": "0afacda14c2af1bf0652c3f694b37b2b4e74f4bc4ebdb7318d4e1272fdc3926d",
+  "archive_sha256": "734350d1f275ff2ebf5b1d42d0638af4d034447215e9c7009790771492a5ad1e",
+  "manifest_sha256": "8104dbc7acf34f4540f007bcbbc1086bce070f758c824720a2fd7860636ec066",
+  "git_commit": "604ee5acdcc311a5a867e336a892a1885c5374e5",
+  "action_counts": {
+    "original_zip": 110,
+    "git_blob": 93
+  },
+  "safe_completions": 203,
+  "harmful_writes": 0,
+  "source_system": "offline-v13-artifact-restoration",
+  "action_propensity": 0.5,
+  "decision_time_join": "verified",
+  "latency_seconds_by_source": {
+    "original_zip": 0.04179685000053723,
+    "git_blob": 0.19065770000452176
+  },
+  "log_sha256": {
+    "decisions.jsonl": "82c48e54169e35dd845611ef70c80e9ba184e829a30b4b8eed7ff554fa360c0a",
+    "observations.jsonl": "20fcd7bb8d34b0b519453b547635b48fa9ce5b7539e4ed298e4082e03fd4cfc2"
+  },
+  "status_counts": {
+    "observed": 203
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "routing": {
+    "scope": "Paired diagnostic of the program-3 versus program-5 branch in the controlled simulator; all generated requests are offered to this isolated branch.",
+    "thresholds": [0.20, 0.75],
+    "seeds": [203101, 203107, 203117, 203141, 203143, 203153, 203171],
+    "roots_per_seed": 4000,
+    "compare": "The stored v13 mask and the mask reading the two named receipt scores appended by v11; same cases, thresholds and action outcomes."
+  },
+  "maintenance": {
+    "target_donors": {"FD001": "FD003", "FD003": "FD001", "FD002": "FD004", "FD004": "FD002"},
+    "seed": 2601201,
+    "scope": "One retrospective engine-disjoint partition per target subset of the public complete C-MAPSS training trajectories. Fit and candidate selection use the paired donor subset only. No official truncated test benchmark or operating fleet claim.",
+    "donor_roles": "Reserve floor(0.10*N) donor engines each for margin, endpoint, head, development, selection_shift and selection_eval. Remaining donor engines train the base model.",
+    "target_roles": {"cal": 70, "test": 20, "utility": "all remaining target engines"},
+    "calibration": "Original finite-population order statistic; 10% risk, delta 0.01 when checking both reference and challenger. Distinct target calibration, utility and test engines.",
+    "decision": "Reuse all v11 utility and safety acceptance criteria; retain reference when any fails. No changes based on target results."
+  }
+}

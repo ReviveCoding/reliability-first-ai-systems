@@ -1,0 +1,13 @@
+{
+  "scope": "Post hoc scorer sensitivity check using COCO YOLOv8n",
+  "weights_sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+  "images": 170,
+  "added_objects": 78,
+  "people": 423,
+  "tp": 423,
+  "fn": 0,
+  "fp": 273,
+  "recall": 1.0,
+  "precision": 0.6077586206896551,
+  "per_image_sha256": "24607ab32eb6b33ea561095729932089873684bf447c30a4f9cfa308603f9297"
+}

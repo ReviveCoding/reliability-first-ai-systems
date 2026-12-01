@@ -1,0 +1,236 @@
+{
+  "roles": {
+    "head": {
+      "images": 303,
+      "drives": 12
+    },
+    "risk": {
+      "images": 464,
+      "drives": 8
+    },
+    "evaluation": {
+      "images": 918,
+      "drives": 20
+    }
+  },
+  "class_order": [
+    "Car",
+    "Pedestrian",
+    "Cyclist"
+  ],
+  "target_counts": [
+    4280,
+    431,
+    209
+  ],
+  "head_training_pairs": [
+    2852,
+    439,
+    36
+  ],
+  "action_counts": {
+    "0": 68918,
+    "2": 2976,
+    "1": 10524
+  },
+  "images_with_changed_survivors": 630,
+  "coverage_hits_at_iou_50_70": {
+    "all_1920": [
+      [
+        3831,
+        118,
+        99
+      ],
+      [
+        2237,
+        77,
+        10
+      ]
+    ],
+    "score_floor": [
+      [
+        3802,
+        98,
+        15
+      ],
+      [
+        2204,
+        73,
+        4
+      ]
+    ],
+    "shortlist": [
+      [
+        2054,
+        82,
+        11
+      ],
+      [
+        736,
+        52,
+        3
+      ]
+    ]
+  },
+  "tp_fn_at_iou50": {
+    "detector": [
+      [
+        1719,
+        74,
+        3
+      ],
+      [
+        2561,
+        357,
+        206
+      ]
+    ],
+    "scalar": [
+      [
+        1731,
+        73,
+        2
+      ],
+      [
+        2549,
+        358,
+        207
+      ]
+    ],
+    "per_edge": [
+      [
+        1752,
+        98,
+        4
+      ],
+      [
+        2528,
+        333,
+        205
+      ]
+    ],
+    "allocator_fixed_survivors": [
+      [
+        1742,
+        78,
+        4
+      ],
+      [
+        2538,
+        353,
+        205
+      ]
+    ],
+    "allocator_rerun_nms": [
+      [
+        1735,
+        75,
+        2
+      ],
+      [
+        2545,
+        356,
+        207
+      ]
+    ]
+  },
+  "official_ap_r40": {
+    "detector": {
+      "Car": {
+        "Easy": 0.563646901891429,
+        "Moderate": 0.5916358640453352,
+        "Hard": 0.8001193664960379
+      },
+      "Pedestrian": {
+        "Easy": 12.155480477052889,
+        "Moderate": 11.406281818212236,
+        "Hard": 7.685004669995683
+      },
+      "Cyclist": {
+        "Easy": 0,
+        "Moderate": 0.0021026072329688814,
+        "Hard": 0.0021026072329688814
+      }
+    },
+    "scalar": {
+      "Car": {
+        "Easy": 0.47161794750931046,
+        "Moderate": 0.5460951413304305,
+        "Hard": 0.7123158538621603
+      },
+      "Pedestrian": {
+        "Easy": 12.550974965663936,
+        "Moderate": 11.780833416155593,
+        "Hard": 7.874721090690598
+      },
+      "Cyclist": {
+        "Easy": 0,
+        "Moderate": 0,
+        "Hard": 0
+      }
+    },
+    "per_edge": {
+      "Car": {
+        "Easy": 0.48806586174802924,
+        "Moderate": 0.681041259186389,
+        "Hard": 0.9699754338833713
+      },
+      "Pedestrian": {
+        "Easy": 12.623069753654997,
+        "Moderate": 12.165847157578582,
+        "Hard": 7.781223328187534
+      },
+      "Cyclist": {
+        "Easy": 0.0042955326460481094,
+        "Moderate": 0.0025329280648429585,
+        "Hard": 0.0025329280648429585
+      }
+    },
+    "allocator_fixed_survivors": {
+      "Car": {
+        "Easy": 0.5877888721195367,
+        "Moderate": 0.556722190688181,
+        "Hard": 0.7364249575678503
+      },
+      "Pedestrian": {
+        "Easy": 12.531549757606204,
+        "Moderate": 11.82161683950646,
+        "Hard": 7.865967967137742
+      },
+      "Cyclist": {
+        "Easy": 0.0033377837116154874,
+        "Moderate": 0.002002402883460152,
+        "Hard": 0.002002402883460152
+      }
+    },
+    "allocator_rerun_nms": {
+      "Car": {
+        "Easy": 0.46938017187416536,
+        "Moderate": 0.5393340748227239,
+        "Hard": 0.7064837989545103
+      },
+      "Pedestrian": {
+        "Easy": 12.55039958654008,
+        "Moderate": 11.773960601493341,
+        "Hard": 7.867848276028344
+      },
+      "Cyclist": {
+        "Easy": 0,
+        "Moderate": 0,
+        "Hard": 0
+      }
+    }
+  },
+  "native_gt_hashes_sha256": "19e89d16652b962e03b8c2900d51bdbb08fac36dbbea8558e8d9305f00fb34bb",
+  "prediction_sha256": "c91341599e85a55407baa570a68dac8c3cf30a21e184ddbbd8ea8ce5715c7980",
+  "model_sha256": "13d7632da2b94021be5a6abf4f178a14bfb93ba4275bcda2feba2da1741bf966",
+  "roster_sha256": "61d0d885e9b7e8a391394610ce45b2bd264fe39993a4a3312ea76165669aa665",
+  "protocol_sha256": "410c17e7f576b94985b871ce4b17293a8d0d13efc26c6f8480276d4ebba86d76",
+  "amendment_sha256": "bb8eee60e542d3a134f27428a15f0f361fe17bc5897bd2b671ed07a9c7e246db",
+  "decoder": "per_class",
+  "cache_receipt_sha256": "b4f05926f8c7fe95c7d246bb7114725b1b75fea3088a0fe5d342df5d61691b62",
+  "detector_sha256": "316481685413265169919f9bb9e3eb2ebc00c68be8aacd020d3bf2193b8c29c2",
+  "dataset_sha256": "f660b8371903af6c28571d6389852bb6dfe7b2b2885253255d7c1bf1dffbc3d6",
+  "native_evaluator_sha256": "2ff539411f26e67ccd575b31661d68cd4ddbce643c18681cff7fcc2815d5a8b7",
+  "native_validator_receipt_sha256": "775c88627a0f9e969e45ffee60fc8e9dcb1d05ae03a5947436c492ff3286da53"
+}
