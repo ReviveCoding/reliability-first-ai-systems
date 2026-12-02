@@ -35,7 +35,8 @@ def main() -> None:
         if not path.is_file():
             errors.append(f"Missing: {rel}")
             continue
-        digest = hashlib.sha256(path.read_bytes()).hexdigest()
+        with path.open("rb") as handle:
+            digest = hashlib.file_digest(handle, "sha256").hexdigest()
         if digest != row["sha256"] or path.stat().st_size != row["bytes"]:
             errors.append(f"Changed: {rel}")
             continue
