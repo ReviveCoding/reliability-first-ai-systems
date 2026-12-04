@@ -21,3 +21,14 @@ PYTHONPATH=. python smoke_v13.py
 ```
 
 The confirmatory raw results are in `full_v13/results/`. See `release/AI_Reliability_Revision_v13_Analysis_KO.md` and the claim ledger before citing any result.
+
+
+To recompute a track, choose a run store and pass it to the verifier and report builder:
+
+```bash
+python run_all_v13.py --root . --output-root ./v13-runs --tracks a --force
+python verify_v13.py --root . --output-root ./v13-runs
+python build_v13_artifacts.py --root . --output-root ./v13-runs --out ./v13-report
+```
+
+The default store is `.v13-runs/`. Its `current.json` selects the last successful generation. The report builder requires full results and a fresh verification receipt covering all three tracks. If the preserved tracks lack raw files, recompute those tracks before verification or reporting.

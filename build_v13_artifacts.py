@@ -2,6 +2,7 @@ from __future__ import annotations
 import argparse,csv,hashlib,json,shutil,subprocess,zipfile,os
 from pathlib import Path
 import pandas as pd
+from v13_runs import active_root
 
 def pct(x):return f"{100*x:.3f}%"
 def pp(x):return f"{100*x:+.3f}%p"
@@ -11,8 +12,15 @@ def sha256(p):
         for b in iter(lambda:f.read(1<<20),b''):h.update(b)
     return h.hexdigest()
 
-def run(root,outdir):
-    root=Path(root);res=root/'full_v13/results';out=Path(outdir);out.mkdir(parents=True,exist_ok=True)
+def run(root,outdir,*,output_root=None):
+    root=Path(root).resolve();generation=active_root(root,output_root);res=generation/'full_v13/results'
+    if generation != root:
+        modes=json.loads((res/'run_all_summary.json').read_text())['track_modes']
+        if any(modes.get(name) != 'full' for name in ('a','abc','c_mix')):
+            raise ValueError('A full published run is required for the v13 report')
+        if not (res/'verification_receipt.json').is_file():
+            raise ValueError('The published run has insufficient raw evidence for the v13 report')
+    out=Path(outdir);out.mkdir(parents=True,exist_ok=True)
     A=json.load(open(res/'a/summary.json'));B=json.load(open(res/'abc/summary.json'));C=json.load(open(res/'c_mix/summary.json'));AT=json.load(open(res/'a_receipt_attack/summary.json'));EXT=json.load(open(res/'external_status.json'));KITTI=json.load(open(res/'kitti_proposal_audit_summary.json'));DP=json.load(open(res/'abc_variable_object_dp_benchmark.json'));VR=json.load(open(res/'verification_receipt.json'))
     a_ref=A['summary']['service_reference'];a_can=A['summary']['receipt_stratified'];ac=A['comparison'];af=A['fault_harm'];ap=A['promotion']
     b_ref=B['summary']['scalar'];b_can=B['summary']['allocator_candidate'];b_safe=B['summary']['safety_deployed'];bc=B['comparison'];bp=B['promotion'];b_rel_ex=-bc['excess']['mean']/b_ref['excess']['mean'];b_rel_f1=bc['f1']['mean']/b_ref['f1']['mean']
@@ -114,4 +122,4 @@ Regime 정답 label은 activation 코드에서 제거했습니다. Observable sh
     shutil.copy2(root/'protocol_v13.json',out/'protocol_v13.json')
     return combined
 if __name__=='__main__':
-    ap=argparse.ArgumentParser();ap.add_argument('--root',required=True);ap.add_argument('--out',required=True);x=ap.parse_args();run(x.root,x.out)
+    ap=argparse.ArgumentParser();ap.add_argument('--root',required=True);ap.add_argument('--out',required=True);ap.add_argument('--output-root');x=ap.parse_args();run(x.root,x.out,output_root=x.output_root)
