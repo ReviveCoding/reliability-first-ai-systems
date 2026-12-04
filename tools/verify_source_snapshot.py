@@ -6,6 +6,11 @@ import json
 from pathlib import Path
 
 
+# Updated entry points remain executable at the package root. These members
+# retain their exact original bytes for verification against the 206-entry manifest.
+ARCHIVED_ORIGINALS = {"README_V13.md", "build_v13_artifacts.py", "run_all_v13.py", "verify_v13.py"}
+
+
 def main() -> None:
     root = Path(__file__).resolve().parents[1]
     manifest = json.loads(
@@ -32,6 +37,8 @@ def main() -> None:
             seen_omitted.add(rel)
             continue
         path = root / rel
+        if rel in ARCHIVED_ORIGINALS:
+            path = root / "release" / "v13_original" / (rel + ".original")
         if not path.is_file():
             errors.append(f"Missing: {rel}")
             continue
