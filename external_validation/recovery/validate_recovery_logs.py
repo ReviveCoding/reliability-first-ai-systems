@@ -24,7 +24,7 @@ REQUIRED = {
     "outcome_observed_at", "outcome_status", "safe_completion", "harm", "cost",
     "cost_unit",
 }
-TIMESTAMP = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$")
+TIMESTAMP = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.(?P<fraction>\d+))?(?:Z|[+-]\d{2}:\d{2})$")
 
 
 class ContractError(ValueError):
@@ -46,15 +46,20 @@ def number(value, field: str) -> float:
     return result
 
 
-def timestamp(value, field: str) -> datetime:
-    require(isinstance(value, str) and bool(TIMESTAMP.fullmatch(value)),
+def timestamp(value, field: str) -> tuple[datetime, str]:
+    """Compare offset-aware whole seconds, then exact fractional seconds."""
+    match = TIMESTAMP.fullmatch(value) if isinstance(value, str) else None
+    require(match is not None,
             f"{field}: expected a timestamp with an explicit UTC offset")
     try:
         result = datetime.fromisoformat(value.replace("Z", "+00:00"))
     except ValueError as exc:
         raise ContractError(f"{field}: invalid timestamp") from exc
     require(result.utcoffset() is not None, f"{field}: UTC offset required")
-    return result
+    # ISO digits sort as decimals after removing trailing zeroes, so .1 and
+    # .100 compare equal and sub-microsecond ordering survives fromisoformat.
+    fraction = (match.group("fraction") or "").rstrip("0")
+    return result.replace(microsecond=0), fraction
 
 
 def reject_constant(value: str):
