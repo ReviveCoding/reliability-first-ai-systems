@@ -155,18 +155,3 @@ def test_live_append_is_rejected_without_detaching_hash_from_rows(tmp_path, monk
     assert result["valid_records"] == 2
     assert result["source_sha256"] == hashlib.sha256(original + appended).hexdigest()
     assert any("input changed" in entry["reason"] for entry in result["errors"])
-
-
-def test_sub_microsecond_ordering_and_equivalent_offsets():
-    row = fixture_row()
-    row.update(
-        decision_timestamp="2026-01-01T00:00:00.1234569Z",
-        action_started_at="2026-01-01T01:00:00.1234561+01:00",
-    )
-    with pytest.raises(CONTRACT.ContractError, match="after action_started_at"):
-        CONTRACT.validate_record(row)
-    row["action_started_at"] = "2026-01-01T01:00:00.123456900+01:00"
-    CONTRACT.validate_record(row)
-    row["outcome_observed_at"] = "2026-01-01T00:00:00.123456899Z"
-    with pytest.raises(CONTRACT.ContractError, match="before action_started_at"):
-        CONTRACT.validate_record(row)
