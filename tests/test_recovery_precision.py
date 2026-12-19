@@ -2,10 +2,11 @@
 
 from pathlib import Path
 import importlib.util
+import runpy
 
 import pytest
 
-from test_recovery_log_contract import fixture_row
+fixture_row = runpy.run_path(str(Path(__file__).with_name("test_recovery_log_contract.py")))["fixture_row"]
 
 
 MODULE_PATH = Path(__file__).resolve().parents[1] / "tools" / "validate_recovery_logs.py"
