@@ -121,3 +121,9 @@ The existing `v0.10.0-research-preview` tag and draft release preserve the earli
 ## Access and redistribution
 
 Private internal research material. Redistribution is not authorized. Third-party data and software retain their original licenses and terms.
+
+## Validating new recovery logs
+
+Run `python tools/validate_recovery_logs.py INPUT.jsonl` for new observations. The validator compares timezone-aware timestamps with all fractional digits intact, including events closer than one microsecond. Use `--output RECEIPT.json` to write a separate structural receipt. A passing receipt establishes format and ordering only.
+
+The archived validator under `external_validation/recovery/` is part of the original evidence bundle. Use it only to replay the historical checks.
