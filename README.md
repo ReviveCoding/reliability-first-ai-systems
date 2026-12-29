@@ -8,6 +8,8 @@ The research implementation combines the frozen v13 research snapshot with exter
 
 The [December 1 experiment report](external_validation/dec01/README.md) covers trained-detector results on KITTI, transfer to Penn-Fudan, four C-MAPSS alarm evaluations, a prospective file-restoration pilot, and two agent evaluations. The [machine-readable results](external_validation/dec01/results/) include unsuccessful comparisons and their denominators. The [project status](docs/PROJECT_STATUS.md) identifies the remaining data requirements.
 
+On KITTI, correcting each box edge separately increased same-class, one-to-one matches at an IoU threshold of 0.5 from 1,796 to 1,854 among 4,920 evaluation targets. The [detector comparison](external_validation/dec01/README.md) reports average precision separately.
+
 ## Current reports
 
 The December 1 report edition integrates the v0.14.0 experiments at `40838af` with the earlier studies. Both reports link measurements to the evaluation cohort, comparator and original evidence.
