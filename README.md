@@ -1,14 +1,12 @@
 # Reliability-First AI Systems
 
-Research code for risk-calibrated decisions in agent verification, prognostics, object localization, and recovery.
+When does intervening in a model's prediction prevent an error, and when does it create one? These studies test that decision in agent verification, prognostics, object localization and recovery.
 
-The research implementation combines the frozen v13 research snapshot with external evaluation pilots and data-readiness tools. Its v0.13.2 baseline includes 328 checks: 277 from the research snapshot, 24 for recovery-log intake, and 27 for portable setup and restoration. Frozen protocols, baseline data, result summaries, and claim ledgers preserve positive, negative, and inconclusive findings.
+On KITTI, correcting each box edge separately increased same-class, one-to-one matches at an IoU threshold of 0.5 from 1,796 to 1,854 among 4,920 evaluation targets. The [detector comparison](external_validation/dec01/README.md) reports average precision separately.
 
 ## December 2026 external validation
 
 The [December 1 experiment report](external_validation/dec01/README.md) covers trained-detector results on KITTI, transfer to Penn-Fudan, four C-MAPSS alarm evaluations, a prospective file-restoration pilot, and two agent evaluations. The [machine-readable results](external_validation/dec01/results/) include unsuccessful comparisons and their denominators. The [project status](docs/PROJECT_STATUS.md) identifies the remaining data requirements.
-
-On KITTI, correcting each box edge separately increased same-class, one-to-one matches at an IoU threshold of 0.5 from 1,796 to 1,854 among 4,920 evaluation targets. The [detector comparison](external_validation/dec01/README.md) reports average precision separately.
 
 ## Current reports
 
@@ -39,6 +37,8 @@ Two pinned AgentDojo baseline pilots each completed 13 episodes. Both local mode
 The [archived external pilots](external_validation/README.md) include recorded outcomes, model and source identities, a 100,000-image BDD100K candidate pool, and the recovery-log validator. The December study records action-time probabilities for two real file-restoration actions. A previously unused KITTI confirmation cohort and logs covering the intended service's four recovery actions remain outstanding.
 
 ## Install and test
+
+The research implementation combines the frozen v13 research snapshot with external evaluation pilots and data-readiness tools. Its v0.13.2 baseline includes 328 checks: 277 from the research snapshot, 24 for recovery-log intake, and 27 for portable setup and restoration. Frozen protocols, baseline data, result summaries, and claim ledgers preserve positive, negative, and inconclusive findings.
 
 Python 3.12 is the verified environment.
 
